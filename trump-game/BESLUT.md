@@ -81,3 +81,24 @@
 - Arvet lever vidare: slut låser upp rådgivare, kort och startbonusar i presidentbiblioteket.
 
 Faktaunderlag: `research/`.
+
+## Regler, ledare och unika spel (tredje utbyggnaden)
+
+Det användaren valde:
+
+- **Unika spel:** olika livsmål, och en historia som viker av.
+- **Regler:** alla tre visningarna. En röd lapp före valet, en överstruken rad efteråt och en lapp från arkivet i källaren i veckans nyheter.
+- **Följder:** gamla val kommer tillbaka, folk minns, vissa dörrar stängs för gott.
+- **Ledare:** de spelar mot dig. Varje ledare har en egen plan i fyra steg och gör drag varje vecka, även när du inte tittar.
+- **Nya länder:** Israel, Saudiarabien, Turkiet, Egypten, Ukraina, Frankrike, Polen, Ungern, Brasilien, Colombia, Argentina, Sydafrika. Totalt 26.
+- **Livsmål:** King for Life, The Nobel, The Empire.
+- **Längd:** hela 2017, 50 veckor.
+
+Så blev det:
+
+- Vid start delas tre kort ut, ett per livsmål. Varje kort har en egen första etapp och en egen början (tom statskassa, vän i Moskva, Mattis sa nej och så vidare).
+- Verkliga händelser flyttas upp till två veckor eller uteblir. Beror det på spelaren säger spelet varför: ingen sparkad FBI-chef, ingen särskild åklagare.
+- Slutskärmen jämför spelarens 2017 med det verkliga.
+- Arkivarien skriver kortare ju fler regler som brutits. Till slut är kuvertet tomt.
+- Rådgivare med låg lojalitet kan säga upp sig. Tornets övre våningar får längre tid på sig, eftersom året är längre.
+- Reglernas fakta är kontrollerade mot Wikipedia och nyhetskällor, och varje regel länkar till Wikipedia. Påståenden som inte gick att belägga ströks eller mildrades. Nepotismlagen ansågs 2017 inte gälla Vita huset, och det säger spelet.

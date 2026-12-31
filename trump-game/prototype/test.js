@@ -1,5 +1,5 @@
 // node test.js [spelstil] : spelar tusentals omgångar automatiskt och kontrollerar regler och balans
-const fs=require('fs'),p=__dirname+'/src/';const m={exports:{}};new Function('module',['data','briefs','tower','engine'].map(f=>fs.readFileSync(p+f+'.js','utf8')).join('\n'))(m);const G=m.exports,assert=require('assert');
+const fs=require('fs'),p=__dirname+'/src/';const m={exports:{}};new Function('module',['data','briefs','rules','leaders','tower','year','engine','life'].map(f=>fs.readFileSync(p+f+'.js','utf8')).join('\n'))(m);const G=m.exports,assert=require('assert');
 const R=a=>a[Math.floor(Math.random()*a.length)];
 const net=c=>Object.values(c.fx||{}).reduce((a,b)=>a+b,0);
 const bots={
@@ -12,14 +12,27 @@ const seen=new Set(),used={},built={};
 for(const k in G.SK)assert(G.SK[k].n&&G.SK[k].d&&G.SK[k].i&&(G.SK[k].f<4||G.SK[k].price),'våning '+k);
 for(const e of G.EVENTS){assert(e.title&&e.what&&e.why&&e.say&&e.at,'beskrivning saknas '+e.id);for(const c of e.ch)assert(c.t&&c.exp&&c.out&&c.ex,'val saknar text '+e.id)}
 const bad=x=>/\{[cCLx]\}|undefined|NaN/.test(x);
-for(const b in bots){if(process.argv[2]&&process.argv[2]!==b)continue;const N=b==='random'?4000:1500,end={},sum={p:0,b:0,m:0,e:0,f:0};let gr=0,hi=0,own=0,wk=0,done=0,guard=0;
- for(let i=0;i<N;i++){const s=G.newGame(i+1);let n=0;if(b!=='sane')G.pickGoal(s,'b_canal');while(!s.over&&n++<30){for(let g=0;G.floors(s)&&g<9;g++){const o=Object.keys(G.SK).filter(k=>!G.shut(s,k));if(!o.length)break;const k=b==='random'?R(o):o[0];assert(G.build(s,k));built[k]=(built[k]||0)+1}assert(G.floors(s)>=0);if(s.goals.pitch.length)G.pickGoal(s,s.goals.pitch[0]);assert(s.goals.week&&s.great>=0&&s.great<=100&&s.hist>=0&&s.hist<=100);assert(s.msgs.length>=0&&s.msgs.length<=2);
+for(const b in bots){if(process.argv[2]&&process.argv[2]!==b)continue;const N=b==='random'?900:400,end={},sum={p:0,b:0,m:0,e:0,f:0};let gr=0,hi=0,own=0,wk=0,done=0,guard=0;
+ for(let i=0;i<N;i++){const s=G.newGame(i+1);let n=0;while(!s.over&&n++<70){for(let g=0;G.floors(s)&&g<9;g++){const o=Object.keys(G.SK).filter(k=>!G.shut(s,k));if(!o.length)break;const k=b==='random'?R(o):o[0];assert(G.build(s,k));built[k]=(built[k]||0)+1}assert(G.floors(s)>=0);if(s.goals.pitch.length)G.pickGoal(s,s.goals.pitch[0]);assert(s.goals.week&&s.great>=0&&s.great<=100&&s.hist>=0&&s.hist<=100);assert(s.msgs.length>=0&&s.msgs.length<=2);
    bots[b].pre&&bots[b].pre(s);s.msgs.forEach((x,i)=>{const e=G.EV[x.id];seen.add(x.id);const o=e.ch.filter(c=>!G.locked(s,c));assert(o.length,'låst kort '+e.id);G.choose(s,i,e.ch.indexOf(bots[b].c(s,o)))});
    const a=bots[b].map(s);a[0]==='x'?G.mapAct(s,'uk','skip'):(G.mapAct(s,...a)?used[a[1]]=(used[a[1]]||0)+1:0);const q=bots[b].post(s);if(!G.sendPost(s,...q,i))G.skipPost(s);
    assert(G.ready(s));G.endWeek(s);for(const i of s.last.items)assert(!bad((i.led||'')+(i.pw||'')),JSON.stringify(i));for(const l of s.log)assert(!bad(l.t+l.ex),JSON.stringify(l));for(const k in s.res)assert(s.res[k]>=0&&s.res[k]<=100&&!Number.isNaN(s.res[k]),k);JSON.parse(JSON.stringify(s));if(!s.over)G.nextWeek(s)}
   assert(s.over);end[s.over]=(end[s.over]||0)+1;wk+=s.week;gr+=s.great;hi+=s.hist;own+=Object.values(s.countries).filter(c=>c.owned).length;guard+=Object.values(s.guards).reduce((a,b)=>a+b)/6;if(s.over==='demo'){done++;for(const k in s.res)sum[k]+=s.res[k];sum.f+=s.files}}
- console.log(b.padEnd(9),'klarar 20 v:',(done/N*100).toFixed(0)+'%','snitt vecka',(wk/N).toFixed(1),'storhet',(gr/N).toFixed(0),'historiker',(hi/N).toFixed(0),'länder',(own/N).toFixed(2),'spärrar',(guard/N).toFixed(0),'slut',JSON.stringify(end),'medel',Object.entries(sum).map(([k,v])=>k+':'+(v/(done||1)).toFixed(0)).join(' '))}
+ console.log(b.padEnd(9),'klarar året:',(done/N*100).toFixed(0)+'%','snitt vecka',(wk/N).toFixed(1),'storhet',(gr/N).toFixed(0),'historiker',(hi/N).toFixed(0),'länder',(own/N).toFixed(2),'spärrar',(guard/N).toFixed(0),'slut',JSON.stringify(end),'medel',Object.entries(sum).map(([k,v])=>k+':'+(v/(done||1)).toFixed(0)).join(' '))}
 console.log('aldrig sedda kort:',G.EVENTS.map(e=>e.id).filter(x=>!seen.has(x)));
 console.log('drag:',JSON.stringify(used));
 
 console.log('våningar:',JSON.stringify(built));
+
+// --- Regler, dörrar, minne, livsmål och att varje spel blir sitt eget
+{const NG=(sd,n)=>G.newGame(sd,n);const s=NG(5,0),id=G.EVENTS.find(e=>e.ch.some((c,j)=>G.RB[e.id+','+j]||c.rule)).id;
+ for(const e of G.EVENTS)e.ch.forEach((c,j)=>{const r=G.RB[e.id+','+j]||c.rule;assert(!r||G.RULES[r],'regel saknas '+e.id);for(const k of[c.shuts,c.door])assert(!k||G.DOORS[k],'dörr saknas '+e.id);for(const[,l]of c.later||[])assert(G.EV[l],'följd saknas '+l)});
+ for(const k in G.RULES){const r=G.RULES[k];assert(r.y&&r.k&&r.t&&r.w&&r.h&&r.b&&r.r&&r.wiki&&r.n,'regeltext '+k)}
+ for(const k in G.COUNTRIES){const A=G.AIMS[k];assert(A.a&&A.s.length===3&&A.d,'mål saknas '+k)}
+ // En regel räknas en gång, en ledare minns, och en stängd dörr förblir stängd
+ G.mapAct(s,'mexico','tariff',25);assert(s.rb.taxes&&G.crossed(s)>=1&&s.countries.mexico.mem.length);const n=G.crossed(s);s.map=null;G.mapAct(s,'canada','tariff',10);assert(G.crossed(s)===n);
+ s.map=null;G.mapAct(s,'uk','nato');assert(s.doors.nato);s.map=null;s.countries.poland.ally=0;assert(/NATO/.test(G.blocked(s,'poland','pact')),'dörren ska vara stängd');
+ // Samma frö ger samma spel, olika frön olika kalendrar
+ assert(JSON.stringify(NG(9,1))===JSON.stringify(NG(9,1)));assert(JSON.stringify(NG(9,1).cal)!==JSON.stringify(NG(10,1).cal));
+ let same=0;for(let i=0;i<200;i++){const O=G.offers(i);assert(O.length===3&&new Set(O.map(o=>o.twist)).size===3);if(JSON.stringify(O)===JSON.stringify(G.offers(i+1)))same++}assert(same<3);
+ console.log('regler, dörrar, minne och livsmål: ok')}
