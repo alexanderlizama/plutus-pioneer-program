@@ -50,7 +50,7 @@ function checkGoals(s,end){for(const k of['week','month','big']){const g=s.goals
   if(k==='big'){if(hit){g.done=1;great(s,`${LIFE[s.life].n}: ${D.t}`,PAYL[s.stage]);addLoy(s,g.who,10,`You reached “${D.t}” together`);s.res.e=clamp(s.res.e+6);s.gnews.push({ok:1,id:g.id,who:g.who});s.stage++;s.stw=s.week;lifeStage(s)}continue}
   if(hit&&(!D.end||last)){g.done=1;great(s,`Goal: ${D.t}`,PAY[k]);addLoy(s,g.who,k==='week'?4:12,k==='week'?null:`You did what you were asked: “${D.t}”`);s.res.e=clamp(s.res.e+(k==='week'?2:5));s.gnews.push({ok:1,id:g.id,who:g.who})}
   else if(last&&!hit){g.done=-1;if(k!=='week'){great(s,`Missed: ${D.t}`,-4);addLoy(s,g.who,-8,`You promised, and missed: “${D.t}”`)}else addLoy(s,g.who,-2);s.gnews.push({ok:0,id:g.id,who:g.who})}}}
-function newGame(seed,n){seed=seed||Math.floor(Math.random()*1e9);const s={v:1,seed,week:1,res:{p:46,b:68,m:62,e:72},files:4,floor:4,outrage:0,
+function newGame(seed,n){seed=seed||Math.floor(Math.random()*1e9);const s={v:1,sid:seed,real:newReal(),seed,week:1,res:{p:46,b:68,m:62,e:72},files:4,floor:4,outrage:0,
  guards:Object.fromEntries(Object.keys(GUARDS).map(g=>[g,100])),circle:{ag:'sessions',chief:'priebus',nsa:'flynn',defense:'mattis',press:'spicer'},gone:[],
  countries:Object.fromEntries(Object.keys(COUNTRIES).map(c=>[c,{step:0,rel:COUNTRIES[c].ally?72:45,tariff:0,owned:null,ally:COUNTRIES[c].ally||0,inf:0,heat:0,base:0,mem:[],plan:0,wall:0}])),did:{},rb:{},notes:[],doors:{},amem:{},cal:{},gone2:[],
  great:8,peak:8,sk:[],hist:45,glog:[],led:[],loy:{},cnt:{},gnews:[],goals:{big:null,month:null,week:null,pitch:[]},marks:[],flags:{},queue:[],used:{},log:[],feed:[],news:[],last:null,over:null,msgs:[],map:null,post:null,start:null};
@@ -68,7 +68,7 @@ function beginWeek(s){setLeaders(s);s.ghost=s.gone2.filter(g=>g[1]===s.week).map
  if(own.length&&s.msgs.length<2&&rnd(s)<.3)add(EV.unrest,{c:pick(s,own)});
  consequences(s,add);
  if(s.week>=4&&s.msgs.length<2&&s.week-(s.flags.flat||-9)>5&&rnd(s)<.16){const o=Object.keys(s.countries).filter(c=>!s.countries[c].owned&&!['nk','iran','cuba','venezuela'].includes(c));if(o.length&&!s.msgs.some(m=>EV[m.id].solemn)){s.flags.flat=s.week;add(EV.flatter,{c:pick(s,o)})}}
- if(s.msgs.length<2&&(s.msgs.length===0||rnd(s)<.22)){const f=EVENTS.filter(e=>e.fill&&ok(e));if(f.length&&!s.msgs.some(m=>EV[m.id].solemn))add(pick(s,f))}
+ if(s.msgs.length<2&&(s.msgs.length===0||(rnd(s)<.22&&s.life!=='real'))){const f=EVENTS.filter(e=>e.fill&&ok(e));if(f.length&&!s.msgs.some(m=>EV[m.id].solemn))add(pick(s,f))}
  s.gnews=[];newGoals(s);s.chat=chatter(s)}
 function chatter(s){if(has(s,'pent')||s.msgs.some(m=>EV[m.id].solemn))return[];
  const r=Object.values(s.circle),a=pick(s,r),b=pick(s,r.filter(x=>x!==a)),o=[[a,pick(s,PEOPLE[a].s)]];
@@ -103,7 +103,7 @@ function fireManual0(s,role,id){if(s.fired===s.week)return false;const o=s.circl
 const plain=t=>t.replace(/\[\[([^\]|]+)\|?([^\]]*)\]\]/g,(_,a,b)=>b||a);
 function fill(t,ctx){if(!t)return t;const c=ctx.c&&COUNTRIES[ctx.c].n,x=ctx.x&&PEOPLE[ctx.x].n;return t.replaceAll('{L}',ctx.c?COUNTRIES[ctx.c].L:'').replaceAll('{c}',c||'').replaceAll('{C}',(c||'').toUpperCase()).replaceAll('{x}',x||'').replace(/\{(a|d|m|r|FR)\}/g,(_,k)=>ctx[k]??'')}
 function choose(s,i,j){return track(s,()=>fill(plain(EV[s.msgs[i].id].ch[j].t),s.msgs[i].ctx),()=>{const r=choose0(s,i,j);if(r)checkGoals(s);return r})}
-function choose0(s,i,j){const m=s.msgs[i],e=EV[m.id],c=e.ch[j];if(m.done!==null||locked(s,c))return null;m.done=j;s.did[e.id+','+j]=s.week;const nr=crossed(s);if(c.sane){count(s,'sane');histo(s,1.5)}if(m.id==='exposed')histo(s,-3);const old=JSON.stringify([s.res,s.files]);apply(s,{...c,rb:ruleOf(e.id,j),sd:doorOf(e.id,j)},m.ctx,e.title,j);m.rn=crossed(s)>nr;{const[a,f]=JSON.parse(old);m.d={};for(const k in a)m.d[k]=Math.round(s.res[k]-a[k]);m.d.f=Math.round(s.files-f)}if(SCRAWL[e.id+','+j])s.marks.push(e.id+','+j);
+function choose0(s,i,j){const m=s.msgs[i],e=EV[m.id],c=e.ch[j];if(m.done!==null||locked(s,c))return null;m.done=j;s.did[e.id+','+j]=s.week;const nr=crossed(s);realHit(s,m,e,j);if(c.sane){count(s,'sane');histo(s,1.5)}if(m.id==='exposed')histo(s,-3);const old=JSON.stringify([s.res,s.files]);apply(s,{...c,rb:ruleOf(e.id,j),sd:doorOf(e.id,j)},m.ctx,e.title,j);m.rn=crossed(s)>nr;{const[a,f]=JSON.parse(old);m.d={};for(const k in a)m.d[k]=Math.round(s.res[k]-a[k]);m.d.f=Math.round(s.files-f)}if(SCRAWL[e.id+','+j])s.marks.push(e.id+','+j);
  if(c.hit){const o=s.circle[c.hit];s.res.p=clamp(s.res.p-(PEOPLE[o].c>60?3:0))}
  s.log.push({w:s.week,t:fill(plain(c.t),m.ctx),ex:c.ex,sane:!!c.sane,solemn:!!e.solemn});s.wk.push({led:fill(c.out,m.ctx),pw:fill(c.pw,m.ctx),solemn:!!e.solemn});return c}
 // --- Kartan
@@ -203,5 +203,5 @@ function endWeek(s){if(!s.map)mapAct(s,'uk','skip');if(!s.post)track(s,'You didn
  for(const q in R)R[q]=Math.round(R[q]*10)/10;
  if(has(s,'brand4'))R.m=Math.max(5,R.m);if(has(s,'rev4')){s.files=Math.min(90,s.files);if(R.p<=0&&!s.flags.saved){s.flags.saved=1;R.p=18;s.wk.push({led:'The Senate votes to remove you. You are informed, and you stay. Nobody knows what happens after that, so nothing does.',pw:'PRESIDENT REMOVED, REMAINS'})}}
  if(!s.over)s.over=R.b<=0?'base':R.p<=0?'power':R.m<=0?'money':R.e<=0?'ego':s.files>=100?'files':null;
- s.last={week:s.week,items:s.wk,from:s.start,to:{...R,f:s.files},goals:s.gnews,great:s.great,hist:s.hist,g0:s.start.g,world,ghost:s.ghost,notes:s.notes.filter(n=>n.w===s.week).map(n=>n.id)};if(!s.over&&s.week>=LAST)s.over='demo';return s.over}
+ s.last={week:s.week,items:s.wk,from:s.start,to:{...R,f:s.files},goals:s.gnews,great:s.great,hist:s.hist,g0:s.start.g,rar:rarity(s),world,ghost:s.ghost,notes:s.notes.filter(n=>n.w===s.week).map(n=>n.id)};if(!s.over&&s.week>=LAST)s.over='demo';return s.over}
 function nextWeek(s){if(s.over)return;s.week++;beginWeek(s)}

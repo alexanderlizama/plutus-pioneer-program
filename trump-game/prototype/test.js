@@ -1,5 +1,5 @@
 // node test.js [spelstil] : spelar tusentals omgångar automatiskt och kontrollerar regler och balans
-const fs=require('fs'),p=__dirname+'/src/';const m={exports:{}};new Function('module',['data','briefs','rules','leaders','tower','year','engine','life'].map(f=>fs.readFileSync(p+f+'.js','utf8')).join('\n'))(m);const G=m.exports,assert=require('assert');
+const fs=require('fs'),p=__dirname+'/src/';const m={exports:{}};new Function('module',['data','briefs','rules','leaders','tower','year','engine','worlds','life'].map(f=>fs.readFileSync(p+f+'.js','utf8')).join('\n'))(m);const G=m.exports,assert=require('assert');
 const R=a=>a[Math.floor(Math.random()*a.length)];
 const net=c=>Object.values(c.fx||{}).reduce((a,b)=>a+b,0);
 const bots={
@@ -34,5 +34,5 @@ console.log('våningar:',JSON.stringify(built));
  s.map=null;G.mapAct(s,'uk','nato');assert(s.doors.nato);s.map=null;s.countries.poland.ally=0;assert(/NATO/.test(G.blocked(s,'poland','pact')),'dörren ska vara stängd');
  // Samma frö ger samma spel, olika frön olika kalendrar
  assert(JSON.stringify(NG(9,1))===JSON.stringify(NG(9,1)));assert(JSON.stringify(NG(9,1).cal)!==JSON.stringify(NG(10,1).cal));
- let same=0;for(let i=0;i<200;i++){const O=G.offers(i);assert(O.length===3&&new Set(O.map(o=>o.twist)).size===3);if(JSON.stringify(O)===JSON.stringify(G.offers(i+1)))same++}assert(same<3);
+ let same=0;for(let i=0;i<200;i++){const O=G.offers(i);assert(O.length===4&&new Set(O.map(o=>o.twist)).size===4);if(JSON.stringify(O)===JSON.stringify(G.offers(i+1)))same++}assert(same<3);
  console.log('regler, dörrar, minne och livsmål: ok')}

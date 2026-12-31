@@ -7,7 +7,9 @@
 - `src/rules.js`: 24 regler (år, varför, historia, verklighet), arkivets lappar och åtta dörrar som kan stängas
 - `src/leaders.js`: tolv nya länder, varje ledares plan, minne, hämnd och tack, och världens egna drag
 - `src/year.js`: händelserna juni–december, följdkort som växer ur egna val, och livsmålens egna kort
-- `src/life.js`: de tre livsmålen, etapperna, de slumpade starterna och sluten
+- `src/life.js`: de fyra livsmålen, etapperna, de slumpade starterna och sluten
+- `src/worlds.js`: The Real One (svit och poäng) och vad som skiljer världar åt (`FACTS`, `CHECK`)
+- `src/worlds.json`: resultatet av de simulerade världarna, skapat av `sim.js`
 - `src/tower.js`: färdighetsträdet Trump Tower, våningarnas effekter, priser och nyheter
 - `src/engine.js`: regler och balans, utan gränssnitt
 - `src/mapview.js`: ritar världskartan och USA-kartan
@@ -17,6 +19,9 @@
 - `src/map.json`: världskarta från Natural Earth via world-atlas (fri att använda). `src/us.json`: USA via us-atlas (ISC)
 - `src/fonts/`: Archivo och Source Serif 4 (OFL) samt Permanent Marker (Apache 2.0)
 - `python3 build.py` bygger `index.html`. Verkliga kort hämtar datum, sammanfattning och källa ur `../research/events.json`.
+- `node sim.js <antal> <första frö> <utfil>` spelar hela världar. `node sim.js slå <filer...>` slår ihop delarna till `src/worlds.json`. `node sim.js prov <antal>` skriver bara ut siffror. En miljon spel tar ungefär en halvtimme på tre kärnor.
+- **Ändras kort, regler eller motor måste världarna räknas om**, annars stämmer inte siffrorna i spelet. Ändringar i `ui.js`, `show.js` och `style.css` påverkar dem inte.
+- De simulerade spelarna har påhittade vanor. Siffrorna säger hur ovanligt ett spel är, inte hur sannolikt något var i verkligheten.
 - `node test.js [spelstil]` spelar hundratals omgångar per spelstil, kontrollerar regler, dörrar och minne, och visar hur ofta olika spelstilar klarar sig.
 
 Repliker, inlägg och reaktioner är påhittade. Lojalitet och kompetens är satiriska spelvärden.

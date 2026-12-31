@@ -117,3 +117,14 @@ Det användaren valde:
 - **Trovärdighet:** allt fram till i dag bygger på källor. Framtiden får bara innehålla sådant som växer ur valen och ur forskning eller planer som finns.
 
 Mätt: ungefär 1 000 hela spel per sekund på fyra kärnor, alltså en miljon på en kvart (för 50 veckor). Av 59 verkliga val med facit träffar en slumpspelare 15 i snitt.
+
+Senare svar (formulär):
+
+- **Döden:** Trump kan dö av ålder innan medicinen finns, så forskningen brådskar.
+- **Valet 2020:** kan vinnas ärligt (svårare) eller genom fusk (lättare, men kommer tillbaka).
+- **6 januari 2021:** spelaren fattar besluten timme för timme, helt utan skämt, byggt på källor.
+- **The Real Ones slut:** facit i december 2026, sedan väljer spelaren om hen vill fortsätta in i framtiden.
+- **Byggordning:** 1. The Real One och simuleringarna på 2017. 2. Armén och ICE. 3. Åren 2018–2026 och Board of Peace. 4. Framtiderna och odödligheten.
+- **Längd:** en lång, sammanhängande kampanj.
+- **Ovanlighet:** visas ungefär var femte vecka och på slutskärmen.
+- **Styrkorna:** kan vägra order och gå för långt. De byter inte sida och växer inte av sig själva.
