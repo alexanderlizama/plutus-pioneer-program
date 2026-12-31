@@ -1,0 +1,202 @@
+[
+ {
+  "pattern": "Goes to full capitals for the entire threat, not just one word.",
+  "example": "BE CAUTIOUS!",
+  "source": "https://twitter.com/realDonaldTrump/status/1021234525626609666"
+ },
+ {
+  "pattern": "Capitalizes ordinary nouns so they read like official titles or brands.",
+  "example": "Rigged Witch Hunt",
+  "source": "https://twitter.com/realDonaldTrump/status/1024646945640525826"
+ },
+ {
+  "pattern": "Capitalizes a single verb or adjective in mid-sentence as a substitute for tone of voice.",
+  "example": "WEAK on Crime, and terrible for Foreign Policy.",
+  "source": "https://www.cbsnews.com/news/trump-pope-leo-weak-on-crime-iran-truth-social/"
+ },
+ {
+  "pattern": "Ends demands and deals with an exclamation mark.",
+  "example": "Border Security, which includes the Wall!",
+  "source": "https://www.cnn.com/2018/07/29/politics/donald-trump-shutdown-wall/"
+ },
+ {
+  "pattern": "Stacks exclamation marks in threes when one is not enough.",
+  "example": "There will be nothing like it!!!",
+  "source": "https://www.axios.com/2026/04/05/trump-iran-strait-hormuz-bombing-threat"
+ },
+ {
+  "pattern": "Signs posts formally, with his title and initials or name, as if they were letters.",
+  "example": "President DONALD J. TRUMP.",
+  "source": "https://www.axios.com/2026/04/05/trump-iran-strait-hormuz-bombing-threat"
+ },
+ {
+  "pattern": "Signs even a photo caption as president.",
+  "example": "Great daughter. My Honor!!! President DJT.",
+  "source": "https://www.theguardian.com/us-news/2026/jun/22/trump-great-daughter-mystery-woman-fathers-day-post"
+ },
+ {
+  "pattern": "Gives threats a brand name and a day of the week, like a sale or a TV special.",
+  "example": "Tuesday will be Power Plant Day, and Bridge Day, all wrapped up in one, in Iran.",
+  "source": "https://www.axios.com/2026/04/05/trump-iran-strait-hormuz-bombing-threat"
+ },
+ {
+  "pattern": "Reworks his own campaign slogan for any country or occasion, acronym included.",
+  "example": "MAKE IRAN GREAT AGAIN (MIGA!)",
+  "source": "https://www.cnbc.com/2026/03/06/trump-iran-oil-surrender.html"
+ },
+ {
+  "pattern": "Uses superlatives about his own output.",
+  "example": "This may be the most important speech I've ever made",
+  "source": "https://www.youtube.com/watch?v=720O_yBLrTs"
+ },
+ {
+  "pattern": "Awards himself flattering descriptions, with an intensifier for good measure.",
+  "example": "a very stable genius",
+  "source": "http://www.cnn.com/2018/01/06/politics/donald-trump-white-house-fitness-very-stable-genius/index.html"
+ },
+ {
+  "pattern": "Invents a superhero-style name for himself.",
+  "example": "Tariff Man",
+  "source": "https://www.washingtonpost.com/business/economy/i-am-a-tariff-man-trump-says-as-china-talks-show-signs-of-sputtering/2018/12/04/516425e4-f7e0-11e8-8c9a-860ce2a8148f_story.html"
+ },
+ {
+  "pattern": "Measures power by comparing sizes with a rival.",
+  "example": "larger and more powerful than that of Kim Jong-un",
+  "source": "https://www.foxnews.com/us/trump-boasts-of-bigger-nuclear-button-than-north-koreas/"
+ },
+ {
+  "pattern": "Puts permanent nicknames in front of opponents' names.",
+  "example": "Sleepy Joe Biden",
+  "source": "https://www.cbsnews.com/news/trump-easter-sunday-message-biden-courts-left/"
+ },
+ {
+  "pattern": "Uses one-word schoolyard insults, whether for athletes or pundits.",
+  "example": "loser",
+  "source": "https://www.nbcnews.com/politics/donald-trump/trump-criticizes-olympic-skier-hunter-hess-rcna258083"
+ },
+ {
+  "pattern": "Piles up insults about one person in quick succession.",
+  "example": "\"wacky\", \"vicious\", \"not smart\", \"nasty\", \"a loser\", and \"a lowlife\"",
+  "source": "https://twitter.com/realDonaldTrump/status/1028996374174593025"
+ },
+ {
+  "pattern": "Tells little scenes in which the other person cried and begged him.",
+  "example": "tears in her eyes",
+  "source": "https://twitter.com/realDonaldTrump/status/1028996374174593025"
+ },
+ {
+  "pattern": "Slips the sharpest insult into parentheses.",
+  "example": "who run Washington, D.C. (poorly)",
+  "source": "https://twitter.com/realDonaldTrump/status/1030423480725118976"
+ },
+ {
+  "pattern": "Mock praise: congratulates the person he is attacking and lets it trail off.",
+  "example": "Good job Jeff ...",
+  "source": "https://www.foxnews.com/politics/trump-slams-sessions-on-twitter-says-ag-is-hurting-gop-in-midterms"
+ },
+ {
+  "pattern": "Dismisses inconvenient inquiries with the same stock word.",
+  "example": "all a big hoax",
+  "source": "https://twitter.com/realDonaldTrump/status/1021158915206152193"
+ },
+ {
+  "pattern": "Keeps threats hanging by covering both outcomes at once.",
+  "example": "very soon or not soon at all!",
+  "source": "https://www.cbsnews.com/news/donald-trump-russia-chemical-attack-us-syria-strike-soon-or-not-soon-at-all/"
+ },
+ {
+  "pattern": "Swears outright when angry, dropping the final g.",
+  "example": "Open the Fuckin' Strait, you crazy bastards",
+  "source": "https://www.npr.org/2026/04/05/nx-s1-5774368/iran-war-updates"
+ },
+ {
+  "pattern": "Closes with an incongruous sign-off that jars with the threat before it.",
+  "example": "JUST WATCH! Praise be to Allah.",
+  "source": "https://www.axios.com/2026/04/05/trump-iran-strait-hormuz-bombing-threat"
+ },
+ {
+  "pattern": "Predicts catastrophe, then distances himself from it as if he were a bystander.",
+  "example": "I don’t want that to happen, but",
+  "source": "https://www.usnews.com/news/world/articles/2026-04-07/trump-says-a-whole-civilization-will-die-tonight-if-iran-does-not-make-a-deal"
+ },
+ {
+  "pattern": "Threatens with a vague formula of consequences instead of a concrete measure.",
+  "example": "seriously suffer the consequences come Election time",
+  "source": "https://thehill.com/newsletters/business-economy/5736496-trump-threatens-primaries-over-tariff-vote/"
+ },
+ {
+  "pattern": "Builds threats on symmetrical, conditional sentences: if you, then I.",
+  "example": "IF YOU GO AFTER ME, I'M COMING AFTER YOU!",
+  "source": "https://apnews.com/article/trump-election-capitol-riot-indictment-protective-order-71cd642e876c47fff4e1283c15f8ca01"
+ },
+ {
+  "pattern": "Runs lists of demands together, held up by capitals and commas.",
+  "example": "end Catch & Release, Visa Lottery and Chain, and go to Merit Based Immigration.",
+  "source": "https://www.washingtonpost.com/politics/trump-cites-as-a-negotiating-tool-his-policy-of-separating-immigrant-children-from-their-parents/2018/06/15/ade82b80-70b3-11e8-bf86-a2351b5ece99_story.html?noredirect=on"
+ },
+ {
+  "pattern": "Fires people in stiff bureaucratic language on the most informal of channels.",
+  "example": "effective immediately, Chris Krebs has been terminated",
+  "source": "https://www.cnn.com/2020/11/17/politics/chris-krebs-fired-by-trump/index.html"
+ },
+ {
+  "pattern": "Uses a single verb as a complete political message.",
+  "example": "LIBERATE",
+  "source": "https://abcnews.com/US/trump-tweets-liberate-states-virginia-joins-growing-list/story?id=70205441"
+ },
+ {
+  "pattern": "Turns his most ridiculed word into a running joke of his own.",
+  "example": "I'M BACK! #COVFEFE",
+  "source": "https://www.reuters.com/technology/trump-finally-posts-truth-social-im-back-2022-04-29/"
+ },
+ {
+  "pattern": "Drops words and leaves the sentence unrepaired.",
+  "example": "are in response to his of 270% on dairy!",
+  "source": "https://thehill.com/homenews/administration/391515-trump-rips-meek-and-mild-trudeau-for-criticizing-tariffs/"
+ },
+ {
+  "pattern": "Turns tragedies and deaths into statements about himself.",
+  "example": "a mind crippling disease known as TRUMP DERANGEMENT SYNDROME",
+  "source": "https://www.politico.com/news/2025/12/15/trump-rob-reiner-death-00690682?brid=SjBznC3CkSgnv2RsYJNobA&fbclid=IwZXh0bgNhZW0CMTEAc3J0YwZhcHBfaWQPNDM3NjI2MzE2OTczNzg4AAEeN7r-3pVU13pASjFmKDCNbbcTyufz3nNcTYip_dvu7bL8BlrSjmdmF5-nfv0_aem_eLsD9q2je1lps6EjVKTDIQ"
+ },
+ {
+  "pattern": "Greets the nation on holidays and attacks his enemies in the same post.",
+  "example": "In a post that begins \"Happy Memorial Day\", Trump posts false immigration data and attacks Joe Biden, federal judges and his political enemies.",
+  "source": "https://www.cnn.com/2025/05/26/politics/trump-memorial-day-political-opponents"
+ },
+ {
+  "pattern": "Speaks of the dead without any customary politeness.",
+  "example": "Good, I’m glad he’s dead.",
+  "source": "https://www.cnn.com/2026/03/22/media/trump-mueller-death-fox-news"
+ },
+ {
+  "pattern": "Refers to himself in the third person as the reader's favorite.",
+  "example": "Your favorite president will see you soon",
+  "source": "https://nypost.com/2022/02/16/trump-teases-first-post-on-new-twitter-like-truth-social/"
+ },
+ {
+  "pattern": "Turns any news event into a pitch for his building projects, in inflated product language.",
+  "example": "the Militarily Top Secret Ballroom currently under construction",
+  "source": "https://www.nytimes.com/2026/04/26/us/politics/trump-white-house-ballroom-dinner-shooting.html"
+ },
+ {
+  "pattern": "Fuses incompatible things into one grand compound noun.",
+  "example": "a top grade Military Complex/Triumphal Arch",
+  "source": "https://www.npr.org/2026/09/20/nx-s1-5975449/trump-washington-dc-arch-military-complex-snipers-drones"
+ },
+ {
+  "pattern": "Writes sums as marketing, with number and word doubled up.",
+  "example": "$20 Million Dollars more from the new Owners",
+  "source": "https://www.usatoday.com/story/news/politics/2025/07/23/trump-20-million-side-pot-60-minutes-paramount-settlement/85345680007/"
+ },
+ {
+  "pattern": "Congratulates others in the language of betting and competition.",
+  "example": "Congratulations Poland, you picked a WINNER!",
+  "source": "https://apnews.com/article/poland-presidential-election-karol-nawrocki-80a99eeb7a2f3ae64260a9263e7028ee"
+ },
+ {
+  "pattern": "Posts in bursts, with sheer volume as part of the message.",
+  "example": "posting over 100 times on Truth Social",
+  "source": "https://www.motherjones.com/politics/2025/12/trump-spent-christmas-posting-over-a-hundred-times-on-truth-social/"
+ }
+]

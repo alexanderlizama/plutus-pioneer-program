@@ -1,0 +1,1188 @@
+[
+ {
+  "date": "2019-07-12",
+  "title": "Labor Secretary Acosta resigns over plea deal",
+  "summary": "Alexander Acosta leaves the cabinet after criticism of the lenient agreement he approved for Epstein as a federal prosecutor in Florida.",
+  "actor": "Alexander Acosta",
+  "pressure": 2,
+  "trump_response": "Said he played no part in the resignation, praised Acosta's talent, and said he had no idea about Epstein's abuse.",
+  "status": "established",
+  "sources": [
+   "https://www.theguardian.com/us-news/live/2019/jul/12/trump-news-today-live-house-hearing-family-separation-latest-us-politics-updates",
+   "https://www.nytimes.com/2019/07/12/us/politics/acosta-resigns-trump.html",
+   "https://trumpwhitehouse.archives.gov/briefings-statements/remarks-president-trump-marine-one-departure-52/"
+  ],
+  "raw_ids": [
+   "R01710"
+  ],
+  "id": "F001"
+ },
+ {
+  "date": "2024-06",
+  "title": "Candidate Trump says he would declassify files",
+  "summary": "Asked on Fox News, Trump says he would open the files, and his campaign shares the clip. The unedited answer, aired later, shows him hedging; in September he again tells Lex Fridman he would release more.",
+  "actor": "Donald Trump",
+  "pressure": 1,
+  "trump_response": "\"Yeah, yeah, I would\", followed by a caveat about \"phony stuff\" in the files.",
+  "status": "established",
+  "sources": [
+   "https://www.the-independent.com/news/world/americas/us-politics/fox-news-trump-epstein-interview-democrats-b2791247.html",
+   "https://www.semafor.com/article/06/09/2024/how-fox-news-massaged-a-trump-interview",
+   "https://www.telegraph.co.uk/us/politics/2024/09/03/donald-trump-jeffrey-epstein-release-list-us-election/"
+  ],
+  "raw_ids": [],
+  "id": "F002"
+ },
+ {
+  "date": "2025-02-21",
+  "title": "Bondi: list is \"sitting on my desk\"",
+  "summary": "Asked on Fox News about publishing an Epstein client list, Attorney General Pam Bondi says it is on her desk for review at Trump's direction. The White House later says she meant the case paperwork as a whole.",
+  "actor": "Pam Bondi",
+  "pressure": 2,
+  "trump_response": null,
+  "status": "established",
+  "sources": [
+   "https://www.bbc.co.uk/news/articles/cm2m879neljo",
+   "https://www.cnn.com/2025/07/08/politics/epstein-memo-trump-bondi-maga"
+  ],
+  "raw_ids": [
+   "R04331"
+  ],
+  "id": "F003"
+ },
+ {
+  "date": "2025-02-27",
+  "title": "Influencers get binders of old Epstein material",
+  "summary": "The White House hands conservative influencers binders marked \"Phase 1\", but the roughly 200 pages were already public. Republican Rep. Anna Paulina Luna complains of old information, and Bondi demands more from the FBI.",
+  "actor": "Pam Bondi",
+  "pressure": 2,
+  "trump_response": null,
+  "status": "established",
+  "sources": [
+   "https://www.npr.org/2025/08/22/nx-s1-5508871/trump-bondi-epstein-files-release-history",
+   "https://www.cnbc.com/2025/07/18/trump-epstein-fbi-durbin.html"
+  ],
+  "raw_ids": [
+   "R04354"
+  ],
+  "id": "F004"
+ },
+ {
+  "date": "2025-03",
+  "title": "FBI staff allegedly told to flag Trump mentions",
+  "summary": "Sen. Dick Durbin later writes that about 1,000 FBI personnel were put on round-the-clock shifts to review some 100,000 records, and that his office was told they were to flag any mention of Trump.",
+  "actor": "FBI",
+  "pressure": 1,
+  "trump_response": null,
+  "status": "alleged",
+  "sources": [
+   "https://www.cnbc.com/2025/07/18/trump-epstein-fbi-durbin.html",
+   "https://www.judiciary.senate.gov/imo/media/doc/2025-07-18%20RJD%20Letter%20to%20FBI%20Director%20Patel%20re%20Epstein.pdf"
+  ],
+  "raw_ids": [],
+  "id": "F005"
+ },
+ {
+  "date": "2025-05",
+  "title": "Bondi tells Trump he is named",
+  "summary": "Bondi and her deputy brief Trump that his name is among many in the files, which she says include unverified hearsay. Being named is not evidence of wrongdoing; the White House denies he was advised against release.",
+  "actor": "Pam Bondi",
+  "pressure": 1,
+  "trump_response": "Denied the report of the briefing when it surfaced in July; Bondi confirmed he had been told of the findings.",
+  "status": "disputed",
+  "sources": [
+   "https://www.nytimes.com/live/2025/07/23/us/trump-news",
+   "https://www.npr.org/2025/08/22/nx-s1-5508871/trump-bondi-epstein-files-release-history",
+   "https://www.wsj.com/politics/justice-department-told-trump-name-in-epstein-files-727a8038"
+  ],
+  "raw_ids": [
+   "R04684"
+  ],
+  "id": "F006"
+ },
+ {
+  "date": "2025-06-05",
+  "title": "Musk says Trump is in the files",
+  "summary": "Amid a public feud, Elon Musk posts that Trump's name is the real reason the files remain unpublished. The Justice Department denies the claim, and Musk's posts later disappear.",
+  "actor": "Elon Musk",
+  "pressure": 2,
+  "trump_response": "Threatened to cut government subsidies to Musk's companies during the feud.",
+  "status": "disputed",
+  "sources": [
+   "https://www.pbs.org/newshour/politics/in-trump-musk-feud-a-once-steady-alliance-turns-into-an-online-spectacle",
+   "https://abcnews.com/Politics/musk-appears-delete-posts-claiming-trump-epstein-files/story?id=122609304",
+   "https://www.aljazeera.com/news/2025/11/13/new-epstein-emails-and-files-what-do-they-reveal-about-trump"
+  ],
+  "raw_ids": [
+   "R04585"
+  ],
+  "id": "F007"
+ },
+ {
+  "date": "2025-07-07",
+  "title": "DOJ memo: no client list, nothing more",
+  "summary": "The Justice Department and FBI say they found no client list and no basis for investigating others, affirm that Epstein died by suicide, and rule out further disclosure. MAGA influencers and Democrats both reject the conclusion.",
+  "actor": "Department of Justice",
+  "pressure": 3,
+  "trump_response": null,
+  "status": "established",
+  "sources": [
+   "https://www.pbs.org/newshour/nation/epstein-client-list-doesnt-exist-doj-says-walking-back-theory-bondi-promoted",
+   "https://www.npr.org/2025/07/07/g-s1-76367/doj-jeffrey-epstein-memo",
+   "https://www.theguardian.com/us-news/2025/jul/08/rightwing-jeffrey-epstein-client-list"
+  ],
+  "raw_ids": [
+   "R04643"
+  ],
+  "id": "F008"
+ },
+ {
+  "date": "2025-07-08",
+  "title": "Epstein question, then cabinet room decor",
+  "summary": "After taking questions on Epstein, Gaza and tariffs at a cabinet meeting, Trump turns to the room's decorations and talks about them for around fifteen minutes.",
+  "actor": "Donald Trump",
+  "pressure": 0,
+  "trump_response": "Changed the subject to the cabinet room's furnishings.",
+  "status": "established",
+  "sources": [
+   "https://www.nytimes.com/2025/07/08/us/politics/trump-cabinet-meeting-decor.html"
+  ],
+  "raw_ids": [
+   "R04646"
+  ],
+  "id": "F009"
+ },
+ {
+  "date": "2025-07-11",
+  "title": "FBI deputy Bongino reportedly considers quitting",
+  "summary": "Reports describe a heated clash between Dan Bongino and Bondi over the memo, with Bongino weighing resignation. White House officials reportedly persuade him to stay, but he announces his departure in December.",
+  "actor": "Dan Bongino",
+  "pressure": 2,
+  "trump_response": null,
+  "status": "established",
+  "sources": [
+   "https://www.nbcnews.com/politics/justice-department/dan-bongino-weighs-resigning-fbi-heated-confrontation-pam-bondi-epstei-rcna218388",
+   "https://www.cnn.com/2025/07/11/politics/bongino-consider-resigning-epstein-files",
+   "https://thehill.com/homenews/administration/5653770-trump-bongino-departs-fbi/"
+  ],
+  "raw_ids": [],
+  "id": "F010"
+ },
+ {
+  "date": "2025-07-12",
+  "title": "Trump says Democrats wrote the files",
+  "summary": "Facing a revolt in his base, Trump defends Bondi and claims that Obama, Clinton, Comey, Brennan and Biden officials authored the files.",
+  "actor": "Donald Trump",
+  "pressure": 1,
+  "trump_response": "Called Epstein \"somebody that nobody cares about\" and blamed political opponents.",
+  "status": "disputed",
+  "sources": [
+   "https://www.nbcnews.com/politics/trump-administration/trump-faces-revolt-maga-base-epstein-files-rcna218385",
+   "https://globalnews.ca/news/11287693/donald-trump-epstein-files-client-list-pam-bondi/"
+  ],
+  "raw_ids": [
+   "R04653"
+  ],
+  "id": "F011"
+ },
+ {
+  "date": "2025-07-16",
+  "title": "Trump disowns believers as \"past supporters\"",
+  "summary": "Trump calls the affair a hoax and turns on followers who want the files. Prominent podcasters friendly to him, including Joe Rogan, accuse the administration of misleading its own voters.",
+  "actor": "Donald Trump",
+  "pressure": 2,
+  "trump_response": "Wrote that \"my PAST supporters\" had fallen for it.",
+  "status": "established",
+  "sources": [
+   "https://www.bbc.com/news/articles/cjrlg94wnq9o",
+   "https://www.reuters.com/world/us/trump-says-supporters-questioning-jeffrey-epstein-case-are-weaklings-2025-07-16/",
+   "https://abcnews.com/Politics/gaslight-joe-rogan-slams-trump-administrations-handling-epstein/story?id=124175021"
+  ],
+  "raw_ids": [
+   "R04666"
+  ],
+  "id": "F012"
+ },
+ {
+  "date": "2025-07-17",
+  "title": "Situation Room meeting on Epstein damage control",
+  "summary": "The New York Times later reports that Trump, Vance, Wiles, Blanche and others debated strategy in the Situation Room. Vance reportedly argued for fast, full release; Wiles, Blanche and James Blair opposed him.",
+  "actor": "White House",
+  "pressure": 1,
+  "trump_response": "Attended the meeting; had reportedly tried beforehand to stop a Wall Street Journal story.",
+  "status": "established",
+  "sources": [
+   "https://www.nytimes.com/2026/06/10/magazine/trump-epstein-files-white-house-vance-doj.html"
+  ],
+  "raw_ids": [
+   "R04667"
+  ],
+  "id": "F013"
+ },
+ {
+  "date": "2025-07-17",
+  "title": "Journal reports birthday note bearing Trump's name",
+  "summary": "The Wall Street Journal says a 2003 album for Epstein's 50th birthday held a suggestive note signed with Trump's name. Trump denies writing it.",
+  "actor": "The Wall Street Journal",
+  "pressure": 2,
+  "trump_response": "Denied authorship.",
+  "status": "disputed",
+  "sources": [
+   "https://www.wsj.com/politics/trump-jeffrey-epstein-birthday-letter-we-have-certain-things-in-common-f918d796",
+   "https://www.theguardian.com/us-news/2025/jul/18/trump-jeffrey-epstein-letter"
+  ],
+  "raw_ids": [
+   "R04668"
+  ],
+  "id": "F014"
+ },
+ {
+  "date": "2025-07-18",
+  "title": "DOJ asks judges to unseal grand jury records",
+  "summary": "On Trump's order, the department seeks release of grand jury testimony. The New York Times later reports that the White House expected refusal and wanted the blame to fall on judges.",
+  "actor": "Department of Justice",
+  "pressure": -1,
+  "trump_response": "Ordered Bondi to seek \"pertinent\" testimony and called the attention a scam by Democrats.",
+  "status": "established",
+  "sources": [
+   "https://www.reuters.com/world/us/trump-orders-release-grand-jury-transcripts-epstein-case-2025-07-18/",
+   "https://www.nytimes.com/2026/06/10/magazine/trump-epstein-files-white-house-vance-doj.html"
+  ],
+  "raw_ids": [
+   "R04674"
+  ],
+  "id": "F015"
+ },
+ {
+  "date": "2025-07-18",
+  "title": "Trump sues Murdoch and Journal for $10 billion",
+  "summary": "Trump files a defamation suit against Rupert Murdoch, his companies and two reporters over the birthday note story. Days later the White House bars the paper from the press pool for his Scotland trip.",
+  "actor": "Donald Trump",
+  "pressure": 0,
+  "trump_response": "Sued for $10 billion.",
+  "status": "established",
+  "sources": [
+   "https://www.theguardian.com/us-news/2025/jul/18/trump-libel-lawsuit-wsj-dow-jones-rupert-murdoch",
+   "https://www.reuters.com/world/us/trump-sues-wall-street-journal-over-epstein-report-seeks-10-billion-2025-07-19/",
+   "https://www.nbcnews.com/politics/white-house/white-house-faces-backlash-booting-wall-street-journal-scotland-media-rcna220212"
+  ],
+  "raw_ids": [
+   "R04675",
+   "R04678"
+  ],
+  "id": "F016"
+ },
+ {
+  "date": "2025-07-22",
+  "title": "Johnson sends House home early",
+  "summary": "Speaker Mike Johnson adjourns the House ahead of schedule, putting off votes on the files. Members of both parties accuse the leadership of shielding people linked to Epstein.",
+  "actor": "Mike Johnson",
+  "pressure": 1,
+  "trump_response": null,
+  "status": "established",
+  "sources": [
+   "https://www.bbc.com/news/articles/cgjg9j0l7j9o",
+   "https://spectrumlocalnews.com/us/snplus/politics/2025/07/22/jeffrey-epstein-files-release-house-delays-vote"
+  ],
+  "raw_ids": [],
+  "id": "F017"
+ },
+ {
+  "date": "2025-07-25",
+  "title": "Blanche interviews Maxwell; Trump asked about pardon",
+  "summary": "Todd Blanche, formerly Trump's personal lawyer, finishes two days of interviews with Ghislaine Maxwell under limited immunity. Trump declines to exclude a pardon.",
+  "actor": "Todd Blanche",
+  "pressure": 2,
+  "trump_response": "\"I'm allowed to do it, but it's something I haven't thought about.\"",
+  "status": "established",
+  "sources": [
+   "https://www.npr.org/2025/07/29/nx-s1-5484129/todd-blanche-epstein-ghislaine-maxwell-trump",
+   "https://www.cnn.com/politics/live-news/trump-epstein-files-news-07-25-25#cmdixf5vr00003b6oro9n4i14",
+   "https://thehill.com/homenews/administration/5433444-donald-trump-pardons-ghislaine-maxwell-george-santos-sean-combs-newsmax/"
+  ],
+  "raw_ids": [
+   "R04692",
+   "R04693"
+  ],
+  "id": "F018"
+ },
+ {
+  "date": "2025-08-01",
+  "title": "Maxwell moved to minimum-security prison",
+  "summary": "A week after the Blanche interview, Maxwell is transferred from Florida to a more comfortable prison camp in Texas. The Bureau of Prisons gives no explanation, and accusers object to special treatment.",
+  "actor": "Bureau of Prisons",
+  "pressure": 2,
+  "trump_response": null,
+  "status": "established",
+  "sources": [
+   "https://www.cnn.com/2025/08/01/politics/ghislaine-maxwell-federal-prison-texas",
+   "https://www.cnn.com/2025/08/08/us/video/epstein-maxwell-victim-trump-collins-ldn-digvid"
+  ],
+  "raw_ids": [
+   "R04705"
+  ],
+  "id": "F019"
+ },
+ {
+  "date": "2025-08-11",
+  "title": "Judge calls government's unsealing case \"demonstrably false\"",
+  "summary": "Judge Paul Engelmayer refuses to open the Maxwell grand jury file, finding that it would reveal nothing meaningful and that the government's public explanations were disingenuous.",
+  "actor": "Paul Engelmayer",
+  "pressure": 1,
+  "trump_response": null,
+  "status": "established",
+  "sources": [
+   "https://www.cnn.com/2025/08/11/politics/maxwell-epstein-grand-jury-files-rejected",
+   "https://www.cnn.com/2025/08/11/politics/epstein-files-judge-ruling-grand-jury-materials"
+  ],
+  "raw_ids": [],
+  "id": "F020"
+ },
+ {
+  "date": "2025-08-22",
+  "title": "DOJ publishes the Maxwell interview",
+  "summary": "The transcript has Maxwell saying she never saw Trump behave inappropriately. Virginia Giuffre's family says Blanche left her falsehoods unchallenged, and CNN notes that she lied about her own crimes.",
+  "actor": "Department of Justice",
+  "pressure": -1,
+  "trump_response": null,
+  "status": "established",
+  "sources": [
+   "https://www.npr.org/2025/08/22/nx-s1-5494553/epstein-maxwell-doj-interview-transcripts",
+   "https://www.cnn.com/2025/08/22/politics/takeaways-ghislaine-maxwell-justice-department-interview",
+   "https://www.cbsnews.com/news/ghislaine-maxwell-interview-jeffrey-epstein-doj-transcript/"
+  ],
+  "raw_ids": [],
+  "id": "F021"
+ },
+ {
+  "date": "2025-09-02",
+  "title": "Massie files petition to force House vote",
+  "summary": "Republican Thomas Massie, working with Democrat Ro Khanna, starts a discharge petition; Mace, Boebert and Greene sign within days. An unnamed official calls signing a very hostile act.",
+  "actor": "Thomas Massie",
+  "pressure": 2,
+  "trump_response": "Joined Republican leaders in a pressure campaign against the petition.",
+  "status": "established",
+  "sources": [
+   "https://www.huffpost.com/entry/thomas-massie-discharge-petition-epstein-files_n_68b7299ee4b081a4d93c10e3",
+   "https://www.nytimes.com/2025/09/03/us/politics/epstein-bill-republicans-trump.html",
+   "https://www.cnn.com/2025/09/05/politics/epstein-files-saga-whats-next"
+  ],
+  "raw_ids": [],
+  "id": "F022"
+ },
+ {
+  "date": "2025-09-03",
+  "title": "Survivors rally at Capitol; Trump says hoax",
+  "summary": "Epstein survivors call publicly on Bondi to release everything, and politicians join them in asking for openness.",
+  "actor": "Epstein survivors",
+  "pressure": 2,
+  "trump_response": "Called the matter a \"Democrat hoax\".",
+  "status": "established",
+  "sources": [
+   "https://www.nytimes.com/2025/09/03/us/politics/trump-epstein-files-victims-survivors.html",
+   "https://www.pbs.org/newshour/politics/watch-trump-again-calls-epstein-case-a-hoax-as-survivors-demand-accountability"
+  ],
+  "raw_ids": [
+   "R04749"
+  ],
+  "id": "F023"
+ },
+ {
+  "date": "2025-09-04",
+  "title": "Secret recording claims partisan redactions; DOJ denies",
+  "summary": "In a hidden-camera video, DOJ official Joseph Schnitt says Republican names would be blacked out and Democratic ones left. The department calls this false; Schnitt says he was repeating media reports.",
+  "actor": "James O'Keefe",
+  "pressure": 1,
+  "trump_response": null,
+  "status": "denied",
+  "sources": [
+   "https://www.axios.com/2025/09/04/epstein-files-ghislaine-maxwell-doj-chief",
+   "https://newrepublic.com/post/200027/justice-department-official-project-veritas-o-keefe-epstein-files-video"
+  ],
+  "raw_ids": [],
+  "id": "F024"
+ },
+ {
+  "date": "2025-09-08",
+  "title": "Birthday album reaches Congress and the public",
+  "summary": "The Oversight Committee publishes the album supplied by Epstein's estate, including the note signed with Trump's name. The White House denies he wrote or signed it.",
+  "actor": "House Oversight Committee",
+  "pressure": 2,
+  "trump_response": "Said the signature was not his; his lawyers dispute its authenticity.",
+  "status": "disputed",
+  "sources": [
+   "https://www.reuters.com/world/us/congress-releases-epsteins-birthday-book-including-alleged-trump-letter-2025-09-08/",
+   "https://www.theguardian.com/us-news/2025/sep/09/trump-jeffrey-epstein-birthday-note",
+   "https://www.aljazeera.com/news/2025/9/10/trump-says-signature-on-birthday-note-to-jeffrey-epstein-is-not-his"
+  ],
+  "raw_ids": [
+   "R04755"
+  ],
+  "id": "F025"
+ },
+ {
+  "date": "2025-09-18",
+  "title": "Mandelson's sacking shadows Trump's UK visit",
+  "summary": "Britain has just dismissed ambassador Peter Mandelson over his Epstein association. Asked about him in the UK, Trump claims not to know him, though they had met several times.",
+  "actor": "Peter Mandelson",
+  "pressure": 1,
+  "trump_response": "\"I don't know him, actually.\"",
+  "status": "established",
+  "sources": [
+   "https://www.cnn.com/2025/09/16/uk/peter-mandelson-epstein-trump-uk-visit-intl",
+   "https://www.politico.eu/article/peter-mandelson-i-dont-know-him-donald-trump/"
+  ],
+  "raw_ids": [],
+  "id": "F026"
+ },
+ {
+  "date": "2025-11",
+  "title": "Greene announces she will leave Congress",
+  "summary": "After Trump brands her a traitor in the dispute over the files, Greene says she will resign on January 5, 2026. She later becomes an open critic of him.",
+  "actor": "Marjorie Taylor Greene",
+  "pressure": 1,
+  "trump_response": "Had branded her a \"traitor\".",
+  "status": "established",
+  "sources": [
+   "https://www.pbs.org/newshour/politics/rep-marjorie-taylor-greene-says-she-is-resigning-from-congress-in-january"
+  ],
+  "raw_ids": [],
+  "id": "F027"
+ },
+ {
+  "date": "2025-11-12",
+  "title": "Democrats release Epstein emails mentioning Trump",
+  "summary": "Committee Democrats publish three estate emails and Republicans answer with 20,000 pages. None were exchanged with Trump or his staff; the White House says Democrats leaked selectively to smear him.",
+  "actor": "House Oversight Democrats",
+  "pressure": 2,
+  "trump_response": "Said Democrats were using a \"hoax\" to deflect from the shutdown.",
+  "status": "established",
+  "sources": [
+   "https://abcnews.com/Politics/house-democrats-release-new-epstein-emails-referencing-trump/story?id=127435983",
+   "https://thehill.com/homenews/house/5602294-epstein-documents-oversight-republicans-release/",
+   "https://www.bbc.com/news/articles/c3rj0d97ynvo",
+   "https://www.nytimes.com/2025/11/12/us/epstein-emails-trump.html"
+  ],
+  "raw_ids": [
+   "R04945"
+  ],
+  "id": "F028"
+ },
+ {
+  "date": "2025-11-12",
+  "title": "Petition hits 218 after Boebert resists lobbying",
+  "summary": "Adelita Grijalva, whose swearing-in Speaker Johnson had delayed citing the shutdown, supplies the deciding signature and forces a floor vote. Hours earlier Bondi, Blanche and Patel had met Boebert, who kept her name on the petition.",
+  "actor": "Adelita Grijalva",
+  "pressure": 3,
+  "trump_response": "Summoned Boebert to the White House as the petition neared completion.",
+  "status": "established",
+  "sources": [
+   "https://www.theguardian.com/us-news/2025/nov/14/republican-pressure-trump-epstein-files",
+   "https://www.nytimes.com/2025/11/12/us/politics/trump-epstein-vote-boebert.html",
+   "https://www.cnn.com/2025/11/12/politics/epstein-files-house-vote"
+  ],
+  "raw_ids": [
+   "R04947"
+  ],
+  "id": "F029"
+ },
+ {
+  "date": "2025-11-14",
+  "title": "Trump orders probe of Democrats' Epstein ties",
+  "summary": "Bondi assigns a US attorney to examine links between Epstein, banks and Democrats such as Bill Clinton, Larry Summers and Reid Hoffman. Massie suggests it is a smoke screen to keep documents locked up.",
+  "actor": "Pam Bondi",
+  "pressure": -1,
+  "trump_response": "Called the affair another \"Russia, Russia, Russia Scam\" pointing at Democrats.",
+  "status": "established",
+  "sources": [
+   "https://www.npr.org/2025/11/15/g-s1-97958/bondi-investigate-epstein-ties-to-political-foes",
+   "https://www.nbcnews.com/politics/trump-administration/trump-epstein-bondi-clinton-larry-summers-reid-hoffman-jpmorgan-chase-rcna243971",
+   "https://thehill.com/homenews/house/5608817-massie-trump-doj-epstein-files-release-bondi/"
+  ],
+  "raw_ids": [
+   "R04959"
+  ],
+  "id": "F030"
+ },
+ {
+  "date": "2025-11-14",
+  "title": "Trump breaks with Marjorie Taylor Greene",
+  "summary": "Trump publicly disowns one of his best-known allies in Congress after she supports releasing the files.",
+  "actor": "Donald Trump",
+  "pressure": 2,
+  "trump_response": "Called Greene a lunatic on Truth Social.",
+  "status": "established",
+  "sources": [
+   "https://www.theguardian.com/us-news/live/2025/nov/14/us-politics-latest-news-donald-trump-ice-bishops-jeffrey-epstein"
+  ],
+  "raw_ids": [
+   "R04960"
+  ],
+  "id": "F031"
+ },
+ {
+  "date": "2025-11-16",
+  "title": "Trump reverses: Republicans should vote yes",
+  "summary": "After advisers tell him the fight is lost and mass Republican defections loom, Trump backs the bill he had opposed for months.",
+  "actor": "Donald Trump",
+  "pressure": -1,
+  "trump_response": "Urged House Republicans to vote for release and move on from the \"Democrat Hoax\".",
+  "status": "established",
+  "sources": [
+   "https://thehill.com/homenews/5608565-trump-truth-social-epstein-files/",
+   "https://www.cnn.com/2025/11/17/politics/trump-epstein-files-reluctant-reversal",
+   "https://thehill.com/newsletters/morning-report/5608672-trump-reverses-epstein-files/"
+  ],
+  "raw_ids": [
+   "R04967"
+  ],
+  "id": "F032"
+ },
+ {
+  "date": "2025-11-18",
+  "title": "House passes Epstein Transparency Act 427-1",
+  "summary": "Only Republican Clay Higgins votes no, citing harm to innocent witnesses. The Senate agrees by unanimous consent that night, leaving Speaker Johnson disappointed that nothing was amended.",
+  "actor": "US House of Representatives",
+  "pressure": 3,
+  "trump_response": "Had said the day before that he would sign it.",
+  "status": "established",
+  "sources": [
+   "https://www.washingtonpost.com/politics/2025/11/18/house-epstein-bill-justice-department/",
+   "https://thehill.com/homenews/senate/5611756-senate-epstein-files-bill/",
+   "https://www.cbsnews.com/news/clay-higgins-epstein-files-house-vote/",
+   "https://newrepublic.com/post/203377/mike-johnson-epstein-bill-trump-veto"
+  ],
+  "raw_ids": [
+   "R04977"
+  ],
+  "id": "F033"
+ },
+ {
+  "date": "2025-11-18",
+  "title": "Trump wants ABC license pulled after question",
+  "summary": "An ABC News reporter asks about the files on the day of the House vote, and Trump responds by attacking the network's right to broadcast.",
+  "actor": "Donald Trump",
+  "pressure": 1,
+  "trump_response": "Called for ABC's broadcast license to be revoked.",
+  "status": "established",
+  "sources": [
+   "https://www.cnbc.com/2025/11/18/trump-epstein-files-abc-license.html"
+  ],
+  "raw_ids": [
+   "R04978"
+  ],
+  "id": "F034"
+ },
+ {
+  "date": "2025-11-19",
+  "title": "Trump signs the act off camera",
+  "summary": "Trump makes the bill law without press present, starting a 30-day release deadline. Bondi cites new information that might justify withholding, and several Republican senators warn her against it.",
+  "actor": "Donald Trump",
+  "pressure": -1,
+  "trump_response": "Announced the signing on Truth Social.",
+  "status": "established",
+  "sources": [
+   "https://www.nbcnews.com/politics/white-house/trump-signs-bill-release-justice-department-jeffrey-epstein-files-rcna244793",
+   "https://www.bbc.com/news/live/cvgmrrrrlvmt?post=asset%3Ab785f1b5-5e65-45fe-8a8f-3c48690ea504#post",
+   "https://thehill.com/homenews/senate/5614039-justice-department-epstein-documents/"
+  ],
+  "raw_ids": [
+   "R04984"
+  ],
+  "id": "F035"
+ },
+ {
+  "date": "2025-12-19",
+  "title": "DOJ misses deadline with blacked-out partial release",
+  "summary": "The department posts 3,965 files on the day all were due, with at least 550 pages fully blacked out. Massie, Greene, Rand Paul and leading Democrats condemn it; Blanche promises more within weeks.",
+  "actor": "Department of Justice",
+  "pressure": 3,
+  "trump_response": null,
+  "status": "established",
+  "sources": [
+   "https://www.cbsnews.com/live-updates/epstein-files-released-2025/",
+   "https://www.cbsnews.com/news/epstein-files-redaction-over-500-pages-entirely-blacked-out/",
+   "https://www.theguardian.com/us-news/2025/dec/19/epstein-files-release-deadline",
+   "https://thehill.com/homenews/senate/5659116-trump-administration-epstein-release/"
+  ],
+  "raw_ids": [
+   "R05079"
+  ],
+  "id": "F036"
+ },
+ {
+  "date": "2025-12-21",
+  "title": "Trump photo vanishes, then returns online",
+  "summary": "At least sixteen files disappear from the DOJ site, one showing a photo with Trump, Epstein and Maxwell. The department says it was pulled for review and restores it, while lawmakers threaten Bondi with contempt.",
+  "actor": "Department of Justice",
+  "pressure": 2,
+  "trump_response": null,
+  "status": "established",
+  "sources": [
+   "https://www.cnbc.com/2025/12/21/epstein-files-trump-photo-doj.html",
+   "https://www.huffpost.com/entry/at-least-16-files-disappeared-dojs-jeffrey-epstein-documents-webpage_n_69471682e4b0eb872d669ca5",
+   "https://www.npr.org/2025/12/21/nx-s1-5651323/epstein-files-bondi-justice-department-congress-contempt"
+  ],
+  "raw_ids": [
+   "R05082"
+  ],
+  "id": "F037"
+ },
+ {
+  "date": "2025-12-23",
+  "title": "New files cite Trump flights; DOJ defends him",
+  "summary": "A prosecutor's 2020 email says Trump flew on Epstein's jet more often than known, which is not evidence of wrongdoing. The department says some claims about him in the files are untrue, and declares one purported Epstein letter fake.",
+  "actor": "Department of Justice",
+  "pressure": 2,
+  "trump_response": null,
+  "status": "established",
+  "sources": [
+   "https://thehill.com/regulation/court-battles/5660774-jeffrey-epstein-files-justice-department-release/",
+   "https://www.nytimes.com/live/2025/12/23/us/epstein-files-trump",
+   "https://www.cnn.com/2025/12/23/politics/larry-nassar-epstein-files-letter"
+  ],
+  "raw_ids": [
+   "R05088"
+  ],
+  "id": "F038"
+ },
+ {
+  "date": "2026-01-18",
+  "title": "Poll: only 6 percent satisfied with release",
+  "summary": "A CNN poll finds two-thirds of Americans think the government is deliberately holding information back, including nearly half of Republicans.",
+  "actor": "US public",
+  "pressure": 2,
+  "trump_response": null,
+  "status": "established",
+  "sources": [
+   "https://www.cnn.com/2026/01/18/politics/epstein-files-cnn-poll"
+  ],
+  "raw_ids": [],
+  "id": "F039"
+ },
+ {
+  "date": "2026-01-21",
+  "title": "Judge rejects outside monitor for the files",
+  "summary": "Judge Engelmayer turns down Khanna and Massie's request for a special master to oversee compliance, which Bondi and Blanche had opposed.",
+  "actor": "Paul Engelmayer",
+  "pressure": -1,
+  "trump_response": null,
+  "status": "established",
+  "sources": [
+   "https://abcnews.go.com/US/wireStory/judge-rules-lawmakers-pressing-monitor-ensure-release-epstein-129424723",
+   "https://thehill.com/homenews/house/5680206-epstein-files-doj-compliance-khanna-massie/",
+   "https://www.reuters.com/world/us/justice-department-asks-federal-judge-deny-special-master-epstein-files-2026-01-17/"
+  ],
+  "raw_ids": [],
+  "id": "F040"
+ },
+ {
+  "date": "2026-01-21",
+  "title": "Committee backs contempt against the Clintons",
+  "summary": "House Oversight votes, with some Democrats joining, to advance contempt over refused subpoenas; the Clintons call the demands legally invalid. They later agree to testify, and both deny wrongdoing in February.",
+  "actor": "James Comer",
+  "pressure": -1,
+  "trump_response": null,
+  "status": "established",
+  "sources": [
+   "https://thehill.com/homenews/house/5698621-clinton-contempt-house-oversight/",
+   "https://www.pbs.org/newshour/politics/clintons-refuse-to-testify-in-house-epstein-investigation",
+   "https://www.nbcnews.com/politics/congress/house-republicans-plan-hold-hillary-clinton-contempt-refusing-testify-rcna253920",
+   "https://www.politico.com/live-updates/2026/02/26/congress/hillary-clintons-opening-statement-00800903",
+   "https://www.bbc.com/news/live/c4g2w7eyzkxt"
+  ],
+  "raw_ids": [
+   "R05144",
+   "R05313",
+   "R05320"
+  ],
+  "id": "F041"
+ },
+ {
+  "date": "2026-01-30",
+  "title": "DOJ releases three million pages, declares it over",
+  "summary": "Blanche says the huge release completes the department's duty under the law. Khanna and others dispute that, noting that some six million pages had been identified as potentially relevant.",
+  "actor": "Todd Blanche",
+  "pressure": 2,
+  "trump_response": "Said the release \"absolves\" him; the DOJ called certain claims about him false.",
+  "status": "disputed",
+  "sources": [
+   "https://www.justice.gov/opa/pr/department-justice-publishes-35-million-responsive-pages-compliance-epstein-files",
+   "https://www.reuters.com/world/us/trumps-justice-department-releases-new-cache-jeffrey-epstein-files-2026-01-30/",
+   "https://www.politico.com/news/2026/01/30/epstein-drop-live-00757275",
+   "https://www.independent.co.uk/news/world/americas/us-politics/epstein-files-trump-andrew-mandelson-latest-news-b2911927.html"
+  ],
+  "raw_ids": [
+   "R05197"
+  ],
+  "id": "F042"
+ },
+ {
+  "date": "2026-02-02",
+  "title": "Victims ask court to close DOJ website",
+  "summary": "Lawyers say names and private details of victims were left exposed. The department admits redaction errors and takes down about 9,500 documents for correction.",
+  "actor": "Lawyers for Epstein victims",
+  "pressure": 2,
+  "trump_response": null,
+  "status": "established",
+  "sources": [
+   "https://www.nytimes.com/2026/02/02/nyregion/epstein-victims-names-doj-website-hearing.html",
+   "https://www.businessinsider.com/doj-jeffrey-epstein-removed-thousands-files-2026-2",
+   "https://www.wunc.org/2026-02-06/doj-admits-redaction-errors-in-epstein-docs-while-names-in-files-face-scrutiny"
+  ],
+  "raw_ids": [
+   "R05215"
+  ],
+  "id": "F043"
+ },
+ {
+  "date": "2026-02-08",
+  "title": "Starmer's chief of staff falls over Mandelson",
+  "summary": "Morgan McSweeney resigns after taking responsibility for advising Mandelson's appointment as ambassador, and the communications director follows. Starmer resists calls to quit.",
+  "actor": "Morgan McSweeney",
+  "pressure": 1,
+  "trump_response": null,
+  "status": "established",
+  "sources": [
+   "https://www.npr.org/2026/02/08/nx-s1-5705924/uk-prime-minister-chief-of-staff-quits-epstein-friend-us-ambassador",
+   "https://www.reuters.com/world/uk/uk-pm-starmers-communications-director-quits-2026-02-09/",
+   "https://www.bbc.com/news/articles/c20j65ldg9zo"
+  ],
+  "raw_ids": [],
+  "id": "F044"
+ },
+ {
+  "date": "2026-02-08",
+  "title": "Calls grow for Commerce Secretary Lutnick's exit",
+  "summary": "Massie and several Democrats want Howard Lutnick out over past contact with Epstein. The White House backs him; Lutnick tells senators he met Epstein in 2012 but knew of no sex crimes.",
+  "actor": "Thomas Massie",
+  "pressure": 2,
+  "trump_response": "White House rejected the calls and defended Lutnick.",
+  "status": "established",
+  "sources": [
+   "https://thehill.com/homenews/house/5728811-massie-demands-lutnick-resignation/",
+   "https://www.cnbc.com/2026/02/08/epstein-files-trump-lutnick-massie.html",
+   "https://thehill.com/homenews/senate/5731446-lutnick-admits-epstein-island-visit/"
+  ],
+  "raw_ids": [],
+  "id": "F045"
+ },
+ {
+  "date": "2026-02-09",
+  "title": "Maxwell pleads the Fifth, seeks clemency",
+  "summary": "Maxwell refuses to answer a congressional deposition. Her lawyer says she would talk if Trump granted clemency, and that both Trump and Clinton are innocent of wrongdoing.",
+  "actor": "Ghislaine Maxwell",
+  "pressure": 1,
+  "trump_response": null,
+  "status": "established",
+  "sources": [
+   "https://www.theguardian.com/us-news/2026/feb/09/ghislaine-maxwell-congress-deposition"
+  ],
+  "raw_ids": [
+   "R05237"
+  ],
+  "id": "F046"
+ },
+ {
+  "date": "2026-02-10",
+  "title": "Khanna names six men, admits error",
+  "summary": "After lawmakers get to read unredacted files, Khanna lists six men on the House floor. Blanche says four were random people from an old photo lineup with no Epstein link; Khanna concedes the mistake and blames the DOJ.",
+  "actor": "Ro Khanna",
+  "pressure": -1,
+  "trump_response": null,
+  "status": "disputed",
+  "sources": [
+   "https://thehill.com/homenews/house/5731909-khanna-epstein-files-house-floor/",
+   "https://thehill.com/homenews/house/5738190-blanche-justice-department-khanna-redactions/",
+   "https://www.theguardian.com/us-news/2026/feb/13/four-men-unredacted-epstein-files-no-ties-ro-khanna"
+  ],
+  "raw_ids": [],
+  "id": "F047"
+ },
+ {
+  "date": "2026-02-11",
+  "title": "Bondi hearing exposes tracking of lawmakers' searches",
+  "summary": "Bondi is photographed with a page listing Rep. Pramila Jayapal's searches of the files, angering both parties. The DOJ says it logs all searches to protect victims; Speaker Johnson disapproves.",
+  "actor": "Pam Bondi",
+  "pressure": 3,
+  "trump_response": null,
+  "status": "established",
+  "sources": [
+   "https://thehill.com/homenews/house/5735974-doj-epstein-file-searches-lawmakers/",
+   "https://www.cnn.com/politics/live-news/pam-bondi-house-hearing-02-11-26",
+   "https://www.politico.com/live-updates/2026/02/12/congress/member-backlash-to-doj-tracking-00778751",
+   "https://www.forbes.com/sites/saradorn/2026/02/12/doj-admits-tracking-lawmakers-epstein-files-search-history-as-spying-backlash-grows/"
+  ],
+  "raw_ids": [
+   "R05245",
+   "R05253"
+  ],
+  "id": "F048"
+ },
+ {
+  "date": "2026-02-19",
+  "title": "UK police arrest ex-prince Andrew, then Mandelson",
+  "summary": "Andrew Mountbatten-Windsor and, four days later, Peter Mandelson are arrested on suspicion of misconduct in public office and then released. Neither arrest is a finding of guilt; Mandelson has called claims of Epstein payments false.",
+  "actor": "UK police",
+  "pressure": 1,
+  "trump_response": null,
+  "status": "established",
+  "sources": [
+   "https://www.nbcnews.com/world/united-kingdom/former-prince-andrew-arrested-epstein-files-revelations-rcna259691",
+   "https://www.dw.com/en/uk-police-say-ex-prince-andrew-released-under-investigation/live-76032665",
+   "https://www.nbcnews.com/world/united-kingdom/epstein-files-uk-ambassador-arrested-peter-mandelson-prince-andrew-rcna260288",
+   "https://www.telegraph.co.uk/news/2026/02/01/mandelson-could-be-ordered-to-give-evidence-in-us-epstein/"
+  ],
+  "raw_ids": [],
+  "id": "F049"
+ },
+ {
+  "date": "2026-03-05",
+  "title": "DOJ publishes missing records that mention Trump",
+  "summary": "Days after a report of gaps, the department posts FBI interview records it says were wrongly coded as duplicates. Their claims are uncorroborated; NPR says 37 files still appear to be missing.",
+  "actor": "Department of Justice",
+  "pressure": 2,
+  "trump_response": null,
+  "status": "established",
+  "sources": [
+   "https://www.npr.org/2026/03/05/nx-s1-5737562/justice-department-missing-epstein-files-trump",
+   "https://www.theguardian.com/us-news/2026/mar/06/justice-department-epstein-files-trump-allegations",
+   "https://www.latimes.com/world-nation/story/2026-03-06/justice-department-publishes-missing-epstein-files-involving-uncorroborated-claim-about-trump"
+  ],
+  "raw_ids": [
+   "R05343"
+  ],
+  "id": "F050"
+ },
+ {
+  "date": "2026-04",
+  "title": "DOJ watchdog opens review of compliance",
+  "summary": "The department's inspector general says it will examine whether the Transparency Act was followed and publish its findings.",
+  "actor": "DOJ Inspector General",
+  "pressure": 1,
+  "trump_response": null,
+  "status": "established",
+  "sources": [
+   "https://oig.justice.gov/sites/default/files/2026-04/4-23-2026.pdf"
+  ],
+  "raw_ids": [],
+  "id": "F051"
+ },
+ {
+  "date": "2026-04-02",
+  "title": "Trump fires Attorney General Bondi",
+  "summary": "Weeks after the Republican-led Oversight Committee subpoenaed her, Bondi is dismissed, reportedly over the files and too few prosecutions of Trump's opponents. Blanche takes over in an acting role and says Epstein should no longer occupy the department.",
+  "actor": "Donald Trump",
+  "pressure": 1,
+  "trump_response": "Reportedly told Bondi the day before: \"I think it's time.\"",
+  "status": "established",
+  "sources": [
+   "https://www.cnn.com/2026/04/02/politics/pam-bondi-role-trump",
+   "https://www.nytimes.com/2026/04/02/us/politics/trump-fires-bondi-attorney-general.html",
+   "https://www.wsj.com/politics/policy/i-think-its-time-the-inside-story-of-pam-bondis-ouster-c16167d0",
+   "https://thehill.com/policy/national-security/5814657-jeffrey-epstein-files-todd-blanche/",
+   "https://www.politico.com/live-updates/2026/03/17/congress/pam-bondi-house-oversight-subpoena-00831865"
+  ],
+  "raw_ids": [
+   "R05387",
+   "R05441"
+  ],
+  "id": "F052"
+ },
+ {
+  "date": "2026-04-09",
+  "title": "Melania Trump denies ties, wants hearing",
+  "summary": "The First Lady says she never had a relationship with Epstein or Maxwell and asks Congress to let survivors testify publicly.",
+  "actor": "Melania Trump",
+  "pressure": 1,
+  "trump_response": null,
+  "status": "established",
+  "sources": [
+   "https://www.nbcnews.com/politics/white-house/melania-trump-denies-ties-jeffrey-epstein-calls-congress-hold-hearing-rcna267510"
+  ],
+  "raw_ids": [
+   "R05465"
+  ],
+  "id": "F053"
+ },
+ {
+  "date": "2026-04-13",
+  "title": "Judge throws out Trump's Journal lawsuit",
+  "summary": "Judge Darrin Gayles dismisses the $10 billion defamation case over the birthday note report.",
+  "actor": "Darrin Gayles",
+  "pressure": 2,
+  "trump_response": null,
+  "status": "established",
+  "sources": [
+   "https://www.theguardian.com/us-news/2026/apr/13/trump-lawsuit-wall-street-journal-murdoch-dismissed"
+  ],
+  "raw_ids": [
+   "R05475"
+  ],
+  "id": "F054"
+ },
+ {
+  "date": "2026-04-27",
+  "title": "Journalist Katie Phang sues Blanche over redactions",
+  "summary": "The suit alleges documents were unlawfully withheld and blacked out. A judge later gives Blanche until July 2 to release specified material or explain why he cannot.",
+  "actor": "Katie Phang",
+  "pressure": 1,
+  "trump_response": null,
+  "status": "established",
+  "sources": [
+   "https://www.theguardian.com/us-news/2026/apr/28/katie-phang-todd-blanche-epstein-files-lawsuit",
+   "https://www.huffpost.com/entry/live-updates_n_6a390cd3e4b0488a51ab9731/liveblog_6a3dacc8e4b07281419cd601"
+  ],
+  "raw_ids": [
+   "R05526"
+  ],
+  "id": "F055"
+ },
+ {
+  "date": "2026-05",
+  "title": "Massie loses primary after Trump campaign",
+  "summary": "The petition's author, targeted by Trump, loses to Ed Gallrein in the costliest House primary on record. Pro-Israel groups also spent over $9 million against him, so the files were only part of the story.",
+  "actor": "Thomas Massie",
+  "pressure": -1,
+  "trump_response": "Targeted Massie's re-election, partly over the files.",
+  "status": "established",
+  "sources": [
+   "https://thehill.com/homenews/campaign/5887018-greene-blames-massie-defeat-epstein/",
+   "https://www.politico.com/news/2026/05/17/massie-aipac-record-spending-israel-maga-trump-primary-00925375"
+  ],
+  "raw_ids": [],
+  "id": "F056"
+ },
+ {
+  "date": "2026-05-29",
+  "title": "Bondi testifies; blame falls on Blanche",
+  "summary": "Democrat Robert Garcia says the former attorney general pinned the chaotic rollout on her successor. Bondi denies it, saying she praised Blanche's work; a transcript follows on June 4.",
+  "actor": "Pam Bondi",
+  "pressure": 1,
+  "trump_response": null,
+  "status": "disputed",
+  "sources": [
+   "https://www.the-independent.com/news/world/americas/us-politics/pam-bondi-epstein-testimony-todd-blanche-b2986149.html",
+   "https://www.cnn.com/2026/05/29/politics/pam-bondi-epstein-files-house-interview",
+   "https://thehill.com/homenews/house/5910756-bondi-interview-epstein-files-oversight/"
+  ],
+  "raw_ids": [],
+  "id": "F057"
+ },
+ {
+  "date": "2026-06-22",
+  "title": "Starmer announces resignation as prime minister",
+  "summary": "After months of pressure that began with the Mandelson affair and a leadership crisis in May, Britain's prime minister says he will go. Reports attribute the fall to many factors.",
+  "actor": "Keir Starmer",
+  "pressure": 1,
+  "trump_response": null,
+  "status": "established",
+  "sources": [
+   "https://www.bbc.co.uk/news/live/ckger03mrl0t",
+   "https://www.pbs.org/newshour/politics/pressure-builds-as-starmer-rejects-calls-to-resign-over-mandelson-appointment-in-epstein-fallout"
+  ],
+  "raw_ids": [],
+  "id": "F058"
+ },
+ {
+  "date": "2026-07-15",
+  "title": "Vance tells Rogan the administration bungled it",
+  "summary": "The vice president concedes that communication about the files went wrong and puts most of the blame on Bondi.",
+  "actor": "JD Vance",
+  "pressure": 1,
+  "trump_response": null,
+  "status": "established",
+  "sources": [
+   "https://www.pbs.org/newshour/politics/trump-administration-screwed-up-epstein-files-communication-vance-says"
+  ],
+  "raw_ids": [
+   "R05761"
+  ],
+  "id": "F059"
+ },
+ {
+  "date": "2026-07-15",
+  "title": "Massie and Khanna launch Transparency Act II",
+  "summary": "The follow-up bill would let states and victims sue the Justice Department over withheld or improperly redacted files.",
+  "actor": "Thomas Massie",
+  "pressure": 1,
+  "trump_response": null,
+  "status": "established",
+  "sources": [
+   "https://www.congress.gov/bill/119th-congress/house-bill/9694",
+   "https://www.courier-journal.com/story/news/politics/2026/07/20/massie-khanna-introduce-second-epstein-files-transparency-bill/90980753007/",
+   "https://www.koin.com/news/politics/oregon-senator-merkley-second-epstein-files-act/"
+  ],
+  "raw_ids": [
+   "R05764"
+  ],
+  "id": "F060"
+ },
+ {
+  "date": "2026-09-09",
+  "title": "European investigators say DOJ ignores requests",
+  "summary": "Police agencies in Europe looking into Epstein-related crimes say Trump's Justice Department has not answered their appeals for help.",
+  "actor": "European law enforcement",
+  "pressure": 1,
+  "trump_response": null,
+  "status": "alleged",
+  "sources": [
+   "https://www.washingtonpost.com/world/2026/09/09/europeans-investigating-epstein-say-doj-has-not-agreed-requests-help/"
+  ],
+  "raw_ids": [
+   "R05896"
+  ],
+  "id": "F061"
+ },
+ {
+  "date": "2026-10-26",
+  "title": "House Democrats demand a special counsel",
+  "summary": "Judiciary Committee Democrats issue an unsigned 50-page staff report and seek an independent probe of Trump, Blanche and the department's handling. The report relies partly on unsubstantiated claims; Trump has denied all accusations, and no criminal wrongdoing has been established.",
+  "actor": "House Judiciary Democrats",
+  "pressure": 2,
+  "trump_response": null,
+  "status": "disputed",
+  "sources": [
+   "https://www.ms.now/news/house-judiciary-democrats-report-trump-epstein-files",
+   "https://www.nytimes.com/2026/10/26/us/democrats-special-counsel-trump-epstein.html"
+  ],
+  "raw_ids": [
+   "R06059"
+  ],
+  "id": "F062"
+ },
+ {
+  "date": "2026-11",
+  "title": "McEntee blames Wiles for blocked release",
+  "summary": "In a viral video, adviser John McEntee claims Wiles stopped an early release of the files. Greene disputes this and says the responsibility was Trump's.",
+  "actor": "John McEntee",
+  "pressure": 1,
+  "trump_response": null,
+  "status": "disputed",
+  "sources": [
+   "https://www.hindustantimes.com/world-news/us-news/marjorie-taylor-greene-claims-trump-personally-blocked-release-of-epstein-files-mar-a-lago-will-get-hurt-101795123570203.html",
+   "https://www.rawstory.com/trump-epstein-2678468085/"
+  ],
+  "raw_ids": [],
+  "id": "F063"
+ },
+ {
+  "date": "2026-11",
+  "title": "Boebert defeat completes petition signers' losses",
+  "summary": "Lauren Boebert loses her seat to Democrat Eileen Laubacher. Of the four Republicans who signed the petition, one resigned, two lost primaries and one lost the general election; CNN cautions against blaming the files alone.",
+  "actor": "Lauren Boebert",
+  "pressure": 0,
+  "trump_response": "Had said in May that he would back a primary challenger to her in 2028.",
+  "status": "established",
+  "sources": [
+   "https://www.cnn.com/2026/11/09/politics/lauren-boebert-lose-reelection-eileen-laubacher",
+   "https://www.cnn.com/2026/06/10/politics/nancy-mace-sc-defeat-analysis",
+   "https://coloradonewsline.com/briefs/trump-boebert-too-late-primary-challenger/"
+  ],
+  "raw_ids": [],
+  "id": "F064"
+ },
+ {
+  "date": "2026-11-10",
+  "title": "Republican report says Trump was not involved",
+  "summary": "Republicans on House Oversight publish their own report saying Trump had no part in Epstein's criminal operation, two weeks after the Democrats' version.",
+  "actor": "House Oversight Republicans",
+  "pressure": -2,
+  "trump_response": null,
+  "status": "disputed",
+  "sources": [
+   "https://www.politico.com/news/2026/11/10/house-oversight-republican-epstein-report-01158414"
+  ],
+  "raw_ids": [],
+  "id": "F065"
+ },
+ {
+  "date": "2026-11-30",
+  "title": "Journal sues Trump for legal costs",
+  "summary": "After winning dismissal of the birthday note case, the newspaper seeks more than $1 million in fees and court costs from Trump.",
+  "actor": "The Wall Street Journal",
+  "pressure": 1,
+  "trump_response": null,
+  "status": "established",
+  "sources": [
+   "https://www.cnn.com/2026/12/01/media/wall-street-journal-murdoch-trump-lawsuit-epstein-slapp"
+  ],
+  "raw_ids": [
+   "R06149"
+  ],
+  "id": "F066"
+ },
+ {
+  "date": "2026-12-02",
+  "title": "Congress passes the second transparency act",
+  "summary": "The Senate clears the bill unanimously a day after the House approves it 419-4, sending Trump a measure designed to enforce the first law.",
+  "actor": "US Congress",
+  "pressure": 3,
+  "trump_response": null,
+  "status": "established",
+  "sources": [
+   "https://www.npr.org/2026/12/02/nx-s1-6061936/jeffrey-epstein-transparency-house-congress",
+   "https://www.nytimes.com/2026/12/01/us/politics/epstein-files-bill-house.html"
+  ],
+  "raw_ids": [
+   "R06155"
+  ],
+  "id": "F067"
+ },
+ {
+  "date": "2026-12-16",
+  "title": "Trump vetoes bill twenty minutes before deadline",
+  "summary": "Trump rejects the act at 11:40 pm, just before it would have become law unsigned. Members of both parties condemn the veto.",
+  "actor": "Donald Trump",
+  "pressure": 3,
+  "trump_response": "Called the bill \"patently unconstitutional\" and said it would not add transparency.",
+  "status": "established",
+  "sources": [
+   "https://www.nytimes.com/2026/12/16/us/politics/trump-epstein-bill.html",
+   "https://www.politico.com/news/2026/12/16/trump-veto-epstein-files-bill-01217452",
+   "https://www.axios.com/2026/12/17/trump-epstein-files-veto-republican-react-rage",
+   "https://www.reuters.com/world/trump-vetoes-legislation-requiring-release-epstein-files-2026-12-17/"
+  ],
+  "raw_ids": [
+   "R06200"
+  ],
+  "id": "F068"
+ },
+ {
+  "date": "2026-12-17",
+  "title": "Congress overrides veto by record margins",
+  "summary": "The House votes 415-5 and the Senate 98-1 to make the act law, the widest override margins recorded in either chamber.",
+  "actor": "US Congress",
+  "pressure": 3,
+  "trump_response": "Said he would veto the measure again if it came back.",
+  "status": "established",
+  "sources": [
+   "https://www.nbcnews.com/politics/congress/house-votes-override-trumps-veto-epstein-files-enforcement-bill-rcna615136",
+   "https://thehill.com/homenews/senate/6288031-trump-epstein-files-bill-override/",
+   "https://www.nbcnews.com/politics/donald-trump/live-blog/live-updates-trump-vetoes-epstein-files-bill-setting-showdown-congress-rcna615138"
+  ],
+  "raw_ids": [
+   "R06205"
+  ],
+  "id": "F069"
+ },
+ {
+  "date": "2026-12-17",
+  "title": "Victims and Oklahoma sue under new law",
+  "summary": "Within hours complainants file cases seeking withheld documents and compensation for exposed identities. Oklahoma's attorney general, Gentner Drummond, follows a day later with the first state suit against Blanche.",
+  "actor": "Epstein complainants",
+  "pressure": 2,
+  "trump_response": null,
+  "status": "established",
+  "sources": [
+   "https://www.cbsnews.com/news/epstein-files-law-trump-veto-lawsuits/",
+   "https://www.aol.com/articles/justice-department-faces-legal-headaches-202707000.html",
+   "https://www.kosu.org/local-news/2026-12-18/drummond-sues-doj-for-unreleased-records-after-new-epstein-files-transparency-act"
+  ],
+  "raw_ids": [
+   "R06207",
+   "R06213"
+  ],
+  "id": "F070"
+ }
+]
