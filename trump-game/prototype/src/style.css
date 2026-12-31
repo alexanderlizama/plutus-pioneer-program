@@ -119,3 +119,4 @@ i>b{display:block;height:100%;background:currentColor;transition:width .5s}.res 
 @media(min-width:820px){.fl{height:44px}.fl.top{height:48px}}
 .fd:not(:has(.prc)) .go{position:sticky;bottom:10px;z-index:1;box-shadow:0 0 0 10px #fff}#top .twb .dot{background:#c4161c;border-color:#fff;color:#fff}#top .twb .dot:after{display:none}
 @media(max-height:740px){.tw{padding-top:30px}.ant{height:24px;top:6px}.fl{height:37px}.fl.top{height:39px}.fl svg{width:22px}.sgn{font-size:17px}.bdy{padding:5px;gap:4px}.lob{padding:4px 4px 6px}#sheet.tower .in{gap:8px}#sheet.tower .hd{padding:10px 0 0}}
+#sheet.tower .hd{z-index:4;margin:0 -18px;padding-left:18px;padding-right:18px}
