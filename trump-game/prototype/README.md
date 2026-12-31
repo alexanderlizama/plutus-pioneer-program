@@ -1,12 +1,15 @@
 # Prototyp: vecka 1–20, januari–juni 2017
 
-Öppna `index.html` i en webbläsare. Allt ligger i en fil. Typsnitten hämtas från Google Fonts om det finns nät.
+Öppna `index.html` i en webbläsare. Allt ligger i en fil. Den hämtar inget från nätet.
 
-- `src/data.js`: händelser, personer, länder och inläggsmallar
+- `src/briefs.js`: all text i händelsekorten, ordlistan och kartklottret
+- `src/data.js`: siffror och följder, personer, länder och inläggsmallar
 - `src/engine.js`: regler och balans, utan gränssnitt
-- `src/ui.js`, `src/style.css`, `src/shell.html`: telefonen
-- `src/map.json`: världskarta från Natural Earth via world-atlas (fri att använda)
+- `src/mapview.js`: ritar världskartan och USA-kartan
+- `src/ui.js`, `src/style.css`, `src/shell.html`: kort, telefon och styrning
+- `src/map.json`: världskarta från Natural Earth via world-atlas (fri att använda). `src/us.json`: USA via us-atlas (ISC)
+- `src/fonts/`: Archivo (OFL) och Permanent Marker (Apache 2.0)
 - `python3 build.py` bygger `index.html`. Verkliga kort hämtar datum, sammanfattning och källa ur `../research/events.json`.
-- `node test.js` spelar 8 500 omgångar och visar hur ofta olika spelstilar klarar sig.
+- `node test.js [spelstil]` spelar upp till 10 000 omgångar och visar hur ofta olika spelstilar klarar sig.
 
 Repliker, inlägg och reaktioner är påhittade. Lojalitet och kompetens är satiriska spelvärden.

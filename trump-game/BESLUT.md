@@ -10,11 +10,27 @@
 - Förslag: slutskärmen är telefonens skärmtidsrapport med hela kedjan av beslut.
 
 ## Form
-- Skärmen är Trumps telefon: inlägg, meddelanden, karta, nyheter och filer.
+- **Huvudvyn är en stor världskarta** (ändrat efter första prototypen). Den ser ut som en skolkarta som Trump klottrat på med tuschpenna. Klottret växer med besluten.
+- Händelser är nålar där de sker. Guld = ditt, rött = under press.
+- Tryck på USA för att zooma in: landet plus Washington, där spärrarna är byggnader som spricker och går sönder.
+- Telefonen fälls upp över kartan: gruppchatt, inlägg, nyheter, kretsen, filerna.
 - En tur = en vecka, cirka 2 minuter: svara, agera, posta, se följderna.
 - 519 veckor till december 2026, cirka 17 timmar. Därefter oändligt.
 - Inlägg byggs av delar: mål + budskap + ton.
 - Spelaren har full kontroll. Lågt ego låser sansade svar.
+
+## Händelsekort
+- Titel, plats och datum. Sedan "What's happening?" och "Why does it matter?" i saklig ton, därefter rådgivarens replik.
+- Varje val säger vad du gör, vad du kan vänta dig, vilka mätare som rör sig och en antydd risk.
+- Svåra begrepp går att trycka på för en förklaring.
+- Efter valet: vad du gjorde bredvid vad som hände på riktigt, med källa.
+- Allt i spelet är på engelska.
+
+## Drag mot länder
+- **Ta över:** femstegstrappan.
+- **Handel:** tull på allt, tull på en vara, handelsavtal. Landet kan svara med egna tullar.
+- **Allianser:** pakt, bas, betalt för skydd, lämna Nato. Missnöjda allierade sluter sig samman.
+- **Dolt spel:** opposition, rykten, mutor, avlyssning. Gör allt annat lättare tills det läcker.
 
 ## System
 - **Resurser:** Makt, MAGA-basen, Pengar (statens och egna), Ego.
