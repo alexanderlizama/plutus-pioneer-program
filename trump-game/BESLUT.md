@@ -140,3 +140,10 @@ Senare svar (formulär):
 - **2028:** det stora valet. Lämna, utse arvtagare, ändra grundlagen, ställa in valet eller sitta kvar. Vad som går beror på vad du byggt.
 - **Ledare:** byts som i verkligheten, om du inte stört. Efter 2026 är nya ledare påhittade.
 - **Ordning nu:** golfen, sedan armén och ICE, sedan åren.
+
+### Armén och ICE
+
+- **Skötsel:** att värva, flytta eller använda en styrka är ett av valen för veckans enda drag.
+- **Strider:** fler enheter på plats ger bättre chans, som visas i procent. Sedan kommer följderna i veckor: motstånd, kostnader och kistor.
+- **ICE i städerna:** en rapport med siffror och beröm. Zoomar man in ser man vad som blev tomt. Inga skämt.
+- **Olagliga order:** en general kan säga nej öppet. Backa, sparka generalen eller skicka ICE i stället. Varje lojal ersättare gör nästa nej ovanligare.

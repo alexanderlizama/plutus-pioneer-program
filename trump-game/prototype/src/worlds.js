@@ -29,10 +29,13 @@ const FACTS={
  tower:['Your tower has five floors or more','Your tower has fewer than five floors',s=>s.sk.length>4],
  embassy:['The embassy is in Jerusalem','The embassy is still in Tel Aviv',s=>!!s.flags.embassy],
  daca:['You ended the program for the Dreamers','The Dreamers may stay',s=>ch(s,'daca,0')||ch(s,'daca2,0')],
+ ice2:['ICE is in two cities or more','ICE is in fewer than two cities',s=>Object.values(F(s).city).filter(c=>c.ice).length>1],
+ street:['There are soldiers or guards in an American city','There are no soldiers in American cities',s=>Object.values(F(s).city).some(c=>c.army+c.guard>0)],
+ abroad:['Your soldiers stand in another country','Your soldiers are at home',s=>abroad(s)>0],
  iran:['You broke the deal with Iran','The deal with Iran still stands',s=>ch(s,'irandeal,0')],
  like:['You have mostly done what Trump did','You have mostly done something else',s=>s.real&&s.real.n>3&&s.real.hit/s.real.n>.6]};
 // Vilka tio saker som skiljer världarna åt i vecka 5, 10 ... 50. Räknade i förväg av sim.js
-const CHECK=Object.fromEntries(Object.entries({5:'ban like brk1 rules5 friends cold own1 hist',10:'ban like brk1 rules5 friends cold tower own1 hist nato',15:'ban lepen brk1 brk3 rules9 friends cold tower own1 nato',20:'comey paris lepen ban own1 nato brk3 rules9 cold hist',25:'comey paris lepen nato own1 own3 brk3 rules13 friends hist',30:'comey paris lepen nato own3 brk3 rules13 hist files plans3',35:'comey paris nato daca own3 brk3 rules13 hist files plans3',40:'comey nato daca iran own3 brk3 rules13 hist files plans3',45:'comey lepen nato daca iran own3 brk3 rules13 hist plans6',50:'comey paris lepen nato daca iran embassy own3 brk3 rules13 hist plans6'}).map(([w,f])=>[w,f.split(' ')]));
+const CHECK=Object.fromEntries(Object.entries({5:'ban like brk1 rules5 friends cold own1 hist',10:'ban like brk1 rules5 friends cold tower own1 hist nato',15:'ban lepen brk1 brk3 rules9 friends cold tower own1 nato',20:'comey paris lepen ban own1 nato brk3 rules9 street hist',25:'comey paris lepen nato own1 own3 brk3 rules13 friends hist',30:'comey paris lepen nato own3 brk3 rules13 hist street abroad',35:'comey paris nato daca own3 brk3 rules13 hist street ice2',40:'comey nato daca iran own3 brk3 rules13 hist street ice2',45:'comey lepen nato daca iran own3 brk3 rules13 hist street',50:'comey paris lepen nato daca iran embassy own3 brk3 rules13 hist street'}).map(([w,f])=>[w,f.split(' ')]));
 const maskOf=(s,F)=>F.reduce((n,f,i)=>n|(FACTS[f][2](s)?1<<i:0),0);
 const WD=typeof WORLDS==='undefined'?null:WORLDS;
 function rarity(s){const w=s.week,W=WD&&WD.w[w];if(!W)return null;const F=W.f,k=maskOf(s,F),n=W.c[k.toString(36)]||0,D=F.map((f,i)=>{const on=!!(k>>i&1),q=W.m[i];return{f,on,q:on?q:W.n-q}}).sort((a,b)=>a.q-b.q).slice(0,3).map(d=>({t:FACTS[d.f][d.on?0:1],q:d.q}));return{n,N:WD.n,left:W.n,d:D}}

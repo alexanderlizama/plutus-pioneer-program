@@ -150,3 +150,12 @@ i>b{display:block;height:100%;background:currentColor;transition:width .5s}.res 
 .gd{display:flex;justify-content:space-between;border-block:1.5px solid var(--ink);padding:9px 0}.gd small{display:block;color:var(--mut)}.gd b{font-size:21px;font-weight:850}
 .wd1{display:flex;gap:12px;align-items:flex-start;border-top:1px solid var(--line);padding-top:9px}.wd1 .av{flex:none}.wd1 small{color:var(--mut);display:block}.wd1 p{margin:2px 0 0;font-size:15px}
 #sheet.golf .in>h2{padding-top:18px;line-height:1.2;overflow:visible}
+/* --- Styrkorna */
+.fcs{display:flex;gap:14px;align-items:center;margin-bottom:4px}.fcs svg{width:44px;flex:none}.fcs>span>b{display:block;font-size:17px}
+.ctl{display:grid;grid-template-columns:1fr 1fr;gap:8px}.ctl button{border:1.5px solid var(--ink);border-radius:3px;padding:9px 11px;text-align:left;min-height:52px}.ctl b,.ctl span{display:block}.ctl span{font-size:14px;color:var(--mut)}
+.cn{font:600 11.500px Archivo,sans-serif;text-anchor:middle;fill:#17120f;paint-order:stroke;stroke:#f3e6a8;stroke-width:3px}.cty{cursor:pointer}
+.pla{width:100%;display:block}figure{margin:0}figcaption{padding-top:9px;font-family:"Source Serif",serif;font-size:17px;line-height:1.45}
+.rep{border:1.5px solid #8b8b94;padding:11px 14px}.rep small,.rep span{display:block}.rep b{font-size:40px;font-weight:850;line-height:1.1}.rep p{margin:6px 0 0}
+.sol .ctl button,.sol .ch{border-color:#8b8b94}
+.tabs{grid-template-columns:repeat(6,auto)}.tabs button{font-size:13.500px}
+.sol .fine,.sol .ctl span{color:#b5b5bd}#sheet.sol .ch:disabled{color:#a3a3ad;opacity:1;background:none}#sheet.sol .ch:disabled *{color:#a3a3ad}
