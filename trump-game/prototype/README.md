@@ -6,9 +6,10 @@
 - `src/data.js`: siffror och följder, personer, länder och inläggsmallar
 - `src/engine.js`: regler och balans, utan gränssnitt
 - `src/mapview.js`: ritar världskartan och USA-kartan
+- `src/faces.js`: rådgivarnas porträtt och Mount Rushmore
 - `src/ui.js`, `src/style.css`, `src/shell.html`: kort, telefon och styrning
 - `src/map.json`: världskarta från Natural Earth via world-atlas (fri att använda). `src/us.json`: USA via us-atlas (ISC)
-- `src/fonts/`: Archivo (OFL) och Permanent Marker (Apache 2.0)
+- `src/fonts/`: Archivo och Source Serif 4 (OFL) samt Permanent Marker (Apache 2.0)
 - `python3 build.py` bygger `index.html`. Verkliga kort hämtar datum, sammanfattning och källa ur `../research/events.json`.
 - `node test.js [spelstil]` spelar upp till 10 000 omgångar och visar hur ofta olika spelstilar klarar sig.
 

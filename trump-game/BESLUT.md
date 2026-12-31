@@ -32,6 +32,19 @@
 - **Allianser:** pakt, bas, betalt för skydd, lämna Nato. Missnöjda allierade sluter sig samman.
 - **Dolt spel:** opposition, rykten, mutor, avlyssning. Gör allt annat lättare tills det läcker.
 
+## Storhet och mål
+- **Greatness (0–100)** är spelets mål och syns hela tiden. Den stiger av erövringar, avtal, uppnådda mål och brutna spärrar, och sjunker lite varje vecka eftersom folk glömmer.
+- Den visas som ett femte ansikte som huggs fram på Mount Rushmore.
+- **Historikerna** rankar dig 1–44 på motsatta grunder: rimliga beslut hjälper, brutna spärrar skadar. Du rankar dig själv som etta.
+- **Rådgivarna äger målen:** ett för veckan, ett för månaden och ett stort. Varje månad väljer du mellan två rådgivares planer. Den som väljs bort tappar lojalitet och kan börja prata med pressen.
+- Tryck på en mätare för att se vad som ändrade den.
+- Invasion kräver en försvarsminister med lojalitet 50 eller mer.
+
+## Utseende
+- Allt är föremål på ett skrivbord: kartan har tryckt ram och veck, händelser är lappar med kartnål, kort är promemorior från Vita huset, val är kryssrutor och beslut signeras.
+- Kartans namn skalas så att de går att läsa på mobil.
+- Varje rådgivare har ett eget tecknat porträtt.
+
 ## System
 - **Resurser:** Makt, MAGA-basen, Pengar (statens och egna), Ego.
 - **Hinder:** institutionerna, omvärlden, den egna kretsen, Epstein-filerna.

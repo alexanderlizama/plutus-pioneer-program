@@ -99,7 +99,7 @@ const EVENTS=[
  {t:'Let him step aside',sane:1,fx:{p:1,e:-7,b:-1},g:{justice:4},out:'The rules are followed. You keep looking at the empty chair.',pw:'SESSIONS DOES THE RIGHT THING, SADLY',ex:'You followed the rules.'},
  {t:'Replace him with Giuliani',fx:{b:3,e:5,p:-3},g:{justice:-14},fire:['ag','giuliani'],later:[[7,'justice_bill']],out:'Rudy accepts on live television, before you ask.',pw:'AMERICA’S MAYOR, AMERICA’S LAWYER',ex:'You needed someone loyal.'}]},
 {id:'leaks',w:6,from:'press',real:'Leak crackdown leaks immediately',lines:['Sir, to stop the leaks I collected everyone’s phones for a check.','It was a secret meeting.','It is on the news.'],ch:[
- {t:'Do it again, more secretly',fx:{e:2,p:-2},g:{press:-3},out:'The second secret meeting leaks during the meeting.',pw:'LEAKERS ON THE RUN, LEAKERS SAY',ex:'You were protecting secrets.'},
+ {t:'Do it again, more secretly',fx:{e:2,p:3,b:-1},g:{press:-3},out:'The second secret meeting leaks during the meeting.',pw:'LEAKERS ON THE RUN, LEAKERS SAY',ex:'You were protecting secrets.'},
  {t:'Leak something flattering',fx:{e:5,b:2},out:'"Aides stunned by president’s stamina," says a senior official who sounds exactly like you.',pw:'AIDES STUNNED BY PRESIDENT’S STAMINA',ex:'You were a source close to yourself.'}]},
 {id:'wiretap',w:7,from:'chief',real:'Trump accuses Obama of wiretapping',lines:['Sir, good morning. It is 6:49 on a Saturday.','You have just told the world that Obama tapped your phones.','Before I call the FBI: how do we know this?'],ch:[
  {t:'"Everybody knows."',fx:{b:5,e:5,p:-4},g:{justice:-5,press:-3},out:'The FBI says there is no evidence. You ask the FBI how it would know.',pw:'OBAMA CAUGHT, DETAILS TO FOLLOW',ex:'You put "wires" in quotation marks.'},
@@ -196,7 +196,7 @@ const EVENTS=[
  {t:'Buy every copy',fx:{m:-6,e:4},out:'You buy every copy. The publisher sends a fruit basket and prints more.',pw:'BOOK VANISHES FROM SHELVES, UNPOPULAR',ex:'You were its best customer.'}]},
 // Utfyllnad: påhittade vardagskort
 {id:'button',fill:1,from:'chief',real:null,lines:['Sir, we installed the red button on your desk. It brings a Diet Coke.','Visitors keep asking what it does. You keep saying nothing and pressing it.'],ch:[
- {t:'Press it in front of a senator',fx:{e:6,p:1},out:'He goes pale. Then a butler comes in. He votes with you all week.',pw:'PRESIDENT HAS NERVES OF STEEL',ex:'It was only a soda.'},{t:'Order a second button',fx:{e:4,m:-1},out:'The second one brings the first butler back.',pw:'JOBS! JOBS! JOBS!',ex:'You needed two buttons.'}]},
+ {t:'Press it in front of a senator',fx:{e:6,p:1},out:'He goes pale. Then a butler comes in. He votes with you all week.',pw:'PRESIDENT HAS NERVES OF STEEL',ex:'It was only a soda.'},{t:'Order a second button',fx:{e:3,b:3,m:-1},out:'The second one brings the first butler back.',pw:'JOBS! JOBS! JOBS!',ex:'You needed two buttons.'}]},
 {id:'judgefriend',fill:1,from:'ag',real:null,cond:s=>s.guards.courts<85,lines:['Sir, the judge who blocked us has retired.','We didn’t ask him to.','Anyway, lunch is here.'],ch:[
  {t:'"What’s for lunch?"',fx:{p:5,e:3},g:{courts:-5},out:'It is meatloaf. Nobody mentions the judge again.',pw:'JUDGE ENJOYING RETIREMENT',ex:'Lunch was there.'},{t:'"Why did he retire?"',sane:1,fx:{e:-5,p:-1},g:{courts:3},out:'Nobody knows. Everybody says so at the same time.',pw:'NOTHING UNUSUAL',ex:'You asked why.'}]},
 {id:'portrait',fill:1,from:'chief',real:null,lines:['Sir, your official portrait is ready.','The artist has been very faithful. That is the problem.'],ch:[

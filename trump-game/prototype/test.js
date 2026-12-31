@@ -11,12 +11,12 @@ const bots={
 const seen=new Set(),used={};
 for(const e of G.EVENTS){assert(e.title&&e.what&&e.why&&e.say&&e.at,'beskrivning saknas '+e.id);for(const c of e.ch)assert(c.t&&c.exp&&c.out&&c.ex,'val saknar text '+e.id)}
 const bad=x=>/\{[cCLx]\}|undefined|NaN/.test(x);
-for(const b in bots){if(process.argv[2]&&process.argv[2]!==b)continue;const N=b==='random'?4000:1500,end={},sum={p:0,b:0,m:0,e:0,f:0};let own=0,wk=0,done=0,guard=0;
- for(let i=0;i<N;i++){const s=G.newGame(i+1);let n=0;while(!s.over&&n++<30){assert(s.msgs.length>=0&&s.msgs.length<=2);
+for(const b in bots){if(process.argv[2]&&process.argv[2]!==b)continue;const N=b==='random'?4000:1500,end={},sum={p:0,b:0,m:0,e:0,f:0};let gr=0,hi=0,own=0,wk=0,done=0,guard=0;
+ for(let i=0;i<N;i++){const s=G.newGame(i+1);let n=0;if(b!=='sane')G.pickGoal(s,'b_canal');while(!s.over&&n++<30){if(s.goals.pitch.length)G.pickGoal(s,s.goals.pitch[0]);assert(s.goals.week&&s.great>=0&&s.great<=100&&s.hist>=0&&s.hist<=100);assert(s.msgs.length>=0&&s.msgs.length<=2);
    bots[b].pre&&bots[b].pre(s);s.msgs.forEach((x,i)=>{const e=G.EV[x.id];seen.add(x.id);const o=e.ch.filter(c=>!G.locked(s,c));assert(o.length,'låst kort '+e.id);G.choose(s,i,e.ch.indexOf(bots[b].c(s,o)))});
    const a=bots[b].map(s);a[0]==='x'?G.mapAct(s,'uk','skip'):(G.mapAct(s,...a)?used[a[1]]=(used[a[1]]||0)+1:0);const q=bots[b].post(s);if(!G.sendPost(s,...q,i))G.skipPost(s);
    assert(G.ready(s));G.endWeek(s);for(const i of s.last.items)assert(!bad((i.led||'')+(i.pw||'')),JSON.stringify(i));for(const l of s.log)assert(!bad(l.t+l.ex),JSON.stringify(l));for(const k in s.res)assert(s.res[k]>=0&&s.res[k]<=100&&!Number.isNaN(s.res[k]),k);JSON.parse(JSON.stringify(s));if(!s.over)G.nextWeek(s)}
-  assert(s.over);end[s.over]=(end[s.over]||0)+1;wk+=s.week;own+=Object.values(s.countries).filter(c=>c.owned).length;guard+=Object.values(s.guards).reduce((a,b)=>a+b)/6;if(s.over==='demo'){done++;for(const k in s.res)sum[k]+=s.res[k];sum.f+=s.files}}
- console.log(b.padEnd(9),'klarar 20 v:',(done/N*100).toFixed(0)+'%','snitt vecka',(wk/N).toFixed(1),'länder',(own/N).toFixed(2),'spärrar',(guard/N).toFixed(0),'slut',JSON.stringify(end),'medel',Object.entries(sum).map(([k,v])=>k+':'+(v/(done||1)).toFixed(0)).join(' '))}
+  assert(s.over);end[s.over]=(end[s.over]||0)+1;wk+=s.week;gr+=s.great;hi+=s.hist;own+=Object.values(s.countries).filter(c=>c.owned).length;guard+=Object.values(s.guards).reduce((a,b)=>a+b)/6;if(s.over==='demo'){done++;for(const k in s.res)sum[k]+=s.res[k];sum.f+=s.files}}
+ console.log(b.padEnd(9),'klarar 20 v:',(done/N*100).toFixed(0)+'%','snitt vecka',(wk/N).toFixed(1),'storhet',(gr/N).toFixed(0),'historiker',(hi/N).toFixed(0),'länder',(own/N).toFixed(2),'spärrar',(guard/N).toFixed(0),'slut',JSON.stringify(end),'medel',Object.entries(sum).map(([k,v])=>k+':'+(v/(done||1)).toFixed(0)).join(' '))}
 console.log('aldrig sedda kort:',G.EVENTS.map(e=>e.id).filter(x=>!seen.has(x)));
 console.log('drag:',JSON.stringify(used));

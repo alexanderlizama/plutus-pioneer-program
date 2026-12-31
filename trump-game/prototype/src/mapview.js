@@ -10,24 +10,30 @@ const COL=(()=>{const o={};MAP.forEach(([n,,c])=>{const near=MAP.filter(m=>o[m[0
 const wob=(a,i)=>a+Math.sin(i*12.9898)*1.4;
 const ring=(x,y,rx,ry)=>{let d='';for(let i=0;i<=15;i++){const a=-2+i*.46,k=1+i*.008;d+=(i?'L':'M')+(x+Math.cos(a)*rx*k+wob(0,i)*.25).toFixed(1)+','+(y+Math.sin(a)*ry*k+wob(0,i+3)*.25).toFixed(1)}return `<path class="ink" d="${d}"/>`};
 const word=(x,y,t,s=10,r=-5,c='')=>`<text class="mk ${c}" x="${x}" y="${y}" font-size="${s}" transform="rotate(${r} ${x} ${y})">${t}</text>`;
-const LAB={greenland:[0,0],canada:[-4,-4],mexico:[-4,3],panama:[-6,14],venezuela:[6,2],cuba:[14,-3],russia:[20,8],china:[0,2],nk:[18,-7],iran:[0,2],germany:[4,3],uk:[-13,2],sweden:[-1,-6],australia:[0,4]};
+const LAB={greenland:[0,0],canada:[-4,-4],mexico:[-4,3],panama:[-6,14],venezuela:[6,2],cuba:[14,-3],russia:[20,8],china:[0,2],nk:[-3,-8],iran:[0,2],germany:[4,3],uk:[-13,2],sweden:[-1,-6],australia:[0,4]};
 const SIZE={greenland:9,canada:12,russia:13,china:10,australia:11,mexico:7.5,iran:6.5,venezuela:5.5,panama:5.5,cuba:5.5,nk:5,germany:5,uk:5,sweden:5};
+const SHORT={uk:'Britain',nk:'N. Korea'};
+// Etikettgrupp: skalas upp vid utzoomning så att texten aldrig blir oläslig
+const lg=(x,y,s,h)=>`<g class="lg" data-x="${x}" data-y="${y}" data-f="${s}" transform="translate(${x} ${y})">${h}</g>`;
+const FOLDS=[250,500,750].map(x=>`<path d="M${x} -600V1200"/>`).join('')+[173,346].map(y=>`<path d="M-400 ${y}H1400"/>`).join('');
+const COKE=[[60,330,3],[880,420,7],[430,300,12],[700,400,16]];
 function worldSVG(S,sel){
  const by=Object.fromEntries(Object.entries(COUNTRIES).map(([k,c])=>[c.map,k]));
  let g='';for(let x=-400;x<=1400;x+=62.5)g+=`M${x},-600V1200`;for(let y=-600;y<=1200;y+=62.5)g+=`M-400,${y}H1400`;
  let h=`<defs><pattern id="hx" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(48)"><path d="M0 0V5" stroke="#c4161c" stroke-width="1.7"/></pattern><pattern id="gx" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(-40)"><rect width="7" height="7" fill="#e3ab1c"/><path d="M0 0V7" stroke="#f6cf57" stroke-width="2.4"/></pattern></defs><path class="grid" d="${g}"/><g class="land">`;
  for(const[n,d]of MAP){const k=by[n],us=n==='United States of America';h+=`<path d="${d}" fill="${LANDCOL[COL[n]]}" data-n="${n}"${k===sel&&k?' class="sel"':''}/>`;const c=k&&S&&S.countries[k];if(us)h+=`<path d="${d}" fill="url(#gx)" pointer-events="none"/>`;else if(c&&c.owned)h+=`<path d="${d}" fill="url(#gx)" pointer-events="none"/>`;else if(c&&c.step)h+=`<path d="${d}" fill="url(#hx)" pointer-events="none" opacity="${.3+.17*c.step}"/>`}
  h+='</g><g class="print" pointer-events="none"><text x="395" y="188" font-size="11" class="sea">Atlantic Ocean</text><text x="95" y="255" font-size="12" class="sea">Pacific Ocean</text><text x="655" y="330" font-size="10" class="sea">Indian Ocean</text>';
- for(const k in COUNTRIES){const[x,y]=PT[COUNTRIES[k].map],l=LAB[k];h+=`<text x="${x+l[0]}" y="${y+l[1]}" font-size="${SIZE[k]}">${COUNTRIES[k].n}</text>`}
+ for(const k in COUNTRIES){const[x,y]=PT[COUNTRIES[k].map],l=LAB[k];h+=lg(x+l[0],y+l[1],SIZE[k],`<text font-size="${SIZE[k]}">${SHORT[k]||COUNTRIES[k].n}</text>`)}
  h+=`</g><g pointer-events="none">${word(238,158,'USA',21,-6)}${word(240,171,'(GREAT!)',10,-4)}<path class="ink" d="M205 175q30-6 66-3"/>`;
- if(S){const used={},line=(k,t,s,r,c)=>{const p=placeXY(k),z=SIZE[k]||5,l=LAB[k]||[0,0],n=used[k]=(used[k]||0)+1;const f=Math.min(s||9,Math.max(5.2,z*.98));h+=word(p[0]+l[0],p[1]+l[1]+(k==='ocean'?0:n*f*1.3+1+(S.countries[k]&&S.countries[k].step&&!S.countries[k].owned?z*.75:0)),t,f,Math.sign(r)*2.5,c)};
-  for(const k in S.countries){const c=S.countries[k],p=placeXY(k),z=SIZE[k],l=LAB[k],w=COUNTRIES[k].n.length*z*.33;
-   if(c.owned){h+=`<path class="ink" d="M${p[0]+l[0]-w} ${p[1]+l[1]-z*.2}l${w*2}-${z*.3}"/>`;line(k,'MINE',12,-6)}
-   else{if(c.step)h+=ring(p[0]+l[0],p[1]+l[1]-z*.3,w+z*.7,z*1.25);if(c.step===2)line(k,'I want it',9,-5);if(c.step===3)line(k,'SOON',11,-7);if(c.step===4)line(k,'FRIDAY!!',11,-7,'red')}
+ h+=`</g><g class="folds" pointer-events="none">${FOLDS}</g>`;if(S)for(const[x,y,w]of COKE)if(S.week>=w)h+=`<g class="coke" pointer-events="none"><circle cx="${x}" cy="${y}" r="15"/><circle cx="${x+1}" cy="${y-.6}" r="13.6"/></g>`;h+='<g pointer-events="none">';
+ if(S){const buf={},used={},line=(k,t,s,r,c)=>{const p=placeXY(k),z=SIZE[k]||5,l=LAB[k]||[0,0],n=used[k]=(used[k]||0)+1;if(n>3)return;const f=Math.min(s||9,Math.max(5.2,z*.98));const b=buf[k]=buf[k]||{x:p[0]+l[0],y:p[1]+l[1],z,h:''};b.h+=word(0,k==='ocean'?0:n*f*1.25+1+(S.countries[k]&&S.countries[k].step&&!S.countries[k].owned?z*.75:0),t,f,Math.sign(r)*2.5,c)};
+  for(const k in S.countries){const c=S.countries[k],p=placeXY(k),z=SIZE[k],l=LAB[k],w=(SHORT[k]||COUNTRIES[k].n).length*z*.33;
+   if(c.owned){h+=lg(p[0]+l[0],p[1]+l[1],z,`<path class="ink" d="M${-w} ${-z*.2}l${w*2}-${z*.3}"/>`);line(k,'MINE',12,-6)}
+   else{if(c.step)h+=lg(p[0]+l[0],p[1]+l[1],z,ring(0,-z*.3,w+z*.7,z*1.25));if(c.step===2)line(k,'I want it',9,-5);if(c.step===3)line(k,'SOON',11,-7);if(c.step===4)line(k,'FRIDAY!!',11,-7,'red')}
    if(c.tariff&&!c.owned)line(k,c.tariff+'% tariff',8,4);if(c.goods&&!c.owned)line(k,'no '+COUNTRIES[k].good,7,3);if(c.deal&&!c.owned)line(k,'great deal',7,-3);if(c.base&&!c.owned)line(k,'my base',7,3);if(c.ally&&!COUNTRIES[k].ally)line(k,'my friend',7,-4);if(c.inf&&!c.owned)line(k,'TOP SECRET',7,6)}
   if(S.flags.natoOut)h+=word(455,95,'NATO',9,-8)+`<path class="ink" d="M440 96l32-9M441 88l30 7"/>`;
   if(S.flags.wall)h+=`<path class="ink wall" d="M189 190l5 5 4-3 5 6 4-3 5 5 4-3 5 6 4-2 4 6"/>`+word(181,201,'WALL',7,14);
-  for(const m of S.marks){const q=SCRAWL[m];if(q){if(q[0]==='ocean')h+=word(395,212,q[1],17,q[2]);else if(!(S.countries[q[0]]&&S.countries[q[0]].owned))line(q[0],q[1],8,q[2])}}}
+  for(const m of S.marks){const q=SCRAWL[m];if(q){if(q[0]==='ocean')h+=word(395,212,q[1],17,q[2]);else if(!(S.countries[q[0]]&&S.countries[q[0]].owned))line(q[0],q[1],8,q[2])}}for(const k in buf)h+=lg(buf[k].x,buf[k].y,buf[k].z,buf[k].h)}
  return h+'</g>'}
 // --- USA. Sju byggnader i Washington, fem orter på landkartan
 const DC={news:[105,92],wh:[300,86],polls:[495,92],justice:[105,232],capitol:[300,232],court:[495,232],pentagon:[190,372]};
