@@ -102,3 +102,18 @@ Så blev det:
 - Arkivarien skriver kortare ju fler regler som brutits. Till slut är kuvertet tomt.
 - Rådgivare med låg lojalitet kan säga upp sig. Tornets övre våningar får längre tid på sig, eftersom året är längre.
 - Reglernas fakta är kontrollerade mot Wikipedia och nyhetskällor, och varje regel länkar till Wikipedia. Påståenden som inte gick att belägga ströks eller mildrades. Nepotismlagen ansågs 2017 inte gälla Vita huset, och det säger spelet.
+
+## Nästa utbyggnad: från 2017 till framtiden (beslutat, inte byggt)
+
+Det användaren valde:
+
+- **Simuleringar:** miljontals spel körs i förväg. Spelaren får se hur ovanlig hans väg är. Resultaten används också för att göra följder och svårighet rimliga.
+- **The Real One:** ett fjärde livsmål. Kalendern följer verkligheten, varje rätt val bygger en svit och facit visas först efteråt.
+- **Tid:** verkligheten 2017–2026, därefter en påhittad framtid som formas av valen. Åren efter 2017 går snabbare, ungefär en månad per tur.
+- **Armén och ICE:** enheter på världskartan och USA-kartan. De kostar pengar och kan vägra order, skena eller byta sida.
+- **Board of Peace:** ett bord med stolar. Platser säljs eller skänks. Varje person ger en förmån och kräver en tjänst.
+- **Odödlighet:** spelet slutar inte. Allt färre minns vem du är, och slutet är att du själv väljer att sluta.
+- **Framtider:** övervakningsstaten, företagslandet, klimat och murar, samt det lyckliga undantaget (svårast).
+- **Trovärdighet:** allt fram till i dag bygger på källor. Framtiden får bara innehålla sådant som växer ur valen och ur forskning eller planer som finns.
+
+Mätt: ungefär 1 000 hela spel per sekund på fyra kärnor, alltså en miljon på en kvart (för 50 veckor). Av 59 verkliga val med facit träffar en slumpspelare 15 i snitt.
