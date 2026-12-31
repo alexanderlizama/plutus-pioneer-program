@@ -7,6 +7,7 @@
 - `src/engine.js`: regler och balans, utan gränssnitt
 - `src/mapview.js`: ritar världskartan och USA-kartan
 - `src/faces.js`: rådgivarnas porträtt och Mount Rushmore
+- `src/show.js`: guldstegen, Trump i andras bilder, livet på kartan, stora ögonblick och ljud (allt ljud görs i webbläsaren)
 - `src/ui.js`, `src/style.css`, `src/shell.html`: kort, telefon och styrning
 - `src/map.json`: världskarta från Natural Earth via world-atlas (fri att använda). `src/us.json`: USA via us-atlas (ISC)
 - `src/fonts/`: Archivo och Source Serif 4 (OFL) samt Permanent Marker (Apache 2.0)

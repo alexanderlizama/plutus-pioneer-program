@@ -43,7 +43,13 @@
 ## Utseende
 - Allt är föremål på ett skrivbord: kartan har tryckt ram och veck, händelser är lappar med kartnål, kort är promemorior från Vita huset, val är kryssrutor och beslut signeras.
 - Kartans namn skalas så att de går att läsa på mobil.
-- Varje rådgivare har ett eget tecknat porträtt.
+- Varje rådgivare har ett eget tecknat porträtt, och minen följer lojaliteten och dina val.
+- **Guldet tar över i fyra steg** när storhet, länder och brutna spärrar växer: skrivbord, förgyllt, palats, tron. Stegen går aldrig tillbaka. Promemorior blir proklamationer och sedan dekret.
+- **Trump syns bara i andras bilder:** tidningsomslag, tavla, frimärke, sedel, fana och staty. Bilderna blir fler med makten.
+- **Kartan lever:** fartygen blir färre med tullarna, krigsfartyg samlas vid press, och folk protesterar tills ingen längre vågar.
+- **Stora ögonblick** i helskärm när du tar ett land, sparkar någon, bryter en spärr eller når ett nytt guldsteg. Vid krig är skärmen svart, utan bild och ljud.
+- **Ljudet av rummet** är ett sorl som tystnar när spärrarna faller. Går att stänga av.
+- När pressen tystnat låter alla svar under dina inlägg likadant.
 
 ## System
 - **Resurser:** Makt, MAGA-basen, Pengar (statens och egna), Ego.
