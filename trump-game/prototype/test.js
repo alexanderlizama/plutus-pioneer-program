@@ -1,0 +1,18 @@
+// node test.js : spelar tusentals omgångar automatiskt och kontrollerar regler och balans
+const fs=require('fs'),p=__dirname+'/src/';const m={exports:{}};new Function('module',fs.readFileSync(p+'data.js','utf8')+fs.readFileSync(p+'engine.js','utf8'))(m);const G=m.exports,assert=require('assert');
+const R=a=>a[Math.floor(Math.random()*a.length)];
+const net=c=>Object.values(c.fx||{}).reduce((a,b)=>a+b,0);
+const bots={
+ random:{c:(s,o)=>R(o),map(s){const id=R(Object.keys(G.COUNTRIES)),c=s.countries[id];const a=R(['skip','tariff','charm','advance']);if(c.owned||a==='skip')return['x'];if(a==='advance'&&c.step===4)return[id,'take',R(['buy','squeeze','friend','invade'])];return[id,a,R([10,25,50])]},post(s){const k=R([...Object.keys(G.PRESETS.targets),...Object.keys(G.COUNTRIES)]);const t=(G.PRESETS.targets[k]||{t:'country'}).t;return[k,R(Object.keys(G.PRESETS.msgs[t])),R(['caps','many','night'])]}},
+ balanced:{c:(s,o)=>{const w=Object.fromEntries(Object.entries(s.res).map(([k,v])=>[k,v<25?3:v<45?1.5:.7]));return o.slice().sort((a,b)=>sc(b)-sc(a))[0];function sc(c){return Object.entries(c.fx||{}).reduce((n,[k,v])=>n+v*w[k],0)}},map(s){const c=s.countries.panama;if(!c.owned){return c.step===4?['panama','take','buy']:['panama','advance']}return['uk','charm']},post(s){return s.res.e<45?['me','brag','many']:s.res.p<35?['press','praise','statesman']:['press','threat','caps']}},
+ hawk:{pre(s){if(s.circle.defense==='mattis'&&s.week>=4)G.fireManual(s,'defense','pompeo')},c:(s,o)=>o[0],map(s){for(const id of['panama','greenland','venezuela','cuba']){const c=s.countries[id];if(!c.owned)return c.step===4?[id,'take','invade']:[id,'advance']}return['x']},post:()=>['dems','threat','night']},
+ sane:{c:(s,o)=>o.find(c=>c.sane)||o[o.length-1],map:()=>['uk','charm'],post:s=>s.res.e<45?['me','brag','many']:['me','victim','many']}};
+const seen=new Set();
+for(const b in bots){const N=b==='random'?4000:1500,end={},sum={p:0,b:0,m:0,e:0,f:0};let own=0,wk=0,done=0,guard=0;
+ for(let i=0;i<N;i++){const s=G.newGame(i+1);let n=0;while(!s.over&&n++<30){assert(s.msgs.length>=0&&s.msgs.length<=2);
+   bots[b].pre&&bots[b].pre(s);s.msgs.forEach((x,i)=>{const e=G.EV[x.id];seen.add(x.id);const o=e.ch.filter(c=>!G.locked(s,c));assert(o.length,'låst kort '+e.id);G.choose(s,i,e.ch.indexOf(bots[b].c(s,o)))});
+   const a=bots[b].map(s);a[0]==='x'?G.mapAct(s,'uk','skip'):G.mapAct(s,...a);const q=bots[b].post(s);if(!G.sendPost(s,...q,i))G.skipPost(s);
+   assert(G.ready(s));G.endWeek(s);for(const k in s.res)assert(s.res[k]>=0&&s.res[k]<=100&&!Number.isNaN(s.res[k]),k);JSON.parse(JSON.stringify(s));if(!s.over)G.nextWeek(s)}
+  assert(s.over);end[s.over]=(end[s.over]||0)+1;wk+=s.week;own+=Object.values(s.countries).filter(c=>c.owned).length;guard+=Object.values(s.guards).reduce((a,b)=>a+b)/6;if(s.over==='demo'){done++;for(const k in s.res)sum[k]+=s.res[k];sum.f+=s.files}}
+ console.log(b.padEnd(9),'klarar 20 v:',(done/N*100).toFixed(0)+'%','snitt vecka',(wk/N).toFixed(1),'länder',(own/N).toFixed(2),'spärrar',(guard/N).toFixed(0),'slut',JSON.stringify(end),'medel',Object.entries(sum).map(([k,v])=>k+':'+(v/(done||1)).toFixed(0)).join(' '))}
+console.log('aldrig sedda kort:',G.EVENTS.map(e=>e.id).filter(x=>!seen.has(x)));

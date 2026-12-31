@@ -4,6 +4,7 @@
 
 ## Ton och känsla
 - Svart satir med riktiga namn, tydligt märkt som satir.
+- Tonen mörknar: absurd 2017, torr när makten växer, kuslig när ingen säger emot.
 - Känslan på slutet: "Oj, vad lätt det gick."
 - Vid verkliga dödsfall tystnar skämten. Satiren riktas mot makten, aldrig offren.
 - Förslag: slutskärmen är telefonens skärmtidsrapport med hela kedjan av beslut.
@@ -19,8 +20,8 @@
 - **Resurser:** Makt, MAGA-basen, Pengar (statens och egna), Ego.
 - **Hinder:** institutionerna, omvärlden, den egna kretsen, Epstein-filerna.
 - **Epstein-filerna:** tickande mätare. Avledningar sänker den men fungerar sämre varje gång. Bara dokumenterad politisk hantering, inga påhittade brott.
-- **Kretsen:** lojalitet mot kompetens.
-- **Diktatur:** spärrar som faller en i taget. Varje spärr ger makt men tar bort ett skydd.
+- **Kretsen:** lojalitet mot kompetens. Fem poster ger effekterna, gruppchatten visar stämningen.
+- **Diktatur:** spärrar som faller en i taget. Makt nu, risk sen: varje spärr ger makt men tar bort ett skydd, och notan kommer många veckor senare.
 - **Erövring:** trappa i fem steg: skämt, krav, press, ultimatum, övertagande. Flera vägar: köp, ekonomi, marionett, invasion.
 - **Tagna länder:** varierar mellan börda, ståthållare och varumärke.
 

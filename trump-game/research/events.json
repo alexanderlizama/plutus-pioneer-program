@@ -1328,6 +1328,63 @@
   "turn": 4
  },
  {
+  "date": "2017-02-16",
+  "end_date": null,
+  "title": "Acosta nominated as labor secretary",
+  "summary": "Trump nominated Alexander Acosta. At his March hearing senators asked about the plea deal he oversaw for Jeffrey Epstein as a prosecutor in Miami; Acosta defended it, and the Senate confirmed him 60-38.",
+  "category": "staff",
+  "countries": [],
+  "people": [
+   "Donald Trump",
+   "Alexander Acosta"
+  ],
+  "agency": "trump_did",
+  "status": "established",
+  "scale": 2,
+  "raw_ids": [],
+  "game_hook": "A perfectly normal nominee. Do you read the whole file?",
+  "sources": [
+   {
+    "publisher": "pbs.org",
+    "url": "https://www.pbs.org/newshour/politics/acosta-headed-questions-sex-offender-case-hearing"
+   },
+   {
+    "publisher": "nytimes.com",
+    "url": "https://www.nytimes.com/2017/02/16/us/politics/alexander-acosta-labor-secretary-trump.html"
+   }
+  ],
+  "via": [],
+  "id": "E0031",
+  "turn": 4
+ },
+ {
+  "date": "2017-02-18",
+  "end_date": null,
+  "title": "\"Last night in Sweden\"",
+  "summary": "At a Florida rally Trump listed Sweden among places hit by terror and referred to \"last night\". Nothing of the kind had happened; Sweden asked for an explanation, and Trump said he meant a Fox News segment.",
+  "category": "media_culture",
+  "countries": [
+   "Sweden"
+  ],
+  "people": [
+   "Donald Trump"
+  ],
+  "agency": "trump_did",
+  "status": "established",
+  "scale": 1,
+  "raw_ids": [],
+  "game_hook": "An entire country asks what you were talking about. What were you talking about?",
+  "sources": [
+   {
+    "publisher": "nbcnews.com",
+    "url": "https://www.nbcnews.com/news/us-news/donald-trump-explains-sweden-terror-comment-baffled-nation-n723006"
+   }
+  ],
+  "via": [],
+  "id": "E0032",
+  "turn": 5
+ },
+ {
   "date": "2017-02-21",
   "end_date": "2017-05-31",
   "title": "Immigration enforcement widened",
@@ -1361,7 +1418,7 @@
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2017_Q1)",
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2017_Q2)"
   ],
-  "id": "E0031",
+  "id": "E0033",
   "turn": 5
  },
  {
@@ -1388,7 +1445,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2017_Q1)"
   ],
-  "id": "E0032",
+  "id": "E0034",
   "turn": 6
  },
  {
@@ -1423,7 +1480,7 @@
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2017_Q1)",
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2017_Q2)"
   ],
-  "id": "E0033",
+  "id": "E0035",
   "turn": 6
  },
  {
@@ -1452,7 +1509,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2017_Q1)"
   ],
-  "id": "E0034",
+  "id": "E0036",
   "turn": 6
  },
  {
@@ -1479,7 +1536,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2017_Q1)"
   ],
-  "id": "E0035",
+  "id": "E0037",
   "turn": 6
  },
  {
@@ -1534,7 +1591,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2017_Q1)"
   ],
-  "id": "E0036",
+  "id": "E0038",
   "turn": 6
  },
  {
@@ -1589,7 +1646,7 @@
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2017_Q1)",
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2017_Q3)"
   ],
-  "id": "E0037",
+  "id": "E0039",
   "turn": 7
  },
  {
@@ -1661,7 +1718,7 @@
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2017_Q1)",
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2017_Q2)"
   ],
-  "id": "E0038",
+  "id": "E0040",
   "turn": 7
  },
  {
@@ -1698,7 +1755,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2017_Q1)"
   ],
-  "id": "E0039",
+  "id": "E0041",
   "turn": 8
  },
  {
@@ -1754,7 +1811,7 @@
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2017_Q1)",
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2017_Q2)"
   ],
-  "id": "E0040",
+  "id": "E0042",
   "turn": 8
  },
  {
@@ -1807,7 +1864,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2017_Q1)"
   ],
-  "id": "E0041",
+  "id": "E0043",
   "turn": 8
  },
  {
@@ -1850,7 +1907,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2017_Q1)"
   ],
-  "id": "E0042",
+  "id": "E0044",
   "turn": 9
  },
  {
@@ -1892,7 +1949,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2017_Q1)"
   ],
-  "id": "E0043",
+  "id": "E0045",
   "turn": 9
  },
  {
@@ -1925,7 +1982,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2017_Q1)"
   ],
-  "id": "E0044",
+  "id": "E0046",
   "turn": 9
  },
  {
@@ -1970,7 +2027,7 @@
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2017_Q1)",
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2017_Q2)"
   ],
-  "id": "E0045",
+  "id": "E0047",
   "turn": 10
  },
  {
@@ -2006,7 +2063,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2017_Q1)"
   ],
-  "id": "E0046",
+  "id": "E0048",
   "turn": 10
  },
  {
@@ -2035,7 +2092,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2017_Q1)"
   ],
-  "id": "E0047",
+  "id": "E0049",
   "turn": 10
  },
  {
@@ -2068,7 +2125,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2017_Q1)"
   ],
-  "id": "E0048",
+  "id": "E0050",
   "turn": 11
  },
  {
@@ -2097,7 +2154,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2017_Q1)"
   ],
-  "id": "E0049",
+  "id": "E0051",
   "turn": 11
  },
  {
@@ -2142,7 +2199,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2017_Q2)"
   ],
-  "id": "E0050",
+  "id": "E0052",
   "turn": 11
  },
  {
@@ -2188,7 +2245,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2017_Q2)"
   ],
-  "id": "E0051",
+  "id": "E0053",
   "turn": 11
  },
  {
@@ -2224,7 +2281,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2017_Q2)"
   ],
-  "id": "E0052",
+  "id": "E0054",
   "turn": 12
  },
  {
@@ -2253,7 +2310,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2017_Q2)"
   ],
-  "id": "E0053",
+  "id": "E0055",
   "turn": 12
  },
  {
@@ -2291,7 +2348,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2017_Q2)"
   ],
-  "id": "E0054",
+  "id": "E0056",
   "turn": 12
  },
  {
@@ -2320,7 +2377,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2017_Q2)"
   ],
-  "id": "E0055",
+  "id": "E0057",
   "turn": 12
  },
  {
@@ -2353,7 +2410,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2017_Q2)"
   ],
-  "id": "E0056",
+  "id": "E0058",
   "turn": 13
  },
  {
@@ -2382,7 +2439,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2017_Q2)"
   ],
-  "id": "E0057",
+  "id": "E0059",
   "turn": 14
  },
  {
@@ -2427,7 +2484,7 @@
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2017_Q2)",
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2017_Q3)"
   ],
-  "id": "E0058",
+  "id": "E0060",
   "turn": 14
  },
  {
@@ -2459,7 +2516,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2017_Q2)"
   ],
-  "id": "E0059",
+  "id": "E0061",
   "turn": 16
  },
  {
@@ -2508,7 +2565,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2017_Q2)"
   ],
-  "id": "E0060",
+  "id": "E0062",
   "turn": 16
  },
  {
@@ -2562,7 +2619,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2017_Q2)"
   ],
-  "id": "E0061",
+  "id": "E0063",
   "turn": 16
  },
  {
@@ -2597,7 +2654,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2017_Q2)"
   ],
-  "id": "E0062",
+  "id": "E0064",
   "turn": 17
  },
  {
@@ -2645,7 +2702,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2017_Q2)"
   ],
-  "id": "E0063",
+  "id": "E0065",
   "turn": 17
  },
  {
@@ -2688,7 +2745,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2017_Q2)"
   ],
-  "id": "E0064",
+  "id": "E0066",
   "turn": 18
  },
  {
@@ -2742,7 +2799,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2017_Q2)"
   ],
-  "id": "E0065",
+  "id": "E0067",
   "turn": 18
  },
  {
@@ -2783,7 +2840,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2017_Q2)"
   ],
-  "id": "E0066",
+  "id": "E0068",
   "turn": 18
  },
  {
@@ -2812,7 +2869,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2017_Q2)"
   ],
-  "id": "E0067",
+  "id": "E0069",
   "turn": 19
  },
  {
@@ -2863,7 +2920,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2017_Q2)"
   ],
-  "id": "E0068",
+  "id": "E0070",
   "turn": 19
  },
  {
@@ -2905,7 +2962,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2017_Q2)"
   ],
-  "id": "E0069",
+  "id": "E0071",
   "turn": 20
  },
  {
@@ -2946,7 +3003,7 @@
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2017_Q2)",
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2017_Q3)"
   ],
-  "id": "E0070",
+  "id": "E0072",
   "turn": 20
  },
  {
@@ -2994,7 +3051,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2017_Q2)"
   ],
-  "id": "E0071",
+  "id": "E0073",
   "turn": 20
  },
  {
@@ -3030,7 +3087,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2017_Q2)"
   ],
-  "id": "E0072",
+  "id": "E0074",
   "turn": 21
  },
  {
@@ -3060,7 +3117,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2017_Q2)"
   ],
-  "id": "E0073",
+  "id": "E0075",
   "turn": 21
  },
  {
@@ -3096,7 +3153,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2017_Q2)"
   ],
-  "id": "E0074",
+  "id": "E0076",
   "turn": 22
  },
  {
@@ -3132,7 +3189,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2017_Q2)"
   ],
-  "id": "E0075",
+  "id": "E0077",
   "turn": 22
  },
  {
@@ -3173,7 +3230,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2017_Q2)"
   ],
-  "id": "E0076",
+  "id": "E0078",
   "turn": 23
  },
  {
@@ -3209,7 +3266,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2017_Q2)"
   ],
-  "id": "E0077",
+  "id": "E0079",
   "turn": 23
  },
  {
@@ -3256,7 +3313,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2017_Q3)"
   ],
-  "id": "E0078",
+  "id": "E0080",
   "turn": 24
  },
  {
@@ -3308,7 +3365,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2017_Q3)"
   ],
-  "id": "E0079",
+  "id": "E0081",
   "turn": 25
  },
  {
@@ -3351,7 +3408,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2017_Q3)"
   ],
-  "id": "E0080",
+  "id": "E0082",
   "turn": 25
  },
  {
@@ -3383,7 +3440,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2017_Q3)"
   ],
-  "id": "E0081",
+  "id": "E0083",
   "turn": 25
  },
  {
@@ -3425,7 +3482,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2017_Q3)"
   ],
-  "id": "E0082",
+  "id": "E0084",
   "turn": 25
  },
  {
@@ -3460,7 +3517,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2017_Q3)"
   ],
-  "id": "E0083",
+  "id": "E0085",
   "turn": 26
  },
  {
@@ -3502,7 +3559,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2017_Q3)"
   ],
-  "id": "E0084",
+  "id": "E0086",
   "turn": 26
  },
  {
@@ -3553,7 +3610,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2017_Q3)"
   ],
-  "id": "E0085",
+  "id": "E0087",
   "turn": 27
  },
  {
@@ -3586,7 +3643,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2017_Q3)"
   ],
-  "id": "E0086",
+  "id": "E0088",
   "turn": 27
  },
  {
@@ -3620,7 +3677,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2017_Q3)"
   ],
-  "id": "E0087",
+  "id": "E0089",
   "turn": 27
  },
  {
@@ -3659,7 +3716,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2017_Q3)"
   ],
-  "id": "E0088",
+  "id": "E0090",
   "turn": 27
  },
  {
@@ -3696,7 +3753,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2017_Q3)"
   ],
-  "id": "E0089",
+  "id": "E0091",
   "turn": 27
  },
  {
@@ -3735,7 +3792,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2017_Q3)"
   ],
-  "id": "E0090",
+  "id": "E0092",
   "turn": 28
  },
  {
@@ -3786,7 +3843,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2017_Q3)"
   ],
-  "id": "E0091",
+  "id": "E0093",
   "turn": 28
  },
  {
@@ -3817,7 +3874,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2017_Q3)"
   ],
-  "id": "E0092",
+  "id": "E0094",
   "turn": 28
  },
  {
@@ -3875,7 +3932,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2017_Q3)"
   ],
-  "id": "E0093",
+  "id": "E0095",
   "turn": 29
  },
  {
@@ -3911,7 +3968,7 @@
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2017_Q2)",
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2017_Q3)"
   ],
-  "id": "E0094",
+  "id": "E0096",
   "turn": 29
  },
  {
@@ -3948,7 +4005,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2017_Q3)"
   ],
-  "id": "E0095",
+  "id": "E0097",
   "turn": 29
  },
  {
@@ -3998,7 +4055,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2017_Q3)"
   ],
-  "id": "E0096",
+  "id": "E0098",
   "turn": 30
  },
  {
@@ -4030,7 +4087,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2017_Q3)"
   ],
-  "id": "E0097",
+  "id": "E0099",
   "turn": 30
  },
  {
@@ -4085,7 +4142,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2017_Q3)"
   ],
-  "id": "E0098",
+  "id": "E0100",
   "turn": 30
  },
  {
@@ -4120,7 +4177,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2017_Q3)"
   ],
-  "id": "E0099",
+  "id": "E0101",
   "turn": 31
  },
  {
@@ -4186,7 +4243,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2017_Q3)"
   ],
-  "id": "E0100",
+  "id": "E0102",
   "turn": 31
  },
  {
@@ -4216,7 +4273,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2017_Q3)"
   ],
-  "id": "E0101",
+  "id": "E0103",
   "turn": 32
  },
  {
@@ -4268,7 +4325,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2017_Q3)"
   ],
-  "id": "E0102",
+  "id": "E0104",
   "turn": 33
  },
  {
@@ -4321,7 +4378,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2017_Q3)"
   ],
-  "id": "E0103",
+  "id": "E0105",
   "turn": 33
  },
  {
@@ -4367,7 +4424,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2017_Q3)"
   ],
-  "id": "E0104",
+  "id": "E0106",
   "turn": 33
  },
  {
@@ -4405,7 +4462,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2017_Q3)"
   ],
-  "id": "E0105",
+  "id": "E0107",
   "turn": 35
  },
  {
@@ -4435,7 +4492,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2017_Q3)"
   ],
-  "id": "E0106",
+  "id": "E0108",
   "turn": 36
  },
  {
@@ -4477,7 +4534,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2017_Q3)"
   ],
-  "id": "E0107",
+  "id": "E0109",
   "turn": 36
  },
  {
@@ -4505,7 +4562,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/U.S._national_anthem_kneeling_protests"
   ],
-  "id": "E0108",
+  "id": "E0110",
   "turn": 36
  },
  {
@@ -4534,7 +4591,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2017_Q3)"
   ],
-  "id": "E0109",
+  "id": "E0111",
   "turn": 36
  },
  {
@@ -4563,7 +4620,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2017_Q3)"
   ],
-  "id": "E0110",
+  "id": "E0112",
   "turn": 36
  },
  {
@@ -4598,7 +4655,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2017_Q3)"
   ],
-  "id": "E0111",
+  "id": "E0113",
   "turn": 37
  },
  {
@@ -4630,7 +4687,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2017_Q4)"
   ],
-  "id": "E0112",
+  "id": "E0114",
   "turn": 37
  },
  {
@@ -4672,7 +4729,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2017_Q4)"
   ],
-  "id": "E0113",
+  "id": "E0115",
   "turn": 37
  },
  {
@@ -4710,7 +4767,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2017_Q4)"
   ],
-  "id": "E0114",
+  "id": "E0116",
   "turn": 38
  },
  {
@@ -4739,7 +4796,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2017_Q4)"
   ],
-  "id": "E0115",
+  "id": "E0117",
   "turn": 38
  },
  {
@@ -4775,7 +4832,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2017_Q4)"
   ],
-  "id": "E0116",
+  "id": "E0118",
   "turn": 39
  },
  {
@@ -4824,7 +4881,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2017_Q4)"
   ],
-  "id": "E0117",
+  "id": "E0119",
   "turn": 39
  },
  {
@@ -4863,7 +4920,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2017_Q4)"
   ],
-  "id": "E0118",
+  "id": "E0120",
   "turn": 40
  },
  {
@@ -4924,7 +4981,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2017_Q4)"
   ],
-  "id": "E0119",
+  "id": "E0121",
   "turn": 41
  },
  {
@@ -4973,7 +5030,7 @@
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2018_Q1)",
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2019_Q1)"
   ],
-  "id": "E0120",
+  "id": "E0122",
   "turn": 41
  },
  {
@@ -5003,7 +5060,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2017_Q4)"
   ],
-  "id": "E0121",
+  "id": "E0123",
   "turn": 41
  },
  {
@@ -5075,7 +5132,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2017_Q4)"
   ],
-  "id": "E0122",
+  "id": "E0124",
   "turn": 42
  },
  {
@@ -5140,7 +5197,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2017_Q4)"
   ],
-  "id": "E0123",
+  "id": "E0125",
   "turn": 43
  },
  {
@@ -5187,7 +5244,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2017_Q4)"
   ],
-  "id": "E0124",
+  "id": "E0126",
   "turn": 44
  },
  {
@@ -5230,7 +5287,7 @@
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2018_Q1)",
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2018_Q2)"
   ],
-  "id": "E0125",
+  "id": "E0127",
   "turn": 44
  },
  {
@@ -5268,7 +5325,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2017_Q4)"
   ],
-  "id": "E0126",
+  "id": "E0128",
   "turn": 45
  },
  {
@@ -5329,7 +5386,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2017_Q4)"
   ],
-  "id": "E0127",
+  "id": "E0129",
   "turn": 45
  },
  {
@@ -5377,7 +5434,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2017_Q4)"
   ],
-  "id": "E0128",
+  "id": "E0130",
   "turn": 46
  },
  {
@@ -5406,7 +5463,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2017_Q4)"
   ],
-  "id": "E0129",
+  "id": "E0131",
   "turn": 46
  },
  {
@@ -5472,7 +5529,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2017_Q4)"
   ],
-  "id": "E0130",
+  "id": "E0132",
   "turn": 46
  },
  {
@@ -5518,7 +5575,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2017_Q4)"
   ],
-  "id": "E0131",
+  "id": "E0133",
   "turn": 47
  },
  {
@@ -5579,7 +5636,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2017_Q4)"
   ],
-  "id": "E0132",
+  "id": "E0134",
   "turn": 48
  },
  {
@@ -5611,7 +5668,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2018_Q1)"
   ],
-  "id": "E0133",
+  "id": "E0135",
   "turn": 50
  },
  {
@@ -5674,7 +5731,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2018_Q1)"
   ],
-  "id": "E0134",
+  "id": "E0136",
   "turn": 50
  },
  {
@@ -5707,7 +5764,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2018_Q1)"
   ],
-  "id": "E0135",
+  "id": "E0137",
   "turn": 50
  },
  {
@@ -5741,7 +5798,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2018_Q1)"
   ],
-  "id": "E0136",
+  "id": "E0138",
   "turn": 50
  },
  {
@@ -5774,7 +5831,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2018_Q1)"
   ],
-  "id": "E0137",
+  "id": "E0139",
   "turn": 51
  },
  {
@@ -5804,7 +5861,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2018_Q1)"
   ],
-  "id": "E0138",
+  "id": "E0140",
   "turn": 51
  },
  {
@@ -5846,7 +5903,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2018_Q1)"
   ],
-  "id": "E0139",
+  "id": "E0141",
   "turn": 51
  },
  {
@@ -5911,7 +5968,7 @@
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2018_Q1)",
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2018_Q2)"
   ],
-  "id": "E0140",
+  "id": "E0142",
   "turn": 52
  },
  {
@@ -5943,7 +6000,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2018_Q1)"
   ],
-  "id": "E0141",
+  "id": "E0143",
   "turn": 52
  },
  {
@@ -5972,7 +6029,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2018_Q1)"
   ],
-  "id": "E0142",
+  "id": "E0144",
   "turn": 52
  },
  {
@@ -6003,7 +6060,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2018_Q1)"
   ],
-  "id": "E0143",
+  "id": "E0145",
   "turn": 52
  },
  {
@@ -6059,7 +6116,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2018_Q1)"
   ],
-  "id": "E0144",
+  "id": "E0146",
   "turn": 53
  },
  {
@@ -6099,7 +6156,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2018_Q1)"
   ],
-  "id": "E0145",
+  "id": "E0147",
   "turn": 53
  },
  {
@@ -6137,7 +6194,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2018_Q1)"
   ],
-  "id": "E0146",
+  "id": "E0148",
   "turn": 55
  },
  {
@@ -6183,7 +6240,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2018_Q1)"
   ],
-  "id": "E0147",
+  "id": "E0149",
   "turn": 55
  },
  {
@@ -6232,7 +6289,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2018_Q1)"
   ],
-  "id": "E0148",
+  "id": "E0150",
   "turn": 56
  },
  {
@@ -6296,7 +6353,7 @@
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2018_Q1)",
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2018_Q3)"
   ],
-  "id": "E0149",
+  "id": "E0151",
   "turn": 57
  },
  {
@@ -6328,7 +6385,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2018_Q1)"
   ],
-  "id": "E0150",
+  "id": "E0152",
   "turn": 59
  },
  {
@@ -6366,7 +6423,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2018_Q1)"
   ],
-  "id": "E0151",
+  "id": "E0153",
   "turn": 59
  },
  {
@@ -6404,7 +6461,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2018_Q1)"
   ],
-  "id": "E0152",
+  "id": "E0154",
   "turn": 59
  },
  {
@@ -6433,7 +6490,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2018_Q1)"
   ],
-  "id": "E0153",
+  "id": "E0155",
   "turn": 59
  },
  {
@@ -6484,7 +6541,7 @@
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2018_Q1)",
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2018_Q2)"
   ],
-  "id": "E0154",
+  "id": "E0156",
   "turn": 60
  },
  {
@@ -6524,7 +6581,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2018_Q1)"
   ],
-  "id": "E0155",
+  "id": "E0157",
   "turn": 61
  },
  {
@@ -6565,7 +6622,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2018_Q1)"
   ],
-  "id": "E0156",
+  "id": "E0158",
   "turn": 61
  },
  {
@@ -6595,7 +6652,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2018_Q1)"
   ],
-  "id": "E0157",
+  "id": "E0159",
   "turn": 61
  },
  {
@@ -6626,7 +6683,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2018_Q2)"
   ],
-  "id": "E0158",
+  "id": "E0160",
   "turn": 63
  },
  {
@@ -6662,7 +6719,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2018_Q2)"
   ],
-  "id": "E0159",
+  "id": "E0161",
   "turn": 64
  },
  {
@@ -6708,7 +6765,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2018_Q2)"
   ],
-  "id": "E0160",
+  "id": "E0162",
   "turn": 65
  },
  {
@@ -6740,7 +6797,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2018_Q2)"
   ],
-  "id": "E0161",
+  "id": "E0163",
   "turn": 67
  },
  {
@@ -6769,7 +6826,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2018_Q2)"
   ],
-  "id": "E0162",
+  "id": "E0164",
   "turn": 68
  },
  {
@@ -6805,7 +6862,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2018_Q2)"
   ],
-  "id": "E0163",
+  "id": "E0165",
   "turn": 68
  },
  {
@@ -6840,7 +6897,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2018_Q2)"
   ],
-  "id": "E0164",
+  "id": "E0166",
   "turn": 68
  },
  {
@@ -6871,7 +6928,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2018_Q2)"
   ],
-  "id": "E0165",
+  "id": "E0167",
   "turn": 70
  },
  {
@@ -6910,7 +6967,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2018_Q2)"
   ],
-  "id": "E0166",
+  "id": "E0168",
   "turn": 70
  },
  {
@@ -6958,7 +7015,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2018_Q2)"
   ],
-  "id": "E0167",
+  "id": "E0169",
   "turn": 73
  },
  {
@@ -6987,7 +7044,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2018_Q2)"
   ],
-  "id": "E0168",
+  "id": "E0170",
   "turn": 73
  },
  {
@@ -7031,7 +7088,7 @@
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2018_Q2)",
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2018_Q3)"
   ],
-  "id": "E0169",
+  "id": "E0171",
   "turn": 73
  },
  {
@@ -7080,7 +7137,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2018_Q2)"
   ],
-  "id": "E0170",
+  "id": "E0172",
   "turn": 74
  },
  {
@@ -7110,7 +7167,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/China–United_States_trade_war"
   ],
-  "id": "E0171",
+  "id": "E0173",
   "turn": 74
  },
  {
@@ -7139,7 +7196,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Trump_administration_family_separation_policy"
   ],
-  "id": "E0172",
+  "id": "E0174",
   "turn": 74
  },
  {
@@ -7213,7 +7270,7 @@
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2018_Q3)",
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2018_Q4)"
   ],
-  "id": "E0173",
+  "id": "E0175",
   "turn": 75
  },
  {
@@ -7252,7 +7309,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2018_Q3)"
   ],
-  "id": "E0174",
+  "id": "E0176",
   "turn": 76
  },
  {
@@ -7281,7 +7338,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/China–United_States_trade_war"
   ],
-  "id": "E0175",
+  "id": "E0177",
   "turn": 77
  },
  {
@@ -7334,7 +7391,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2018_Q3)"
   ],
-  "id": "E0176",
+  "id": "E0178",
   "turn": 77
  },
  {
@@ -7401,7 +7458,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2018_Q3)"
   ],
-  "id": "E0177",
+  "id": "E0179",
   "turn": 78
  },
  {
@@ -7445,7 +7502,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2018_Q3)"
   ],
-  "id": "E0178",
+  "id": "E0180",
   "turn": 78
  },
  {
@@ -7494,7 +7551,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2018_Q3)"
   ],
-  "id": "E0179",
+  "id": "E0181",
   "turn": 79
  },
  {
@@ -7531,7 +7588,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2018_Q3)"
   ],
-  "id": "E0180",
+  "id": "E0182",
   "turn": 79
  },
  {
@@ -7581,7 +7638,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2018_Q3)"
   ],
-  "id": "E0181",
+  "id": "E0183",
   "turn": 79
  },
  {
@@ -7622,7 +7679,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2018_Q3)"
   ],
-  "id": "E0182",
+  "id": "E0184",
   "turn": 80
  },
  {
@@ -7683,7 +7740,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2018_Q3)"
   ],
-  "id": "E0183",
+  "id": "E0185",
   "turn": 80
  },
  {
@@ -7744,7 +7801,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2018_Q3)"
   ],
-  "id": "E0184",
+  "id": "E0186",
   "turn": 82
  },
  {
@@ -7805,7 +7862,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2018_Q3)"
   ],
-  "id": "E0185",
+  "id": "E0187",
   "turn": 82
  },
  {
@@ -7855,7 +7912,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2018_Q3)"
   ],
-  "id": "E0186",
+  "id": "E0188",
   "turn": 82
  },
  {
@@ -7914,7 +7971,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2018_Q3)"
   ],
-  "id": "E0187",
+  "id": "E0189",
   "turn": 83
  },
  {
@@ -7976,7 +8033,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2018_Q3)"
   ],
-  "id": "E0188",
+  "id": "E0190",
   "turn": 83
  },
  {
@@ -8005,7 +8062,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2018_Q3)"
   ],
-  "id": "E0189",
+  "id": "E0191",
   "turn": 83
  },
  {
@@ -8040,7 +8097,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2018_Q3)"
   ],
-  "id": "E0190",
+  "id": "E0192",
   "turn": 85
  },
  {
@@ -8067,7 +8124,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2018_Q3)"
   ],
-  "id": "E0191",
+  "id": "E0193",
   "turn": 85
  },
  {
@@ -8098,7 +8155,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2018_Q3)"
   ],
-  "id": "E0192",
+  "id": "E0194",
   "turn": 87
  },
  {
@@ -8131,7 +8188,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2018_Q3)"
   ],
-  "id": "E0193",
+  "id": "E0195",
   "turn": 88
  },
  {
@@ -8171,7 +8228,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2018_Q4)"
   ],
-  "id": "E0194",
+  "id": "E0196",
   "turn": 89
  },
  {
@@ -8241,7 +8298,7 @@
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2018_Q1)",
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2018_Q4)"
   ],
-  "id": "E0195",
+  "id": "E0197",
   "turn": 90
  },
  {
@@ -8265,7 +8322,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2018_Q4)"
   ],
-  "id": "E0196",
+  "id": "E0198",
   "turn": 92
  },
  {
@@ -8292,7 +8349,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Pittsburgh_synagogue_shooting"
   ],
-  "id": "E0197",
+  "id": "E0199",
   "turn": 93
  },
  {
@@ -8326,7 +8383,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2018_Q4)"
   ],
-  "id": "E0198",
+  "id": "E0200",
   "turn": 94
  },
  {
@@ -8372,7 +8429,7 @@
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2018_Q3)",
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2018_Q4)"
   ],
-  "id": "E0199",
+  "id": "E0201",
   "turn": 94
  },
  {
@@ -8402,7 +8459,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2018_Q4)"
   ],
-  "id": "E0200",
+  "id": "E0202",
   "turn": 94
  },
  {
@@ -8446,7 +8503,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2018_Q4)"
   ],
-  "id": "E0201",
+  "id": "E0203",
   "turn": 95
  },
  {
@@ -8479,7 +8536,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2018_Q4)"
   ],
-  "id": "E0202",
+  "id": "E0204",
   "turn": 96
  },
  {
@@ -8510,7 +8567,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2018_Q4)"
   ],
-  "id": "E0203",
+  "id": "E0205",
   "turn": 96
  },
  {
@@ -8553,7 +8610,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2018_Q4)"
   ],
-  "id": "E0204",
+  "id": "E0206",
   "turn": 96
  },
  {
@@ -8598,7 +8655,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2018_Q4)"
   ],
-  "id": "E0205",
+  "id": "E0207",
   "turn": 96
  },
  {
@@ -8641,7 +8698,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2018_Q4)"
   ],
-  "id": "E0206",
+  "id": "E0208",
   "turn": 97
  },
  {
@@ -8679,7 +8736,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2018_Q4)"
   ],
-  "id": "E0207",
+  "id": "E0209",
   "turn": 97
  },
  {
@@ -8712,7 +8769,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2018_Q4)"
   ],
-  "id": "E0208",
+  "id": "E0210",
   "turn": 98
  },
  {
@@ -8757,7 +8814,7 @@
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2018_Q4)",
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2019_Q1)"
   ],
-  "id": "E0209",
+  "id": "E0211",
   "turn": 99
  },
  {
@@ -8792,7 +8849,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2018_Q4)"
   ],
-  "id": "E0210",
+  "id": "E0212",
   "turn": 100
  },
  {
@@ -8861,7 +8918,7 @@
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2018_Q4)",
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2019_Q1)"
   ],
-  "id": "E0211",
+  "id": "E0213",
   "turn": 100
  },
  {
@@ -8895,7 +8952,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2018_Q4)"
   ],
-  "id": "E0212",
+  "id": "E0214",
   "turn": 101
  },
  {
@@ -8968,7 +9025,7 @@
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2018_Q4)",
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2019_Q1)"
   ],
-  "id": "E0213",
+  "id": "E0215",
   "turn": 101
  },
  {
@@ -9012,7 +9069,7 @@
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2017_Q4)",
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2018_Q4)"
   ],
-  "id": "E0214",
+  "id": "E0216",
   "turn": 101
  },
  {
@@ -9042,7 +9099,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2018_Q4)"
   ],
-  "id": "E0215",
+  "id": "E0217",
   "turn": 101
  },
  {
@@ -9080,7 +9137,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2018_Q4)"
   ],
-  "id": "E0216",
+  "id": "E0218",
   "turn": 101
  },
  {
@@ -9115,7 +9172,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2019_Q1)"
   ],
-  "id": "E0217",
+  "id": "E0219",
   "turn": 104
  },
  {
@@ -9177,7 +9234,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2019_Q1)"
   ],
-  "id": "E0218",
+  "id": "E0220",
   "turn": 104
  },
  {
@@ -9226,7 +9283,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2019_Q1)"
   ],
-  "id": "E0219",
+  "id": "E0221",
   "turn": 105
  },
  {
@@ -9263,7 +9320,7 @@
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2018_Q4)",
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2019_Q1)"
   ],
-  "id": "E0220",
+  "id": "E0222",
   "turn": 106
  },
  {
@@ -9310,7 +9367,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2019_Q1)"
   ],
-  "id": "E0221",
+  "id": "E0223",
   "turn": 106
  },
  {
@@ -9341,7 +9398,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2019_Q1)"
   ],
-  "id": "E0222",
+  "id": "E0224",
   "turn": 107
  },
  {
@@ -9377,7 +9434,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2019_Q1)"
   ],
-  "id": "E0223",
+  "id": "E0225",
   "turn": 109
  },
  {
@@ -9415,7 +9472,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2019_Q1)"
   ],
-  "id": "E0224",
+  "id": "E0226",
   "turn": 110
  },
  {
@@ -9453,7 +9510,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2019_Q1)"
   ],
-  "id": "E0225",
+  "id": "E0227",
   "turn": 114
  },
  {
@@ -9491,7 +9548,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2019_Q1)"
   ],
-  "id": "E0226",
+  "id": "E0228",
   "turn": 114
  },
  {
@@ -9548,7 +9605,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2019_Q2)"
   ],
-  "id": "E0227",
+  "id": "E0229",
   "turn": 116
  },
  {
@@ -9579,7 +9636,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2019_Q2)"
   ],
-  "id": "E0228",
+  "id": "E0230",
   "turn": 117
  },
  {
@@ -9626,7 +9683,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2019_Q2)"
   ],
-  "id": "E0229",
+  "id": "E0231",
   "turn": 117
  },
  {
@@ -9655,7 +9712,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2019_Q2)"
   ],
-  "id": "E0230",
+  "id": "E0232",
   "turn": 119
  },
  {
@@ -9701,7 +9758,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2019_Q2)"
   ],
-  "id": "E0231",
+  "id": "E0233",
   "turn": 120
  },
  {
@@ -9732,7 +9789,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2019_Q2)"
   ],
-  "id": "E0232",
+  "id": "E0234",
   "turn": 121
  },
  {
@@ -9786,7 +9843,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2019_Q2)"
   ],
-  "id": "E0233",
+  "id": "E0235",
   "turn": 123
  },
  {
@@ -9825,7 +9882,7 @@
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2019_Q2)",
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2019_Q3)"
   ],
-  "id": "E0234",
+  "id": "E0236",
   "turn": 123
  },
  {
@@ -9864,7 +9921,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2019_Q2)"
   ],
-  "id": "E0235",
+  "id": "E0237",
   "turn": 125
  },
  {
@@ -9893,7 +9950,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2019_Q2)"
   ],
-  "id": "E0236",
+  "id": "E0238",
   "turn": 126
  },
  {
@@ -9941,7 +9998,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2019_Q2)"
   ],
-  "id": "E0237",
+  "id": "E0239",
   "turn": 126
  },
  {
@@ -9985,7 +10042,7 @@
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2019_Q2)",
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2019_Q3)"
   ],
-  "id": "E0238",
+  "id": "E0240",
   "turn": 127
  },
  {
@@ -10018,7 +10075,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2019_Q2)"
   ],
-  "id": "E0239",
+  "id": "E0241",
   "turn": 128
  },
  {
@@ -10063,7 +10120,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2019_Q2)"
   ],
-  "id": "E0240",
+  "id": "E0242",
   "turn": 128
  },
  {
@@ -10097,7 +10154,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2019_Q3)"
   ],
-  "id": "E0241",
+  "id": "E0243",
   "turn": 128
  },
  {
@@ -10141,7 +10198,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2019_Q3)"
   ],
-  "id": "E0242",
+  "id": "E0244",
   "turn": 130
  },
  {
@@ -10201,7 +10258,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2019_Q3)"
   ],
-  "id": "E0243",
+  "id": "E0245",
   "turn": 130
  },
  {
@@ -10244,7 +10301,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2019_Q3)"
   ],
-  "id": "E0244",
+  "id": "E0246",
   "turn": 131
  },
  {
@@ -10293,7 +10350,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2019_Q3)"
   ],
-  "id": "E0245",
+  "id": "E0247",
   "turn": 132
  },
  {
@@ -10355,7 +10412,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2019_Q3)"
   ],
-  "id": "E0246",
+  "id": "E0248",
   "turn": 133
  },
  {
@@ -10387,7 +10444,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2019_Q3)"
   ],
-  "id": "E0247",
+  "id": "E0249",
   "turn": 135
  },
  {
@@ -10429,7 +10486,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2019_Q3)"
   ],
-  "id": "E0248",
+  "id": "E0250",
   "turn": 135
  },
  {
@@ -10476,7 +10533,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2019_Q3)"
   ],
-  "id": "E0249",
+  "id": "E0251",
   "turn": 136
  },
  {
@@ -10521,7 +10578,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2019_Q3)"
   ],
-  "id": "E0250",
+  "id": "E0252",
   "turn": 136
  },
  {
@@ -10550,7 +10607,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2019_Q3)"
   ],
-  "id": "E0251",
+  "id": "E0253",
   "turn": 136
  },
  {
@@ -10606,7 +10663,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2019_Q3)"
   ],
-  "id": "E0252",
+  "id": "E0254",
   "turn": 137
  },
  {
@@ -10633,7 +10690,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Hurricane_Dorian–Alabama_controversy"
   ],
-  "id": "E0253",
+  "id": "E0255",
   "turn": 137
  },
  {
@@ -10690,7 +10747,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2019_Q3)"
   ],
-  "id": "E0254",
+  "id": "E0256",
   "turn": 138
  },
  {
@@ -10757,7 +10814,7 @@
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2019_Q3)",
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2019_Q4)"
   ],
-  "id": "E0255",
+  "id": "E0257",
   "turn": 140
  },
  {
@@ -10788,7 +10845,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2019_Q3)"
   ],
-  "id": "E0256",
+  "id": "E0258",
   "turn": 140
  },
  {
@@ -10827,7 +10884,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2019_Q4)"
   ],
-  "id": "E0257",
+  "id": "E0259",
   "turn": 141
  },
  {
@@ -10865,7 +10922,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2019_Q4)"
   ],
-  "id": "E0258",
+  "id": "E0260",
   "turn": 141
  },
  {
@@ -10923,7 +10980,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2019_Q4)"
   ],
-  "id": "E0259",
+  "id": "E0261",
   "turn": 142
  },
  {
@@ -10992,7 +11049,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2019_Q4)"
   ],
-  "id": "E0260",
+  "id": "E0262",
   "turn": 143
  },
  {
@@ -11039,7 +11096,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2019_Q4)"
   ],
-  "id": "E0261",
+  "id": "E0263",
   "turn": 143
  },
  {
@@ -11079,7 +11136,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2019_Q4)"
   ],
-  "id": "E0262",
+  "id": "E0264",
   "turn": 144
  },
  {
@@ -11115,7 +11172,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2019_Q4)"
   ],
-  "id": "E0263",
+  "id": "E0265",
   "turn": 145
  },
  {
@@ -11148,7 +11205,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2019_Q4)"
   ],
-  "id": "E0264",
+  "id": "E0266",
   "turn": 146
  },
  {
@@ -11186,7 +11243,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2019_Q4)"
   ],
-  "id": "E0265",
+  "id": "E0267",
   "turn": 152
  },
  {
@@ -11235,7 +11292,7 @@
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2020_Q1)",
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2020_Q3)"
   ],
-  "id": "E0266",
+  "id": "E0268",
   "turn": 152
  },
  {
@@ -11264,7 +11321,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2019_Q4)"
   ],
-  "id": "E0267",
+  "id": "E0269",
   "turn": 153
  },
  {
@@ -11309,7 +11366,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2019_Q4)"
   ],
-  "id": "E0268",
+  "id": "E0270",
   "turn": 154
  },
  {
@@ -11338,7 +11395,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2019_Q4)"
   ],
-  "id": "E0269",
+  "id": "E0271",
   "turn": 154
  },
  {
@@ -11403,7 +11460,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2020_Q1)"
   ],
-  "id": "E0270",
+  "id": "E0272",
   "turn": 154
  },
  {
@@ -11451,7 +11508,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2020_Q1)"
   ],
-  "id": "E0271",
+  "id": "E0273",
   "turn": 155
  },
  {
@@ -11487,7 +11544,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2020_Q1)"
   ],
-  "id": "E0272",
+  "id": "E0274",
   "turn": 156
  },
  {
@@ -11544,7 +11601,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2020_Q1)"
   ],
-  "id": "E0273",
+  "id": "E0275",
   "turn": 156
  },
  {
@@ -11576,7 +11633,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2020_Q1)"
   ],
-  "id": "E0274",
+  "id": "E0276",
   "turn": 158
  },
  {
@@ -11612,7 +11669,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2020_Q1)"
   ],
-  "id": "E0275",
+  "id": "E0277",
   "turn": 159
  },
  {
@@ -11638,7 +11695,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2020_Q1)"
   ],
-  "id": "E0276",
+  "id": "E0278",
   "turn": 159
  },
  {
@@ -11673,7 +11730,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2020_Q1)"
   ],
-  "id": "E0277",
+  "id": "E0279",
   "turn": 159
  },
  {
@@ -11725,7 +11782,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2020_Q1)"
   ],
-  "id": "E0278",
+  "id": "E0280",
   "turn": 159
  },
  {
@@ -11760,7 +11817,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2020_Q1)"
   ],
-  "id": "E0279",
+  "id": "E0281",
   "turn": 160
  },
  {
@@ -11813,7 +11870,7 @@
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2020_Q1)",
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2020_Q3)"
   ],
-  "id": "E0280",
+  "id": "E0282",
   "turn": 160
  },
  {
@@ -11849,7 +11906,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2020_Q1)"
   ],
-  "id": "E0281",
+  "id": "E0283",
   "turn": 161
  },
  {
@@ -11893,7 +11950,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2020_Q1)"
   ],
-  "id": "E0282",
+  "id": "E0284",
   "turn": 161
  },
  {
@@ -11946,7 +12003,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2020_Q1)"
   ],
-  "id": "E0283",
+  "id": "E0285",
   "turn": 162
  },
  {
@@ -11987,7 +12044,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2020_Q1)"
   ],
-  "id": "E0284",
+  "id": "E0286",
   "turn": 162
  },
  {
@@ -12026,7 +12083,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2020_Q1)"
   ],
-  "id": "E0285",
+  "id": "E0287",
   "turn": 163
  },
  {
@@ -12070,7 +12127,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2020_Q1)"
   ],
-  "id": "E0286",
+  "id": "E0288",
   "turn": 164
  },
  {
@@ -12111,7 +12168,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2020_Q1)"
   ],
-  "id": "E0287",
+  "id": "E0289",
   "turn": 164
  },
  {
@@ -12144,7 +12201,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2020_Q1)"
   ],
-  "id": "E0288",
+  "id": "E0290",
   "turn": 165
  },
  {
@@ -12183,7 +12240,7 @@
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2020_Q1)",
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2020_Q2)"
   ],
-  "id": "E0289",
+  "id": "E0291",
   "turn": 165
  },
  {
@@ -12228,7 +12285,7 @@
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2020_Q1)",
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2020_Q2)"
   ],
-  "id": "E0290",
+  "id": "E0292",
   "turn": 166
  },
  {
@@ -12261,7 +12318,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2020_Q1)"
   ],
-  "id": "E0291",
+  "id": "E0293",
   "turn": 166
  },
  {
@@ -12303,7 +12360,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2020_Q1)"
   ],
-  "id": "E0292",
+  "id": "E0294",
   "turn": 166
  },
  {
@@ -12355,7 +12412,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2020_Q2)"
   ],
-  "id": "E0293",
+  "id": "E0295",
   "turn": 168
  },
  {
@@ -12392,7 +12449,7 @@
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2020_Q2)",
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2020_Q3)"
   ],
-  "id": "E0294",
+  "id": "E0296",
   "turn": 169
  },
  {
@@ -12421,7 +12478,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2020_Q2)"
   ],
-  "id": "E0295",
+  "id": "E0297",
   "turn": 169
  },
  {
@@ -12455,7 +12512,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2020_Q2)"
   ],
-  "id": "E0296",
+  "id": "E0298",
   "turn": 169
  },
  {
@@ -12488,7 +12545,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2020_Q2)"
   ],
-  "id": "E0297",
+  "id": "E0299",
   "turn": 170
  },
  {
@@ -12527,7 +12584,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2020_Q2)"
   ],
-  "id": "E0298",
+  "id": "E0300",
   "turn": 170
  },
  {
@@ -12556,7 +12613,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2020_Q2)"
   ],
-  "id": "E0299",
+  "id": "E0301",
   "turn": 171
  },
  {
@@ -12592,7 +12649,7 @@
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2020_Q2)",
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2020_Q4–January_2021)"
   ],
-  "id": "E0300",
+  "id": "E0302",
   "turn": 174
  },
  {
@@ -12631,7 +12688,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2020_Q2)"
   ],
-  "id": "E0301",
+  "id": "E0303",
   "turn": 175
  },
  {
@@ -12669,7 +12726,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2020_Q2)"
   ],
-  "id": "E0302",
+  "id": "E0304",
   "turn": 175
  },
  {
@@ -12699,7 +12756,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2020_Q2)"
   ],
-  "id": "E0303",
+  "id": "E0305",
   "turn": 176
  },
  {
@@ -12728,7 +12785,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2020_Q2)"
   ],
-  "id": "E0304",
+  "id": "E0306",
   "turn": 176
  },
  {
@@ -12776,7 +12833,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2020_Q2)"
   ],
-  "id": "E0305",
+  "id": "E0307",
   "turn": 176
  },
  {
@@ -12826,7 +12883,7 @@
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2020_Q2)",
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2020_Q3)"
   ],
-  "id": "E0306",
+  "id": "E0308",
   "turn": 176
  },
  {
@@ -12859,7 +12916,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2020_Q2)"
   ],
-  "id": "E0307",
+  "id": "E0309",
   "turn": 178
  },
  {
@@ -12895,7 +12952,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2020_Q2)"
   ],
-  "id": "E0308",
+  "id": "E0310",
   "turn": 179
  },
  {
@@ -12932,7 +12989,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2020_Q2)"
   ],
-  "id": "E0309",
+  "id": "E0311",
   "turn": 179
  },
  {
@@ -12971,7 +13028,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2020_Q2)"
   ],
-  "id": "E0310",
+  "id": "E0312",
   "turn": 180
  },
  {
@@ -13013,7 +13070,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2020_Q3)"
   ],
-  "id": "E0311",
+  "id": "E0313",
   "turn": 181
  },
  {
@@ -13042,7 +13099,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2020_Q3)"
   ],
-  "id": "E0312",
+  "id": "E0314",
   "turn": 181
  },
  {
@@ -13081,7 +13138,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2020_Q3)"
   ],
-  "id": "E0313",
+  "id": "E0315",
   "turn": 183
  },
  {
@@ -13120,7 +13177,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2020_Q3)"
   ],
-  "id": "E0314",
+  "id": "E0316",
   "turn": 184
  },
  {
@@ -13176,7 +13233,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2020_Q3)"
   ],
-  "id": "E0315",
+  "id": "E0317",
   "turn": 185
  },
  {
@@ -13202,7 +13259,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2020_Q3)"
   ],
-  "id": "E0316",
+  "id": "E0318",
   "turn": 185
  },
  {
@@ -13237,7 +13294,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2020_Q3)"
   ],
-  "id": "E0317",
+  "id": "E0319",
   "turn": 186
  },
  {
@@ -13267,7 +13324,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2020_Q3)"
   ],
-  "id": "E0318",
+  "id": "E0320",
   "turn": 189
  },
  {
@@ -13296,7 +13353,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2020_Q3)"
   ],
-  "id": "E0319",
+  "id": "E0321",
   "turn": 190
  },
  {
@@ -13343,7 +13400,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2020_Q3)"
   ],
-  "id": "E0320",
+  "id": "E0322",
   "turn": 190
  },
  {
@@ -13372,7 +13429,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2020_Q3)"
   ],
-  "id": "E0321",
+  "id": "E0323",
   "turn": 190
  },
  {
@@ -13416,7 +13473,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2020_Q3)"
   ],
-  "id": "E0322",
+  "id": "E0324",
   "turn": 190
  },
  {
@@ -13446,7 +13503,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2020_Q3)"
   ],
-  "id": "E0323",
+  "id": "E0325",
   "turn": 190
  },
  {
@@ -13498,7 +13555,7 @@
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2020_Q3)",
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2020_Q4–January_2021)"
   ],
-  "id": "E0324",
+  "id": "E0326",
   "turn": 192
  },
  {
@@ -13525,7 +13582,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2020_Q3)"
   ],
-  "id": "E0325",
+  "id": "E0327",
   "turn": 192
  },
  {
@@ -13554,7 +13611,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2020_Q3)"
   ],
-  "id": "E0326",
+  "id": "E0328",
   "turn": 192
  },
  {
@@ -13622,7 +13679,7 @@
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2020_Q3)",
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2020_Q4–January_2021)"
   ],
-  "id": "E0327",
+  "id": "E0329",
   "turn": 193
  },
  {
@@ -13669,7 +13726,7 @@
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2020_Q3)",
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2020_Q4–January_2021)"
   ],
-  "id": "E0328",
+  "id": "E0330",
   "turn": 193
  },
  {
@@ -13717,7 +13774,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2020_Q4–January_2021)"
   ],
-  "id": "E0329",
+  "id": "E0331",
   "turn": 194
  },
  {
@@ -13756,7 +13813,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2020_Q4–January_2021)"
   ],
-  "id": "E0330",
+  "id": "E0332",
   "turn": 197
  },
  {
@@ -13782,7 +13839,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2020_Q4–January_2021)"
   ],
-  "id": "E0331",
+  "id": "E0333",
   "turn": 197
  },
  {
@@ -13827,7 +13884,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2020_Q4–January_2021)"
   ],
-  "id": "E0332",
+  "id": "E0334",
   "turn": 198
  },
  {
@@ -13857,7 +13914,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2020_Q4–January_2021)"
   ],
-  "id": "E0333",
+  "id": "E0335",
   "turn": 199
  },
  {
@@ -13896,7 +13953,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2020_Q4–January_2021)"
   ],
-  "id": "E0334",
+  "id": "E0336",
   "turn": 199
  },
  {
@@ -13924,7 +13981,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2020_Q4–January_2021)"
   ],
-  "id": "E0335",
+  "id": "E0337",
   "turn": 199
  },
  {
@@ -13963,7 +14020,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2020_Q4–January_2021)"
   ],
-  "id": "E0336",
+  "id": "E0338",
   "turn": 199
  },
  {
@@ -13998,7 +14055,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2020_Q4–January_2021)"
   ],
-  "id": "E0337",
+  "id": "E0339",
   "turn": 200
  },
  {
@@ -14034,7 +14091,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2020_Q4–January_2021)"
   ],
-  "id": "E0338",
+  "id": "E0340",
   "turn": 201
  },
  {
@@ -14075,7 +14132,7 @@
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2020_Q2)",
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2020_Q4–January_2021)"
   ],
-  "id": "E0339",
+  "id": "E0341",
   "turn": 201
  },
  {
@@ -14119,7 +14176,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2020_Q4–January_2021)"
   ],
-  "id": "E0340",
+  "id": "E0342",
   "turn": 202
  },
  {
@@ -14159,7 +14216,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2020_Q4–January_2021)"
   ],
-  "id": "E0341",
+  "id": "E0343",
   "turn": 202
  },
  {
@@ -14202,7 +14259,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2020_Q4–January_2021)"
   ],
-  "id": "E0342",
+  "id": "E0344",
   "turn": 203
  },
  {
@@ -14243,7 +14300,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2020_Q4–January_2021)"
   ],
-  "id": "E0343",
+  "id": "E0345",
   "turn": 204
  },
  {
@@ -14272,7 +14329,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2020_Q4–January_2021)"
   ],
-  "id": "E0344",
+  "id": "E0346",
   "turn": 205
  },
  {
@@ -14310,7 +14367,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2020_Q4–January_2021)"
   ],
-  "id": "E0345",
+  "id": "E0347",
   "turn": 205
  },
  {
@@ -14344,7 +14401,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2020_Q4–January_2021)"
   ],
-  "id": "E0346",
+  "id": "E0348",
   "turn": 207
  },
  {
@@ -14382,7 +14439,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2020_Q4–January_2021)"
   ],
-  "id": "E0347",
+  "id": "E0349",
   "turn": 207
  },
  {
@@ -14412,7 +14469,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2020_Q4–January_2021)"
   ],
-  "id": "E0348",
+  "id": "E0350",
   "turn": 207
  },
  {
@@ -14436,7 +14493,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2020_Q4–January_2021)"
   ],
-  "id": "E0349",
+  "id": "E0351",
   "turn": 207
  },
  {
@@ -14478,7 +14535,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2020_Q4–January_2021)"
   ],
-  "id": "E0350",
+  "id": "E0352",
   "turn": 207
  },
  {
@@ -14508,7 +14565,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2020_Q4–January_2021)"
   ],
-  "id": "E0351",
+  "id": "E0353",
   "turn": 207
  },
  {
@@ -14549,7 +14606,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2020_Q4–January_2021)"
   ],
-  "id": "E0352",
+  "id": "E0354",
   "turn": 207
  },
  {
@@ -14586,7 +14643,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2020_Q4–January_2021)"
   ],
-  "id": "E0353",
+  "id": "E0355",
   "turn": 207
  },
  {
@@ -14645,7 +14702,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2020_Q4–January_2021)"
   ],
-  "id": "E0354",
+  "id": "E0356",
   "turn": 208
  },
  {
@@ -14674,7 +14731,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2020_Q4–January_2021)"
   ],
-  "id": "E0355",
+  "id": "E0357",
   "turn": 208
  },
  {
@@ -14704,7 +14761,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2020_Q4–January_2021)"
   ],
-  "id": "E0356",
+  "id": "E0358",
   "turn": 208
  },
  {
@@ -14740,7 +14797,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_first_Trump_presidency_(2020_Q4–January_2021)"
   ],
-  "id": "E0357",
+  "id": "E0359",
   "turn": 209
  },
  {
@@ -14769,7 +14826,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/2021_in_the_United_States"
   ],
-  "id": "E0358",
+  "id": "E0360",
   "turn": 210
  },
  {
@@ -14829,7 +14886,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/2021_in_the_United_States"
   ],
-  "id": "E0359",
+  "id": "E0361",
   "turn": 210
  },
  {
@@ -14862,7 +14919,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/2021_in_the_United_States"
   ],
-  "id": "E0360",
+  "id": "E0362",
   "turn": 212
  },
  {
@@ -14894,7 +14951,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/2021_in_the_United_States"
   ],
-  "id": "E0361",
+  "id": "E0363",
   "turn": 212
  },
  {
@@ -14921,7 +14978,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/2021_in_the_United_States"
   ],
-  "id": "E0362",
+  "id": "E0364",
   "turn": 213
  },
  {
@@ -14954,7 +15011,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/2021_in_the_United_States"
   ],
-  "id": "E0363",
+  "id": "E0365",
   "turn": 214
  },
  {
@@ -14992,7 +15049,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/2021_in_the_United_States"
   ],
-  "id": "E0364",
+  "id": "E0366",
   "turn": 222
  },
  {
@@ -15025,7 +15082,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/2021_in_the_United_States"
   ],
-  "id": "E0365",
+  "id": "E0367",
   "turn": 229
  },
  {
@@ -15069,7 +15126,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/2021_in_the_United_States"
   ],
-  "id": "E0366",
+  "id": "E0368",
   "turn": 229
  },
  {
@@ -15104,7 +15161,7 @@
    "https://en.wikipedia.org/wiki/2021_in_the_United_States",
    "https://en.wikipedia.org/wiki/2024_in_the_United_States"
   ],
-  "id": "E0367",
+  "id": "E0369",
   "turn": 231
  },
  {
@@ -15150,7 +15207,7 @@
    "https://en.wikipedia.org/wiki/2022_in_the_United_States",
    "https://en.wikipedia.org/wiki/2023_in_the_United_States"
   ],
-  "id": "E0368",
+  "id": "E0370",
   "turn": 232
  },
  {
@@ -15212,7 +15269,7 @@
    "https://en.wikipedia.org/wiki/2021_in_the_United_States",
    "https://en.wikipedia.org/wiki/2022_in_the_United_States"
   ],
-  "id": "E0369",
+  "id": "E0371",
   "turn": 237
  },
  {
@@ -15253,7 +15310,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/2021_in_the_United_States"
   ],
-  "id": "E0370",
+  "id": "E0372",
   "turn": 239
  },
  {
@@ -15288,7 +15345,7 @@
    "https://en.wikipedia.org/wiki/2021_in_the_United_States",
    "https://en.wikipedia.org/wiki/2022_in_the_United_States"
   ],
-  "id": "E0371",
+  "id": "E0373",
   "turn": 240
  },
  {
@@ -15315,7 +15372,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/2021_in_the_United_States"
   ],
-  "id": "E0372",
+  "id": "E0374",
   "turn": 241
  },
  {
@@ -15350,7 +15407,7 @@
    "https://en.wikipedia.org/wiki/2021_in_the_United_States",
    "https://en.wikipedia.org/wiki/2022_in_the_United_States"
   ],
-  "id": "E0373",
+  "id": "E0375",
   "turn": 242
  },
  {
@@ -15416,7 +15473,7 @@
    "https://en.wikipedia.org/wiki/2022_in_the_United_States",
    "https://en.wikipedia.org/wiki/2023_in_the_United_States"
   ],
-  "id": "E0374",
+  "id": "E0376",
   "turn": 244
  },
  {
@@ -15452,7 +15509,7 @@
    "https://en.wikipedia.org/wiki/2021_in_the_United_States",
    "https://en.wikipedia.org/wiki/2022_in_the_United_States"
   ],
-  "id": "E0375",
+  "id": "E0377",
   "turn": 244
  },
  {
@@ -15483,7 +15540,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/2021_in_the_United_States"
   ],
-  "id": "E0376",
+  "id": "E0378",
   "turn": 252
  },
  {
@@ -15513,7 +15570,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/2021_in_the_United_States"
   ],
-  "id": "E0377",
+  "id": "E0379",
   "turn": 253
  },
  {
@@ -15557,7 +15614,7 @@
    "https://en.wikipedia.org/wiki/2022_in_the_United_States",
    "https://en.wikipedia.org/wiki/2024_in_the_United_States"
   ],
-  "id": "E0378",
+  "id": "E0380",
   "turn": 258
  },
  {
@@ -15586,7 +15643,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/2022_in_the_United_States"
   ],
-  "id": "E0379",
+  "id": "E0381",
   "turn": 264
  },
  {
@@ -15613,7 +15670,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Truth_Social"
   ],
-  "id": "E0380",
+  "id": "E0382",
   "turn": 266
  },
  {
@@ -15651,7 +15708,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/2022_in_the_United_States"
   ],
-  "id": "E0381",
+  "id": "E0383",
   "turn": 266
  },
  {
@@ -15691,7 +15748,7 @@
    "https://en.wikipedia.org/wiki/2022_in_the_United_States",
    "https://en.wikipedia.org/wiki/2023_in_the_United_States"
   ],
-  "id": "E0382",
+  "id": "E0384",
   "turn": 271
  },
  {
@@ -15739,7 +15796,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/2022_in_the_United_States"
   ],
-  "id": "E0383",
+  "id": "E0385",
   "turn": 275
  },
  {
@@ -15776,7 +15833,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/2022_in_the_United_States"
   ],
-  "id": "E0384",
+  "id": "E0386",
   "turn": 283
  },
  {
@@ -15818,7 +15875,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/2022_in_the_United_States"
   ],
-  "id": "E0385",
+  "id": "E0387",
   "turn": 284
  },
  {
@@ -15855,7 +15912,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/2022_in_the_United_States"
   ],
-  "id": "E0386",
+  "id": "E0388",
   "turn": 286
  },
  {
@@ -15894,7 +15951,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/2022_in_the_United_States"
   ],
-  "id": "E0387",
+  "id": "E0389",
   "turn": 288
  },
  {
@@ -15925,7 +15982,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/2022_in_the_United_States"
   ],
-  "id": "E0388",
+  "id": "E0390",
   "turn": 289
  },
  {
@@ -15962,7 +16019,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/2022_in_the_United_States"
   ],
-  "id": "E0389",
+  "id": "E0391",
   "turn": 289
  },
  {
@@ -15992,7 +16049,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/2022_in_the_United_States"
   ],
-  "id": "E0390",
+  "id": "E0392",
   "turn": 289
  },
  {
@@ -16031,7 +16088,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/2022_in_the_United_States"
   ],
-  "id": "E0391",
+  "id": "E0393",
   "turn": 290
  },
  {
@@ -16061,7 +16118,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/2022_in_the_United_States"
   ],
-  "id": "E0392",
+  "id": "E0394",
   "turn": 290
  },
  {
@@ -16092,7 +16149,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/2022_in_the_United_States"
   ],
-  "id": "E0393",
+  "id": "E0395",
   "turn": 291
  },
  {
@@ -16127,7 +16184,7 @@
    "https://en.wikipedia.org/wiki/2022_in_the_United_States",
    "https://en.wikipedia.org/wiki/2023_in_the_United_States"
   ],
-  "id": "E0394",
+  "id": "E0396",
   "turn": 292
  },
  {
@@ -16158,7 +16215,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/2022_in_the_United_States"
   ],
-  "id": "E0395",
+  "id": "E0397",
   "turn": 295
  },
  {
@@ -16200,7 +16257,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/2022_in_the_United_States"
   ],
-  "id": "E0396",
+  "id": "E0398",
   "turn": 295
  },
  {
@@ -16253,7 +16310,7 @@
    "https://en.wikipedia.org/wiki/2023_in_the_United_States",
    "https://en.wikipedia.org/wiki/2024_in_the_United_States"
   ],
-  "id": "E0397",
+  "id": "E0399",
   "turn": 296
  },
  {
@@ -16296,7 +16353,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/2022_in_the_United_States"
   ],
-  "id": "E0398",
+  "id": "E0400",
   "turn": 299
  },
  {
@@ -16329,7 +16386,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/2022_in_the_United_States"
   ],
-  "id": "E0399",
+  "id": "E0401",
   "turn": 300
  },
  {
@@ -16359,7 +16416,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/2022_in_the_United_States"
   ],
-  "id": "E0400",
+  "id": "E0402",
   "turn": 302
  },
  {
@@ -16390,7 +16447,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/2022_in_the_United_States"
   ],
-  "id": "E0401",
+  "id": "E0403",
   "turn": 303
  },
  {
@@ -16419,7 +16476,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/2022_in_the_United_States"
   ],
-  "id": "E0402",
+  "id": "E0404",
   "turn": 304
  },
  {
@@ -16450,7 +16507,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/2022_in_the_United_States"
   ],
-  "id": "E0403",
+  "id": "E0405",
   "turn": 305
  },
  {
@@ -16491,7 +16548,7 @@
    "https://en.wikipedia.org/wiki/2022_in_the_United_States",
    "https://en.wikipedia.org/wiki/2023_in_the_United_States"
   ],
-  "id": "E0404",
+  "id": "E0406",
   "turn": 306
  },
  {
@@ -16524,7 +16581,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/2022_in_the_United_States"
   ],
-  "id": "E0405",
+  "id": "E0407",
   "turn": 309
  },
  {
@@ -16562,7 +16619,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/2023_in_the_United_States"
   ],
-  "id": "E0406",
+  "id": "E0408",
   "turn": 311
  },
  {
@@ -16603,7 +16660,7 @@
    "https://en.wikipedia.org/wiki/2023_in_the_United_States",
    "https://en.wikipedia.org/wiki/2024_in_the_United_States"
   ],
-  "id": "E0407",
+  "id": "E0409",
   "turn": 312
  },
  {
@@ -16634,7 +16691,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/2023_in_the_United_States"
   ],
-  "id": "E0408",
+  "id": "E0410",
   "turn": 317
  },
  {
@@ -16663,7 +16720,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/2023_in_the_United_States"
   ],
-  "id": "E0409",
+  "id": "E0411",
   "turn": 320
  },
  {
@@ -16698,7 +16755,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/2023_in_the_United_States"
   ],
-  "id": "E0410",
+  "id": "E0412",
   "turn": 323
  },
  {
@@ -16733,7 +16790,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/2023_in_the_United_States"
   ],
-  "id": "E0411",
+  "id": "E0413",
   "turn": 326
  },
  {
@@ -16769,7 +16826,7 @@
    "https://en.wikipedia.org/wiki/2023_in_the_United_States",
    "https://en.wikipedia.org/wiki/2024_in_the_United_States"
   ],
-  "id": "E0412",
+  "id": "E0414",
   "turn": 329
  },
  {
@@ -16803,7 +16860,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/2023_in_the_United_States"
   ],
-  "id": "E0413",
+  "id": "E0415",
   "turn": 329
  },
  {
@@ -16835,7 +16892,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/2023_in_the_United_States"
   ],
-  "id": "E0414",
+  "id": "E0416",
   "turn": 329
  },
  {
@@ -16870,7 +16927,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/2023_in_the_United_States"
   ],
-  "id": "E0415",
+  "id": "E0417",
   "turn": 331
  },
  {
@@ -16904,7 +16961,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/2023_in_the_United_States"
   ],
-  "id": "E0416",
+  "id": "E0418",
   "turn": 332
  },
  {
@@ -16945,7 +17002,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/2023_in_the_United_States"
   ],
-  "id": "E0417",
+  "id": "E0419",
   "turn": 333
  },
  {
@@ -16995,7 +17052,7 @@
    "https://en.wikipedia.org/wiki/2023_in_the_United_States",
    "https://en.wikipedia.org/wiki/2024_in_the_United_States"
   ],
-  "id": "E0418",
+  "id": "E0420",
   "turn": 335
  },
  {
@@ -17022,7 +17079,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/2023_in_the_United_States"
   ],
-  "id": "E0419",
+  "id": "E0421",
   "turn": 336
  },
  {
@@ -17062,7 +17119,7 @@
    "https://en.wikipedia.org/wiki/2023_in_the_United_States",
    "https://en.wikipedia.org/wiki/2024_in_the_United_States"
   ],
-  "id": "E0420",
+  "id": "E0422",
   "turn": 341
  },
  {
@@ -17100,7 +17157,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/2023_in_the_United_States"
   ],
-  "id": "E0421",
+  "id": "E0423",
   "turn": 343
  },
  {
@@ -17147,7 +17204,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/2023_in_the_United_States"
   ],
-  "id": "E0422",
+  "id": "E0424",
   "turn": 350
  },
  {
@@ -17175,7 +17232,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/October_7_attacks"
   ],
-  "id": "E0423",
+  "id": "E0425",
   "turn": 351
  },
  {
@@ -17218,7 +17275,7 @@
    "https://en.wikipedia.org/wiki/2023_in_the_United_States",
    "https://en.wikipedia.org/wiki/2024_in_the_United_States"
   ],
-  "id": "E0424",
+  "id": "E0426",
   "turn": 352
  },
  {
@@ -17257,7 +17314,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/2023_in_the_United_States"
   ],
-  "id": "E0425",
+  "id": "E0427",
   "turn": 352
  },
  {
@@ -17296,7 +17353,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/2023_in_the_United_States"
   ],
-  "id": "E0426",
+  "id": "E0428",
   "turn": 354
  },
  {
@@ -17338,7 +17395,7 @@
    "https://en.wikipedia.org/wiki/2023_in_the_United_States",
    "https://en.wikipedia.org/wiki/2024_in_the_United_States"
   ],
-  "id": "E0427",
+  "id": "E0429",
   "turn": 355
  },
  {
@@ -17378,7 +17435,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/2023_in_the_United_States"
   ],
-  "id": "E0428",
+  "id": "E0430",
   "turn": 356
  },
  {
@@ -17409,7 +17466,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/2023_in_the_United_States"
   ],
-  "id": "E0429",
+  "id": "E0431",
   "turn": 358
  },
  {
@@ -17438,7 +17495,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/2023_in_the_United_States"
   ],
-  "id": "E0430",
+  "id": "E0432",
   "turn": 361
  },
  {
@@ -17483,7 +17540,7 @@
    "https://en.wikipedia.org/wiki/2023_in_the_United_States",
    "https://en.wikipedia.org/wiki/2024_in_the_United_States"
   ],
-  "id": "E0431",
+  "id": "E0433",
   "turn": 361
  },
  {
@@ -17512,7 +17569,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/2024_in_the_United_States"
   ],
-  "id": "E0432",
+  "id": "E0434",
   "turn": 363
  },
  {
@@ -17548,7 +17605,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/2024_in_the_United_States"
   ],
-  "id": "E0433",
+  "id": "E0435",
   "turn": 364
  },
  {
@@ -17598,7 +17655,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/2024_in_the_United_States"
   ],
-  "id": "E0434",
+  "id": "E0436",
   "turn": 365
  },
  {
@@ -17625,7 +17682,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/2024_in_the_United_States"
   ],
-  "id": "E0435",
+  "id": "E0437",
   "turn": 367
  },
  {
@@ -17662,7 +17719,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/2024_in_the_United_States"
   ],
-  "id": "E0436",
+  "id": "E0438",
   "turn": 368
  },
  {
@@ -17697,7 +17754,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/2024_in_the_United_States"
   ],
-  "id": "E0437",
+  "id": "E0439",
   "turn": 370
  },
  {
@@ -17732,7 +17789,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/2024_in_the_United_States"
   ],
-  "id": "E0438",
+  "id": "E0440",
   "turn": 372
  },
  {
@@ -17763,7 +17820,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/2024_in_the_United_States"
   ],
-  "id": "E0439",
+  "id": "E0441",
   "turn": 379
  },
  {
@@ -17807,7 +17864,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/2024_in_the_United_States"
   ],
-  "id": "E0440",
+  "id": "E0442",
   "turn": 379
  },
  {
@@ -17837,7 +17894,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/2024_in_the_United_States"
   ],
-  "id": "E0441",
+  "id": "E0443",
   "turn": 380
  },
  {
@@ -17868,7 +17925,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/2024_in_the_United_States"
   ],
-  "id": "E0442",
+  "id": "E0444",
   "turn": 382
  },
  {
@@ -17897,7 +17954,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/2024_in_the_United_States"
   ],
-  "id": "E0443",
+  "id": "E0445",
   "turn": 384
  },
  {
@@ -17932,7 +17989,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/2024_in_the_United_States"
   ],
-  "id": "E0444",
+  "id": "E0446",
   "turn": 385
  },
  {
@@ -17992,7 +18049,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/2024_in_the_United_States"
   ],
-  "id": "E0445",
+  "id": "E0447",
   "turn": 388
  },
  {
@@ -18029,7 +18086,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/2024_in_the_United_States"
   ],
-  "id": "E0446",
+  "id": "E0448",
   "turn": 389
  },
  {
@@ -18058,7 +18115,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/2024_in_the_United_States"
   ],
-  "id": "E0447",
+  "id": "E0449",
   "turn": 389
  },
  {
@@ -18097,7 +18154,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/2024_in_the_United_States"
   ],
-  "id": "E0448",
+  "id": "E0450",
   "turn": 391
  },
  {
@@ -18127,7 +18184,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/2024_in_the_United_States"
   ],
-  "id": "E0449",
+  "id": "E0451",
   "turn": 391
  },
  {
@@ -18157,7 +18214,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/2024_in_the_United_States"
   ],
-  "id": "E0450",
+  "id": "E0452",
   "turn": 391
  },
  {
@@ -18196,7 +18253,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/2024_in_the_United_States"
   ],
-  "id": "E0451",
+  "id": "E0453",
   "turn": 392
  },
  {
@@ -18232,7 +18289,7 @@
    "https://en.wikipedia.org/wiki/2023_in_the_United_States",
    "https://en.wikipedia.org/wiki/2024_in_the_United_States"
   ],
-  "id": "E0452",
+  "id": "E0454",
   "turn": 397
  },
  {
@@ -18261,7 +18318,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/2024_in_the_United_States"
   ],
-  "id": "E0453",
+  "id": "E0455",
   "turn": 397
  },
  {
@@ -18296,7 +18353,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/2024_in_the_United_States"
   ],
-  "id": "E0454",
+  "id": "E0456",
   "turn": 399
  },
  {
@@ -18326,7 +18383,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/2024_in_the_United_States"
   ],
-  "id": "E0455",
+  "id": "E0457",
   "turn": 400
  },
  {
@@ -18361,7 +18418,7 @@
    "https://en.wikipedia.org/wiki/2021_in_the_United_States",
    "https://en.wikipedia.org/wiki/2024_in_the_United_States"
   ],
-  "id": "E0456",
+  "id": "E0458",
   "turn": 401
  },
  {
@@ -18390,7 +18447,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/2024_in_the_United_States"
   ],
-  "id": "E0457",
+  "id": "E0459",
   "turn": 402
  },
  {
@@ -18423,7 +18480,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/2024_in_the_United_States"
   ],
-  "id": "E0458",
+  "id": "E0460",
   "turn": 406
  },
  {
@@ -18453,7 +18510,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/2024_in_the_United_States"
   ],
-  "id": "E0459",
+  "id": "E0461",
   "turn": 407
  },
  {
@@ -18485,7 +18542,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/2024_in_the_United_States"
   ],
-  "id": "E0460",
+  "id": "E0462",
   "turn": 407
  },
  {
@@ -18517,7 +18574,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/2024_in_the_United_States"
   ],
-  "id": "E0461",
+  "id": "E0463",
   "turn": 408
  },
  {
@@ -18581,7 +18638,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/2024_in_the_United_States"
   ],
-  "id": "E0462",
+  "id": "E0464",
   "turn": 408
  },
  {
@@ -18612,7 +18669,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/2024_in_the_United_States"
   ],
-  "id": "E0463",
+  "id": "E0465",
   "turn": 408
  },
  {
@@ -18648,7 +18705,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/2024_in_the_United_States"
   ],
-  "id": "E0464",
+  "id": "E0466",
   "turn": 408
  },
  {
@@ -18678,7 +18735,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/2024_in_the_United_States"
   ],
-  "id": "E0465",
+  "id": "E0467",
   "turn": 409
  },
  {
@@ -18714,7 +18771,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/2024_in_the_United_States"
   ],
-  "id": "E0466",
+  "id": "E0468",
   "turn": 409
  },
  {
@@ -18744,7 +18801,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/2024_in_the_United_States"
   ],
-  "id": "E0467",
+  "id": "E0469",
   "turn": 410
  },
  {
@@ -18774,7 +18831,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/2024_in_the_United_States"
   ],
-  "id": "E0468",
+  "id": "E0470",
   "turn": 410
  },
  {
@@ -18808,7 +18865,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Fall_of_the_Assad_regime"
   ],
-  "id": "E0469",
+  "id": "E0471",
   "turn": 412
  },
  {
@@ -18846,7 +18903,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/2024_in_the_United_States"
   ],
-  "id": "E0470",
+  "id": "E0472",
   "turn": 412
  },
  {
@@ -18881,7 +18938,7 @@
    }
   ],
   "via": [],
-  "id": "E0471",
+  "id": "E0473",
   "turn": 416
  },
  {
@@ -18909,7 +18966,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Prosecution_of_Donald_Trump_in_New_York"
   ],
-  "id": "E0472",
+  "id": "E0474",
   "turn": 417
  },
  {
@@ -18948,7 +19005,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q1)"
   ],
-  "id": "E0473",
+  "id": "E0475",
   "turn": 418
  },
  {
@@ -18985,7 +19042,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q1)"
   ],
-  "id": "E0474",
+  "id": "E0476",
   "turn": 418
  },
  {
@@ -19040,7 +19097,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q1)"
   ],
-  "id": "E0475",
+  "id": "E0477",
   "turn": 418
  },
  {
@@ -19088,7 +19145,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q1)"
   ],
-  "id": "E0476",
+  "id": "E0478",
   "turn": 418
  },
  {
@@ -19121,7 +19178,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q1)"
   ],
-  "id": "E0477",
+  "id": "E0479",
   "turn": 418
  },
  {
@@ -19188,7 +19245,7 @@
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q1)",
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q2)"
   ],
-  "id": "E0478",
+  "id": "E0480",
   "turn": 418
  },
  {
@@ -19222,7 +19279,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q1)"
   ],
-  "id": "E0479",
+  "id": "E0481",
   "turn": 418
  },
  {
@@ -19255,7 +19312,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q1)"
   ],
-  "id": "E0480",
+  "id": "E0482",
   "turn": 419
  },
  {
@@ -19292,7 +19349,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q1)"
   ],
-  "id": "E0481",
+  "id": "E0483",
   "turn": 419
  },
  {
@@ -19324,7 +19381,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q1)"
   ],
-  "id": "E0482",
+  "id": "E0484",
   "turn": 419
  },
  {
@@ -19377,7 +19434,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q1)"
   ],
-  "id": "E0483",
+  "id": "E0485",
   "turn": 419
  },
  {
@@ -19426,7 +19483,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q1)"
   ],
-  "id": "E0484",
+  "id": "E0486",
   "turn": 419
  },
  {
@@ -19461,7 +19518,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q1)"
   ],
-  "id": "E0485",
+  "id": "E0487",
   "turn": 419
  },
  {
@@ -19499,7 +19556,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q1)"
   ],
-  "id": "E0486",
+  "id": "E0488",
   "turn": 419
  },
  {
@@ -19543,7 +19600,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q1)"
   ],
-  "id": "E0487",
+  "id": "E0489",
   "turn": 420
  },
  {
@@ -19582,7 +19639,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q1)"
   ],
-  "id": "E0488",
+  "id": "E0490",
   "turn": 420
  },
  {
@@ -19614,7 +19671,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q1)"
   ],
-  "id": "E0489",
+  "id": "E0491",
   "turn": 420
  },
  {
@@ -19645,7 +19702,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q1)"
   ],
-  "id": "E0490",
+  "id": "E0492",
   "turn": 420
  },
  {
@@ -19707,7 +19764,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q1)"
   ],
-  "id": "E0491",
+  "id": "E0493",
   "turn": 420
  },
  {
@@ -19743,7 +19800,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q1)"
   ],
-  "id": "E0492",
+  "id": "E0494",
   "turn": 420
  },
  {
@@ -19774,7 +19831,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q1)"
   ],
-  "id": "E0493",
+  "id": "E0495",
   "turn": 420
  },
  {
@@ -19811,7 +19868,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q1)"
   ],
-  "id": "E0494",
+  "id": "E0496",
   "turn": 420
  },
  {
@@ -19847,7 +19904,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q1)"
   ],
-  "id": "E0495",
+  "id": "E0497",
   "turn": 420
  },
  {
@@ -19880,7 +19937,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q1)"
   ],
-  "id": "E0496",
+  "id": "E0498",
   "turn": 420
  },
  {
@@ -19918,7 +19975,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q1)"
   ],
-  "id": "E0497",
+  "id": "E0499",
   "turn": 421
  },
  {
@@ -19985,7 +20042,7 @@
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q1)",
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q2)"
   ],
-  "id": "E0498",
+  "id": "E0500",
   "turn": 421
  },
  {
@@ -20014,7 +20071,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q1)"
   ],
-  "id": "E0499",
+  "id": "E0501",
   "turn": 421
  },
  {
@@ -20078,7 +20135,7 @@
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q1)",
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q2)"
   ],
-  "id": "E0500",
+  "id": "E0502",
   "turn": 421
  },
  {
@@ -20119,7 +20176,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q1)"
   ],
-  "id": "E0501",
+  "id": "E0503",
   "turn": 421
  },
  {
@@ -20149,7 +20206,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q1)"
   ],
-  "id": "E0502",
+  "id": "E0504",
   "turn": 421
  },
  {
@@ -20194,7 +20251,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q1)"
   ],
-  "id": "E0503",
+  "id": "E0505",
   "turn": 422
  },
  {
@@ -20231,7 +20288,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q1)"
   ],
-  "id": "E0504",
+  "id": "E0506",
   "turn": 423
  },
  {
@@ -20264,7 +20321,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q1)"
   ],
-  "id": "E0505",
+  "id": "E0507",
   "turn": 423
  },
  {
@@ -20293,7 +20350,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q1)"
   ],
-  "id": "E0506",
+  "id": "E0508",
   "turn": 423
  },
  {
@@ -20330,7 +20387,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q1)"
   ],
-  "id": "E0507",
+  "id": "E0509",
   "turn": 423
  },
  {
@@ -20361,7 +20418,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q1)"
   ],
-  "id": "E0508",
+  "id": "E0510",
   "turn": 423
  },
  {
@@ -20403,7 +20460,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q1)"
   ],
-  "id": "E0509",
+  "id": "E0511",
   "turn": 423
  },
  {
@@ -20437,7 +20494,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q1)"
   ],
-  "id": "E0510",
+  "id": "E0512",
   "turn": 423
  },
  {
@@ -20489,7 +20546,7 @@
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q1)",
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q2)"
   ],
-  "id": "E0511",
+  "id": "E0513",
   "turn": 424
  },
  {
@@ -20518,7 +20575,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q1)"
   ],
-  "id": "E0512",
+  "id": "E0514",
   "turn": 424
  },
  {
@@ -20550,7 +20607,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q1)"
   ],
-  "id": "E0513",
+  "id": "E0515",
   "turn": 424
  },
  {
@@ -20577,7 +20634,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q1)"
   ],
-  "id": "E0514",
+  "id": "E0516",
   "turn": 425
  },
  {
@@ -20612,7 +20669,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q1)"
   ],
-  "id": "E0515",
+  "id": "E0517",
   "turn": 425
  },
  {
@@ -20679,7 +20736,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q1)"
   ],
-  "id": "E0516",
+  "id": "E0518",
   "turn": 426
  },
  {
@@ -20716,7 +20773,7 @@
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q1)",
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q2)"
   ],
-  "id": "E0517",
+  "id": "E0519",
   "turn": 426
  },
  {
@@ -20756,7 +20813,7 @@
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q1)",
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q3)"
   ],
-  "id": "E0518",
+  "id": "E0520",
   "turn": 426
  },
  {
@@ -20790,7 +20847,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q1)"
   ],
-  "id": "E0519",
+  "id": "E0521",
   "turn": 427
  },
  {
@@ -20844,7 +20901,7 @@
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q1)",
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q2)"
   ],
-  "id": "E0520",
+  "id": "E0522",
   "turn": 427
  },
  {
@@ -20877,7 +20934,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q1)"
   ],
-  "id": "E0521",
+  "id": "E0523",
   "turn": 427
  },
  {
@@ -20909,7 +20966,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q1)"
   ],
-  "id": "E0522",
+  "id": "E0524",
   "turn": 428
  },
  {
@@ -20938,7 +20995,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q1)"
   ],
-  "id": "E0523",
+  "id": "E0525",
   "turn": 428
  },
  {
@@ -21007,7 +21064,7 @@
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q1)",
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q2)"
   ],
-  "id": "E0524",
+  "id": "E0526",
   "turn": 428
  },
  {
@@ -21046,7 +21103,7 @@
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q1)",
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q2)"
   ],
-  "id": "E0525",
+  "id": "E0527",
   "turn": 428
  },
  {
@@ -21075,7 +21132,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q2)"
   ],
-  "id": "E0526",
+  "id": "E0528",
   "turn": 428
  },
  {
@@ -21104,7 +21161,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q2)"
   ],
-  "id": "E0527",
+  "id": "E0529",
   "turn": 429
  },
  {
@@ -21137,7 +21194,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q2)"
   ],
-  "id": "E0528",
+  "id": "E0530",
   "turn": 429
  },
  {
@@ -21168,7 +21225,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q2)"
   ],
-  "id": "E0529",
+  "id": "E0531",
   "turn": 429
  },
  {
@@ -21226,7 +21283,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q2)"
   ],
-  "id": "E0530",
+  "id": "E0532",
   "turn": 430
  },
  {
@@ -21256,7 +21313,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Tariffs_in_the_second_Trump_administration"
   ],
-  "id": "E0531",
+  "id": "E0533",
   "turn": 430
  },
  {
@@ -21293,7 +21350,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q2)"
   ],
-  "id": "E0532",
+  "id": "E0534",
   "turn": 430
  },
  {
@@ -21326,7 +21383,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q2)"
   ],
-  "id": "E0533",
+  "id": "E0535",
   "turn": 431
  },
  {
@@ -21355,7 +21412,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q2)"
   ],
-  "id": "E0534",
+  "id": "E0536",
   "turn": 431
  },
  {
@@ -21398,7 +21455,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q2)"
   ],
-  "id": "E0535",
+  "id": "E0537",
   "turn": 432
  },
  {
@@ -21431,7 +21488,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q2)"
   ],
-  "id": "E0536",
+  "id": "E0538",
   "turn": 432
  },
  {
@@ -21465,7 +21522,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q2)"
   ],
-  "id": "E0537",
+  "id": "E0539",
   "turn": 433
  },
  {
@@ -21500,7 +21557,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q2)"
   ],
-  "id": "E0538",
+  "id": "E0540",
   "turn": 433
  },
  {
@@ -21529,7 +21586,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q2)"
   ],
-  "id": "E0539",
+  "id": "E0541",
   "turn": 433
  },
  {
@@ -21565,7 +21622,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q2)"
   ],
-  "id": "E0540",
+  "id": "E0542",
   "turn": 433
  },
  {
@@ -21606,7 +21663,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q2)"
   ],
-  "id": "E0541",
+  "id": "E0543",
   "turn": 434
  },
  {
@@ -21635,7 +21692,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Tariffs_in_the_second_Trump_administration"
   ],
-  "id": "E0542",
+  "id": "E0544",
   "turn": 434
  },
  {
@@ -21687,7 +21744,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q2)"
   ],
-  "id": "E0543",
+  "id": "E0545",
   "turn": 434
  },
  {
@@ -21714,7 +21771,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q2)"
   ],
-  "id": "E0544",
+  "id": "E0546",
   "turn": 435
  },
  {
@@ -21743,7 +21800,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q2)"
   ],
-  "id": "E0545",
+  "id": "E0547",
   "turn": 435
  },
  {
@@ -21772,7 +21829,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q2)"
   ],
-  "id": "E0546",
+  "id": "E0548",
   "turn": 435
  },
  {
@@ -21811,7 +21868,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q2)"
   ],
-  "id": "E0547",
+  "id": "E0549",
   "turn": 435
  },
  {
@@ -21844,7 +21901,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q2)"
   ],
-  "id": "E0548",
+  "id": "E0550",
   "turn": 435
  },
  {
@@ -21873,7 +21930,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q2)"
   ],
-  "id": "E0549",
+  "id": "E0551",
   "turn": 436
  },
  {
@@ -21926,7 +21983,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q2)"
   ],
-  "id": "E0550",
+  "id": "E0552",
   "turn": 436
  },
  {
@@ -21955,7 +22012,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q2)"
   ],
-  "id": "E0551",
+  "id": "E0553",
   "turn": 437
  },
  {
@@ -21984,7 +22041,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q2)"
   ],
-  "id": "E0552",
+  "id": "E0554",
   "turn": 437
  },
  {
@@ -22013,7 +22070,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q2)"
   ],
-  "id": "E0553",
+  "id": "E0555",
   "turn": 437
  },
  {
@@ -22081,7 +22138,7 @@
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q2)",
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q3)"
   ],
-  "id": "E0554",
+  "id": "E0556",
   "turn": 438
  },
  {
@@ -22127,7 +22184,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q2)"
   ],
-  "id": "E0555",
+  "id": "E0557",
   "turn": 439
  },
  {
@@ -22167,7 +22224,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q2)"
   ],
-  "id": "E0556",
+  "id": "E0558",
   "turn": 439
  },
  {
@@ -22235,7 +22292,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q2)"
   ],
-  "id": "E0557",
+  "id": "E0559",
   "turn": 440
  },
  {
@@ -22272,7 +22329,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q2)"
   ],
-  "id": "E0558",
+  "id": "E0560",
   "turn": 440
  },
  {
@@ -22303,7 +22360,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q2)"
   ],
-  "id": "E0559",
+  "id": "E0561",
   "turn": 441
  },
  {
@@ -22336,7 +22393,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q3)"
   ],
-  "id": "E0560",
+  "id": "E0562",
   "turn": 441
  },
  {
@@ -22374,7 +22431,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q3)"
   ],
-  "id": "E0561",
+  "id": "E0563",
   "turn": 441
  },
  {
@@ -22410,7 +22467,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q3)"
   ],
-  "id": "E0562",
+  "id": "E0564",
   "turn": 441
  },
  {
@@ -22459,7 +22516,7 @@
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q2)",
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q3)"
   ],
-  "id": "E0563",
+  "id": "E0565",
   "turn": 442
  },
  {
@@ -22504,7 +22561,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q3)"
   ],
-  "id": "E0564",
+  "id": "E0566",
   "turn": 442
  },
  {
@@ -22554,7 +22611,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q3)"
   ],
-  "id": "E0565",
+  "id": "E0567",
   "turn": 442
  },
  {
@@ -22587,7 +22644,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q3)"
   ],
-  "id": "E0566",
+  "id": "E0568",
   "turn": 442
  },
  {
@@ -22617,7 +22674,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Tariffs_in_the_second_Trump_administration"
   ],
-  "id": "E0567",
+  "id": "E0569",
   "turn": 442
  },
  {
@@ -22653,7 +22710,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q3)"
   ],
-  "id": "E0568",
+  "id": "E0570",
   "turn": 442
  },
  {
@@ -22687,7 +22744,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q3)"
   ],
-  "id": "E0569",
+  "id": "E0571",
   "turn": 443
  },
  {
@@ -22733,7 +22790,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q3)"
   ],
-  "id": "E0570",
+  "id": "E0572",
   "turn": 443
  },
  {
@@ -22783,7 +22840,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q3)"
   ],
-  "id": "E0571",
+  "id": "E0573",
   "turn": 444
  },
  {
@@ -22822,7 +22879,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q3)"
   ],
-  "id": "E0572",
+  "id": "E0574",
   "turn": 444
  },
  {
@@ -22884,7 +22941,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q3)"
   ],
-  "id": "E0573",
+  "id": "E0575",
   "turn": 445
  },
  {
@@ -22917,7 +22974,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q3)"
   ],
-  "id": "E0574",
+  "id": "E0576",
   "turn": 445
  },
  {
@@ -22950,7 +23007,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q3)"
   ],
-  "id": "E0575",
+  "id": "E0577",
   "turn": 446
  },
  {
@@ -22995,7 +23052,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q3)"
   ],
-  "id": "E0576",
+  "id": "E0578",
   "turn": 446
  },
  {
@@ -23052,7 +23109,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q3)"
   ],
-  "id": "E0577",
+  "id": "E0579",
   "turn": 446
  },
  {
@@ -23089,7 +23146,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q3)"
   ],
-  "id": "E0578",
+  "id": "E0580",
   "turn": 446
  },
  {
@@ -23124,7 +23181,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q3)"
   ],
-  "id": "E0579",
+  "id": "E0581",
   "turn": 447
  },
  {
@@ -23166,7 +23223,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q3)"
   ],
-  "id": "E0580",
+  "id": "E0582",
   "turn": 447
  },
  {
@@ -23199,7 +23256,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q3)"
   ],
-  "id": "E0581",
+  "id": "E0583",
   "turn": 448
  },
  {
@@ -23254,7 +23311,7 @@
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q3)",
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q4)"
   ],
-  "id": "E0582",
+  "id": "E0584",
   "turn": 448
  },
  {
@@ -23283,7 +23340,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q3)"
   ],
-  "id": "E0583",
+  "id": "E0585",
   "turn": 448
  },
  {
@@ -23326,7 +23383,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q3)"
   ],
-  "id": "E0584",
+  "id": "E0586",
   "turn": 449
  },
  {
@@ -23361,7 +23418,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Tariffs_in_the_second_Trump_administration"
   ],
-  "id": "E0585",
+  "id": "E0587",
   "turn": 449
  },
  {
@@ -23388,7 +23445,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Tariffs_in_the_second_Trump_administration"
   ],
-  "id": "E0586",
+  "id": "E0588",
   "turn": 450
  },
  {
@@ -23418,7 +23475,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/United_States_strikes_on_alleged_drug_traffickers_during_Operation_Southern_Spear"
   ],
-  "id": "E0587",
+  "id": "E0589",
   "turn": 450
  },
  {
@@ -23462,7 +23519,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q3)"
   ],
-  "id": "E0588",
+  "id": "E0590",
   "turn": 451
  },
  {
@@ -23492,7 +23549,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q3)"
   ],
-  "id": "E0589",
+  "id": "E0591",
   "turn": 451
  },
  {
@@ -23541,7 +23598,7 @@
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q3)",
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q4)"
   ],
-  "id": "E0590",
+  "id": "E0592",
   "turn": 451
  },
  {
@@ -23583,7 +23640,7 @@
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q3)",
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q4)"
   ],
-  "id": "E0591",
+  "id": "E0593",
   "turn": 451
  },
  {
@@ -23640,7 +23697,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q3)"
   ],
-  "id": "E0592",
+  "id": "E0594",
   "turn": 452
  },
  {
@@ -23698,7 +23755,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q3)"
   ],
-  "id": "E0593",
+  "id": "E0595",
   "turn": 453
  },
  {
@@ -23735,7 +23792,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q3)"
   ],
-  "id": "E0594",
+  "id": "E0596",
   "turn": 453
  },
  {
@@ -23788,7 +23845,7 @@
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q3)",
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q4)"
   ],
-  "id": "E0595",
+  "id": "E0597",
   "turn": 453
  },
  {
@@ -23817,7 +23874,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q3)"
   ],
-  "id": "E0596",
+  "id": "E0598",
   "turn": 453
  },
  {
@@ -23852,7 +23909,7 @@
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q3)",
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q4)"
   ],
-  "id": "E0597",
+  "id": "E0599",
   "turn": 454
  },
  {
@@ -23881,7 +23938,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q3)"
   ],
-  "id": "E0598",
+  "id": "E0600",
   "turn": 454
  },
  {
@@ -23945,7 +24002,7 @@
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q3)",
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q4)"
   ],
-  "id": "E0599",
+  "id": "E0601",
   "turn": 454
  },
  {
@@ -23991,7 +24048,7 @@
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q3)",
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q4)"
   ],
-  "id": "E0600",
+  "id": "E0602",
   "turn": 454
  },
  {
@@ -24025,7 +24082,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q3)"
   ],
-  "id": "E0601",
+  "id": "E0603",
   "turn": 454
  },
  {
@@ -24084,7 +24141,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q4)"
   ],
-  "id": "E0602",
+  "id": "E0604",
   "turn": 454
  },
  {
@@ -24113,7 +24170,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q4)"
   ],
-  "id": "E0603",
+  "id": "E0605",
   "turn": 455
  },
  {
@@ -24147,7 +24204,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q4)"
   ],
-  "id": "E0604",
+  "id": "E0606",
   "turn": 455
  },
  {
@@ -24180,7 +24237,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q4)"
   ],
-  "id": "E0605",
+  "id": "E0607",
   "turn": 455
  },
  {
@@ -24218,7 +24275,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q4)"
   ],
-  "id": "E0606",
+  "id": "E0608",
   "turn": 455
  },
  {
@@ -24249,7 +24306,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q4)"
   ],
-  "id": "E0607",
+  "id": "E0609",
   "turn": 456
  },
  {
@@ -24289,7 +24346,7 @@
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q3)",
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q4)"
   ],
-  "id": "E0608",
+  "id": "E0610",
   "turn": 456
  },
  {
@@ -24332,7 +24389,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q4)"
   ],
-  "id": "E0609",
+  "id": "E0611",
   "turn": 457
  },
  {
@@ -24361,7 +24418,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q4)"
   ],
-  "id": "E0610",
+  "id": "E0612",
   "turn": 457
  },
  {
@@ -24396,7 +24453,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q4)"
   ],
-  "id": "E0611",
+  "id": "E0613",
   "turn": 457
  },
  {
@@ -24423,7 +24480,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q4)"
   ],
-  "id": "E0612",
+  "id": "E0614",
   "turn": 457
  },
  {
@@ -24452,7 +24509,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q4)"
   ],
-  "id": "E0613",
+  "id": "E0615",
   "turn": 457
  },
  {
@@ -24496,7 +24553,7 @@
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q4)",
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q1)"
   ],
-  "id": "E0614",
+  "id": "E0616",
   "turn": 457
  },
  {
@@ -24527,7 +24584,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q4)"
   ],
-  "id": "E0615",
+  "id": "E0617",
   "turn": 457
  },
  {
@@ -24558,7 +24615,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q4)"
   ],
-  "id": "E0616",
+  "id": "E0618",
   "turn": 458
  },
  {
@@ -24613,7 +24670,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q4)"
   ],
-  "id": "E0617",
+  "id": "E0619",
   "turn": 458
  },
  {
@@ -24649,7 +24706,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q4)"
   ],
-  "id": "E0618",
+  "id": "E0620",
   "turn": 458
  },
  {
@@ -24681,7 +24738,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q4)"
   ],
-  "id": "E0619",
+  "id": "E0621",
   "turn": 458
  },
  {
@@ -24726,7 +24783,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q4)"
   ],
-  "id": "E0620",
+  "id": "E0622",
   "turn": 458
  },
  {
@@ -24762,7 +24819,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q4)"
   ],
-  "id": "E0621",
+  "id": "E0623",
   "turn": 458
  },
  {
@@ -24794,7 +24851,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q4)"
   ],
-  "id": "E0622",
+  "id": "E0624",
   "turn": 459
  },
  {
@@ -24827,7 +24884,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q4)"
   ],
-  "id": "E0623",
+  "id": "E0625",
   "turn": 459
  },
  {
@@ -24859,7 +24916,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q4)"
   ],
-  "id": "E0624",
+  "id": "E0626",
   "turn": 459
  },
  {
@@ -24892,7 +24949,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q4)"
   ],
-  "id": "E0625",
+  "id": "E0627",
   "turn": 459
  },
  {
@@ -24926,7 +24983,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q4)"
   ],
-  "id": "E0626",
+  "id": "E0628",
   "turn": 460
  },
  {
@@ -24959,7 +25016,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q4)"
   ],
-  "id": "E0627",
+  "id": "E0629",
   "turn": 460
  },
  {
@@ -24998,7 +25055,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q4)"
   ],
-  "id": "E0628",
+  "id": "E0630",
   "turn": 460
  },
  {
@@ -25025,7 +25082,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q4)"
   ],
-  "id": "E0629",
+  "id": "E0631",
   "turn": 460
  },
  {
@@ -25059,7 +25116,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q4)"
   ],
-  "id": "E0630",
+  "id": "E0632",
   "turn": 461
  },
  {
@@ -25093,7 +25150,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q4)"
   ],
-  "id": "E0631",
+  "id": "E0633",
   "turn": 461
  },
  {
@@ -25140,7 +25197,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q4)"
   ],
-  "id": "E0632",
+  "id": "E0634",
   "turn": 461
  },
  {
@@ -25170,7 +25227,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q4)"
   ],
-  "id": "E0633",
+  "id": "E0635",
   "turn": 461
  },
  {
@@ -25216,7 +25273,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q4)"
   ],
-  "id": "E0634",
+  "id": "E0636",
   "turn": 461
  },
  {
@@ -25253,7 +25310,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q4)"
   ],
-  "id": "E0635",
+  "id": "E0637",
   "turn": 461
  },
  {
@@ -25299,7 +25356,7 @@
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q4)",
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q1)"
   ],
-  "id": "E0636",
+  "id": "E0638",
   "turn": 461
  },
  {
@@ -25332,7 +25389,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q4)"
   ],
-  "id": "E0637",
+  "id": "E0639",
   "turn": 462
  },
  {
@@ -25364,7 +25421,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q4)"
   ],
-  "id": "E0638",
+  "id": "E0640",
   "turn": 462
  },
  {
@@ -25409,7 +25466,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q4)"
   ],
-  "id": "E0639",
+  "id": "E0641",
   "turn": 462
  },
  {
@@ -25440,7 +25497,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q4)"
   ],
-  "id": "E0640",
+  "id": "E0642",
   "turn": 462
  },
  {
@@ -25474,7 +25531,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q4)"
   ],
-  "id": "E0641",
+  "id": "E0643",
   "turn": 462
  },
  {
@@ -25507,7 +25564,7 @@
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q4)",
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q1)"
   ],
-  "id": "E0642",
+  "id": "E0644",
   "turn": 462
  },
  {
@@ -25555,7 +25612,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q4)"
   ],
-  "id": "E0643",
+  "id": "E0645",
   "turn": 463
  },
  {
@@ -25584,7 +25641,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q4)"
   ],
-  "id": "E0644",
+  "id": "E0646",
   "turn": 463
  },
  {
@@ -25615,7 +25672,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q4)"
   ],
-  "id": "E0645",
+  "id": "E0647",
   "turn": 463
  },
  {
@@ -25650,7 +25707,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q4)"
   ],
-  "id": "E0646",
+  "id": "E0648",
   "turn": 463
  },
  {
@@ -25687,7 +25744,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q4)"
   ],
-  "id": "E0647",
+  "id": "E0649",
   "turn": 463
  },
  {
@@ -25724,7 +25781,7 @@
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q4)",
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q1)"
   ],
-  "id": "E0648",
+  "id": "E0650",
   "turn": 464
  },
  {
@@ -25757,7 +25814,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q4)"
   ],
-  "id": "E0649",
+  "id": "E0651",
   "turn": 464
  },
  {
@@ -25784,7 +25841,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q4)"
   ],
-  "id": "E0650",
+  "id": "E0652",
   "turn": 464
  },
  {
@@ -25817,7 +25874,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q4)"
   ],
-  "id": "E0651",
+  "id": "E0653",
   "turn": 464
  },
  {
@@ -25848,7 +25905,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q4)"
   ],
-  "id": "E0652",
+  "id": "E0654",
   "turn": 464
  },
  {
@@ -25880,7 +25937,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q4)"
   ],
-  "id": "E0653",
+  "id": "E0655",
   "turn": 465
  },
  {
@@ -25918,7 +25975,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q4)"
   ],
-  "id": "E0654",
+  "id": "E0656",
   "turn": 465
  },
  {
@@ -25957,7 +26014,7 @@
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q4)",
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q1)"
   ],
-  "id": "E0655",
+  "id": "E0657",
   "turn": 465
  },
  {
@@ -26003,7 +26060,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q4)"
   ],
-  "id": "E0656",
+  "id": "E0658",
   "turn": 465
  },
  {
@@ -26047,7 +26104,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q4)"
   ],
-  "id": "E0657",
+  "id": "E0659",
   "turn": 466
  },
  {
@@ -26079,7 +26136,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q4)"
   ],
-  "id": "E0658",
+  "id": "E0660",
   "turn": 466
  },
  {
@@ -26115,7 +26172,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2025_Q4)"
   ],
-  "id": "E0659",
+  "id": "E0661",
   "turn": 466
  },
  {
@@ -26147,7 +26204,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q1)"
   ],
-  "id": "E0660",
+  "id": "E0662",
   "turn": 468
  },
  {
@@ -26186,7 +26243,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q1)"
   ],
-  "id": "E0661",
+  "id": "E0663",
   "turn": 468
  },
  {
@@ -26217,7 +26274,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q1)"
   ],
-  "id": "E0662",
+  "id": "E0664",
   "turn": 468
  },
  {
@@ -26248,7 +26305,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q1)"
   ],
-  "id": "E0663",
+  "id": "E0665",
   "turn": 468
  },
  {
@@ -26280,7 +26337,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q1)"
   ],
-  "id": "E0664",
+  "id": "E0666",
   "turn": 468
  },
  {
@@ -26314,7 +26371,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/2026_United_States_intervention_in_Venezuela"
   ],
-  "id": "E0665",
+  "id": "E0667",
   "turn": 468
  },
  {
@@ -26345,7 +26402,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q1)"
   ],
-  "id": "E0666",
+  "id": "E0668",
   "turn": 468
  },
  {
@@ -26392,7 +26449,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q1)"
   ],
-  "id": "E0667",
+  "id": "E0669",
   "turn": 468
  },
  {
@@ -26423,7 +26480,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q1)"
   ],
-  "id": "E0668",
+  "id": "E0670",
   "turn": 468
  },
  {
@@ -26452,7 +26509,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q1)"
   ],
-  "id": "E0669",
+  "id": "E0671",
   "turn": 468
  },
  {
@@ -26479,7 +26536,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q1)"
   ],
-  "id": "E0670",
+  "id": "E0672",
   "turn": 468
  },
  {
@@ -26508,7 +26565,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q1)"
   ],
-  "id": "E0671",
+  "id": "E0673",
   "turn": 468
  },
  {
@@ -26543,7 +26600,7 @@
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q1)",
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q2)"
   ],
-  "id": "E0672",
+  "id": "E0674",
   "turn": 469
  },
  {
@@ -26574,7 +26631,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q1)"
   ],
-  "id": "E0673",
+  "id": "E0675",
   "turn": 469
  },
  {
@@ -26609,7 +26666,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q1)"
   ],
-  "id": "E0674",
+  "id": "E0676",
   "turn": 469
  },
  {
@@ -26638,7 +26695,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q1)"
   ],
-  "id": "E0675",
+  "id": "E0677",
   "turn": 469
  },
  {
@@ -26665,7 +26722,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q1)"
   ],
-  "id": "E0676",
+  "id": "E0678",
   "turn": 469
  },
  {
@@ -26696,7 +26753,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q1)"
   ],
-  "id": "E0677",
+  "id": "E0679",
   "turn": 469
  },
  {
@@ -26731,7 +26788,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q1)"
   ],
-  "id": "E0678",
+  "id": "E0680",
   "turn": 469
  },
  {
@@ -26760,7 +26817,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q1)"
   ],
-  "id": "E0679",
+  "id": "E0681",
   "turn": 469
  },
  {
@@ -26797,7 +26854,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q1)"
   ],
-  "id": "E0680",
+  "id": "E0682",
   "turn": 470
  },
  {
@@ -26827,7 +26884,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q1)"
   ],
-  "id": "E0681",
+  "id": "E0683",
   "turn": 470
  },
  {
@@ -26860,7 +26917,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q1)"
   ],
-  "id": "E0682",
+  "id": "E0684",
   "turn": 470
  },
  {
@@ -26901,7 +26958,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q1)"
   ],
-  "id": "E0683",
+  "id": "E0685",
   "turn": 470
  },
  {
@@ -26939,7 +26996,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q1)"
   ],
-  "id": "E0684",
+  "id": "E0686",
   "turn": 470
  },
  {
@@ -26974,7 +27031,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Greenland_crisis"
   ],
-  "id": "E0685",
+  "id": "E0687",
   "turn": 470
  },
  {
@@ -27008,7 +27065,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q1)"
   ],
-  "id": "E0686",
+  "id": "E0688",
   "turn": 470
  },
  {
@@ -27035,7 +27092,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q1)"
   ],
-  "id": "E0687",
+  "id": "E0689",
   "turn": 470
  },
  {
@@ -27064,7 +27121,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q1)"
   ],
-  "id": "E0688",
+  "id": "E0690",
   "turn": 470
  },
  {
@@ -27114,7 +27171,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q1)"
   ],
-  "id": "E0689",
+  "id": "E0691",
   "turn": 471
  },
  {
@@ -27143,7 +27200,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q1)"
   ],
-  "id": "E0690",
+  "id": "E0692",
   "turn": 471
  },
  {
@@ -27177,7 +27234,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q1)"
   ],
-  "id": "E0691",
+  "id": "E0693",
   "turn": 471
  },
  {
@@ -27211,7 +27268,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q1)"
   ],
-  "id": "E0692",
+  "id": "E0694",
   "turn": 471
  },
  {
@@ -27254,7 +27311,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q1)"
   ],
-  "id": "E0693",
+  "id": "E0695",
   "turn": 472
  },
  {
@@ -27308,7 +27365,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q1)"
   ],
-  "id": "E0694",
+  "id": "E0696",
   "turn": 472
  },
  {
@@ -27339,7 +27396,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q1)"
   ],
-  "id": "E0695",
+  "id": "E0697",
   "turn": 472
  },
  {
@@ -27379,7 +27436,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q1)"
   ],
-  "id": "E0696",
+  "id": "E0698",
   "turn": 472
  },
  {
@@ -27419,7 +27476,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q1)"
   ],
-  "id": "E0697",
+  "id": "E0699",
   "turn": 472
  },
  {
@@ -27454,7 +27511,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q1)"
   ],
-  "id": "E0698",
+  "id": "E0700",
   "turn": 473
  },
  {
@@ -27481,7 +27538,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q1)"
   ],
-  "id": "E0699",
+  "id": "E0701",
   "turn": 473
  },
  {
@@ -27511,7 +27568,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q1)"
   ],
-  "id": "E0700",
+  "id": "E0702",
   "turn": 474
  },
  {
@@ -27550,7 +27607,7 @@
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q1)",
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q2)"
   ],
-  "id": "E0701",
+  "id": "E0703",
   "turn": 474
  },
  {
@@ -27590,7 +27647,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q1)"
   ],
-  "id": "E0702",
+  "id": "E0704",
   "turn": 474
  },
  {
@@ -27627,7 +27684,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q1)"
   ],
-  "id": "E0703",
+  "id": "E0705",
   "turn": 475
  },
  {
@@ -27657,7 +27714,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q1)"
   ],
-  "id": "E0704",
+  "id": "E0706",
   "turn": 475
  },
  {
@@ -27703,7 +27760,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q1)"
   ],
-  "id": "E0705",
+  "id": "E0707",
   "turn": 475
  },
  {
@@ -27738,7 +27795,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q1)"
   ],
-  "id": "E0706",
+  "id": "E0708",
   "turn": 475
  },
  {
@@ -27777,7 +27834,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q1)"
   ],
-  "id": "E0707",
+  "id": "E0709",
   "turn": 476
  },
  {
@@ -27828,7 +27885,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q1)"
   ],
-  "id": "E0708",
+  "id": "E0710",
   "turn": 476
  },
  {
@@ -27867,7 +27924,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q1)"
   ],
-  "id": "E0709",
+  "id": "E0711",
   "turn": 476
  },
  {
@@ -27897,7 +27954,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q1)"
   ],
-  "id": "E0710",
+  "id": "E0712",
   "turn": 476
  },
  {
@@ -27932,7 +27989,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q1)"
   ],
-  "id": "E0711",
+  "id": "E0713",
   "turn": 476
  },
  {
@@ -27975,7 +28032,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q1)"
   ],
-  "id": "E0712",
+  "id": "E0714",
   "turn": 478
  },
  {
@@ -28007,7 +28064,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q1)"
   ],
-  "id": "E0713",
+  "id": "E0715",
   "turn": 478
  },
  {
@@ -28039,7 +28096,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q1)"
   ],
-  "id": "E0714",
+  "id": "E0716",
   "turn": 478
  },
  {
@@ -28068,7 +28125,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q1)"
   ],
-  "id": "E0715",
+  "id": "E0717",
   "turn": 479
  },
  {
@@ -28097,7 +28154,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q1)"
   ],
-  "id": "E0716",
+  "id": "E0718",
   "turn": 479
  },
  {
@@ -28130,7 +28187,7 @@
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q1)",
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q2)"
   ],
-  "id": "E0717",
+  "id": "E0719",
   "turn": 479
  },
  {
@@ -28176,7 +28233,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q1)"
   ],
-  "id": "E0718",
+  "id": "E0720",
   "turn": 480
  },
  {
@@ -28214,7 +28271,7 @@
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q1)",
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q2)"
   ],
-  "id": "E0719",
+  "id": "E0721",
   "turn": 480
  },
  {
@@ -28241,7 +28298,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q2)"
   ],
-  "id": "E0720",
+  "id": "E0722",
   "turn": 480
  },
  {
@@ -28271,7 +28328,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q2)"
   ],
-  "id": "E0721",
+  "id": "E0723",
   "turn": 480
  },
  {
@@ -28307,7 +28364,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q2)"
   ],
-  "id": "E0722",
+  "id": "E0724",
   "turn": 480
  },
  {
@@ -28349,7 +28406,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q2)"
   ],
-  "id": "E0723",
+  "id": "E0725",
   "turn": 481
  },
  {
@@ -28397,7 +28454,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q2)"
   ],
-  "id": "E0724",
+  "id": "E0726",
   "turn": 481
  },
  {
@@ -28439,7 +28496,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q2)"
   ],
-  "id": "E0725",
+  "id": "E0727",
   "turn": 482
  },
  {
@@ -28486,7 +28543,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q2)"
   ],
-  "id": "E0726",
+  "id": "E0728",
   "turn": 482
  },
  {
@@ -28519,7 +28576,7 @@
    }
   ],
   "via": [],
-  "id": "E0727",
+  "id": "E0729",
   "turn": 482
  },
  {
@@ -28554,7 +28611,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q2)"
   ],
-  "id": "E0728",
+  "id": "E0730",
   "turn": 482
  },
  {
@@ -28583,7 +28640,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q2)"
   ],
-  "id": "E0729",
+  "id": "E0731",
   "turn": 482
  },
  {
@@ -28614,7 +28671,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q2)"
   ],
-  "id": "E0730",
+  "id": "E0732",
   "turn": 483
  },
  {
@@ -28646,7 +28703,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q2)"
   ],
-  "id": "E0731",
+  "id": "E0733",
   "turn": 484
  },
  {
@@ -28689,7 +28746,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q2)"
   ],
-  "id": "E0732",
+  "id": "E0734",
   "turn": 484
  },
  {
@@ -28728,7 +28785,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q2)"
   ],
-  "id": "E0733",
+  "id": "E0735",
   "turn": 484
  },
  {
@@ -28769,7 +28826,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q2)"
   ],
-  "id": "E0734",
+  "id": "E0736",
   "turn": 484
  },
  {
@@ -28804,7 +28861,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q2)"
   ],
-  "id": "E0735",
+  "id": "E0737",
   "turn": 484
  },
  {
@@ -28841,7 +28898,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q2)"
   ],
-  "id": "E0736",
+  "id": "E0738",
   "turn": 485
  },
  {
@@ -28875,7 +28932,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q2)"
   ],
-  "id": "E0737",
+  "id": "E0739",
   "turn": 485
  },
  {
@@ -28925,7 +28982,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q2)"
   ],
-  "id": "E0738",
+  "id": "E0740",
   "turn": 485
  },
  {
@@ -28954,7 +29011,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q2)"
   ],
-  "id": "E0739",
+  "id": "E0741",
   "turn": 485
  },
  {
@@ -28981,7 +29038,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q2)"
   ],
-  "id": "E0740",
+  "id": "E0742",
   "turn": 486
  },
  {
@@ -29008,7 +29065,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q2)"
   ],
-  "id": "E0741",
+  "id": "E0743",
   "turn": 486
  },
  {
@@ -29035,7 +29092,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q2)"
   ],
-  "id": "E0742",
+  "id": "E0744",
   "turn": 486
  },
  {
@@ -29078,7 +29135,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q2)"
   ],
-  "id": "E0743",
+  "id": "E0745",
   "turn": 486
  },
  {
@@ -29107,7 +29164,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q2)"
   ],
-  "id": "E0744",
+  "id": "E0746",
   "turn": 486
  },
  {
@@ -29143,7 +29200,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q2)"
   ],
-  "id": "E0745",
+  "id": "E0747",
   "turn": 487
  },
  {
@@ -29180,7 +29237,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q2)"
   ],
-  "id": "E0746",
+  "id": "E0748",
   "turn": 487
  },
  {
@@ -29212,7 +29269,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q2)"
   ],
-  "id": "E0747",
+  "id": "E0749",
   "turn": 487
  },
  {
@@ -29244,7 +29301,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q2)"
   ],
-  "id": "E0748",
+  "id": "E0750",
   "turn": 487
  },
  {
@@ -29283,7 +29340,7 @@
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q2)",
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q4)"
   ],
-  "id": "E0749",
+  "id": "E0751",
   "turn": 488
  },
  {
@@ -29327,7 +29384,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q2)"
   ],
-  "id": "E0750",
+  "id": "E0752",
   "turn": 488
  },
  {
@@ -29360,7 +29417,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q2)"
   ],
-  "id": "E0751",
+  "id": "E0753",
   "turn": 488
  },
  {
@@ -29387,7 +29444,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q2)"
   ],
-  "id": "E0752",
+  "id": "E0754",
   "turn": 488
  },
  {
@@ -29418,7 +29475,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q2)"
   ],
-  "id": "E0753",
+  "id": "E0755",
   "turn": 488
  },
  {
@@ -29460,7 +29517,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q2)"
   ],
-  "id": "E0754",
+  "id": "E0756",
   "turn": 488
  },
  {
@@ -29490,7 +29547,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q2)"
   ],
-  "id": "E0755",
+  "id": "E0757",
   "turn": 488
  },
  {
@@ -29525,7 +29582,7 @@
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q2)",
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q3)"
   ],
-  "id": "E0756",
+  "id": "E0758",
   "turn": 488
  },
  {
@@ -29559,7 +29616,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q2)"
   ],
-  "id": "E0757",
+  "id": "E0759",
   "turn": 489
  },
  {
@@ -29591,7 +29648,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q2)"
   ],
-  "id": "E0758",
+  "id": "E0760",
   "turn": 489
  },
  {
@@ -29633,7 +29690,7 @@
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q2)",
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q3)"
   ],
-  "id": "E0759",
+  "id": "E0761",
   "turn": 489
  },
  {
@@ -29667,7 +29724,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q2)"
   ],
-  "id": "E0760",
+  "id": "E0762",
   "turn": 490
  },
  {
@@ -29696,7 +29753,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q2)"
   ],
-  "id": "E0761",
+  "id": "E0763",
   "turn": 490
  },
  {
@@ -29737,7 +29794,7 @@
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q2)",
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q3)"
   ],
-  "id": "E0762",
+  "id": "E0764",
   "turn": 490
  },
  {
@@ -29783,7 +29840,7 @@
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q2)",
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q3)"
   ],
-  "id": "E0763",
+  "id": "E0765",
   "turn": 490
  },
  {
@@ -29817,7 +29874,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q2)"
   ],
-  "id": "E0764",
+  "id": "E0766",
   "turn": 490
  },
  {
@@ -29848,7 +29905,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q2)"
   ],
-  "id": "E0765",
+  "id": "E0767",
   "turn": 490
  },
  {
@@ -29883,7 +29940,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q2)"
   ],
-  "id": "E0766",
+  "id": "E0768",
   "turn": 490
  },
  {
@@ -29919,7 +29976,7 @@
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q2)",
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q4)"
   ],
-  "id": "E0767",
+  "id": "E0769",
   "turn": 491
  },
  {
@@ -29960,7 +30017,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q2)"
   ],
-  "id": "E0768",
+  "id": "E0770",
   "turn": 491
  },
  {
@@ -30005,7 +30062,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q2)"
   ],
-  "id": "E0769",
+  "id": "E0771",
   "turn": 491
  },
  {
@@ -30058,7 +30115,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q2)"
   ],
-  "id": "E0770",
+  "id": "E0772",
   "turn": 491
  },
  {
@@ -30090,7 +30147,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q2)"
   ],
-  "id": "E0771",
+  "id": "E0773",
   "turn": 491
  },
  {
@@ -30135,7 +30192,7 @@
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q2)",
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q3)"
   ],
-  "id": "E0772",
+  "id": "E0774",
   "turn": 492
  },
  {
@@ -30164,7 +30221,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q2)"
   ],
-  "id": "E0773",
+  "id": "E0775",
   "turn": 492
  },
  {
@@ -30196,7 +30253,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q2)"
   ],
-  "id": "E0774",
+  "id": "E0776",
   "turn": 492
  },
  {
@@ -30248,7 +30305,7 @@
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q3)",
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q4)"
   ],
-  "id": "E0775",
+  "id": "E0777",
   "turn": 492
  },
  {
@@ -30281,7 +30338,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q2)"
   ],
-  "id": "E0776",
+  "id": "E0778",
   "turn": 492
  },
  {
@@ -30310,7 +30367,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q2)"
   ],
-  "id": "E0777",
+  "id": "E0779",
   "turn": 493
  },
  {
@@ -30341,7 +30398,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q2)"
   ],
-  "id": "E0778",
+  "id": "E0780",
   "turn": 493
  },
  {
@@ -30376,7 +30433,7 @@
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q2)",
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q3)"
   ],
-  "id": "E0779",
+  "id": "E0781",
   "turn": 493
  },
  {
@@ -30416,7 +30473,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q3)"
   ],
-  "id": "E0780",
+  "id": "E0782",
   "turn": 493
  },
  {
@@ -30450,7 +30507,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q3)"
   ],
-  "id": "E0781",
+  "id": "E0783",
   "turn": 494
  },
  {
@@ -30484,7 +30541,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q3)"
   ],
-  "id": "E0782",
+  "id": "E0784",
   "turn": 494
  },
  {
@@ -30531,7 +30588,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q3)"
   ],
-  "id": "E0783",
+  "id": "E0785",
   "turn": 494
  },
  {
@@ -30572,7 +30629,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q3)"
   ],
-  "id": "E0784",
+  "id": "E0786",
   "turn": 494
  },
  {
@@ -30602,7 +30659,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q3)"
   ],
-  "id": "E0785",
+  "id": "E0787",
   "turn": 494
  },
  {
@@ -30637,7 +30694,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q3)"
   ],
-  "id": "E0786",
+  "id": "E0788",
   "turn": 495
  },
  {
@@ -30668,7 +30725,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q3)"
   ],
-  "id": "E0787",
+  "id": "E0789",
   "turn": 495
  },
  {
@@ -30697,7 +30754,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q3)"
   ],
-  "id": "E0788",
+  "id": "E0790",
   "turn": 495
  },
  {
@@ -30731,7 +30788,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q3)"
   ],
-  "id": "E0789",
+  "id": "E0791",
   "turn": 495
  },
  {
@@ -30767,7 +30824,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q3)"
   ],
-  "id": "E0790",
+  "id": "E0792",
   "turn": 496
  },
  {
@@ -30804,7 +30861,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q3)"
   ],
-  "id": "E0791",
+  "id": "E0793",
   "turn": 496
  },
  {
@@ -30840,7 +30897,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q3)"
   ],
-  "id": "E0792",
+  "id": "E0794",
   "turn": 496
  },
  {
@@ -30869,7 +30926,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q3)"
   ],
-  "id": "E0793",
+  "id": "E0795",
   "turn": 497
  },
  {
@@ -30902,7 +30959,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q3)"
   ],
-  "id": "E0794",
+  "id": "E0796",
   "turn": 499
  },
  {
@@ -30948,7 +31005,7 @@
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q3)",
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q4)"
   ],
-  "id": "E0795",
+  "id": "E0797",
   "turn": 499
  },
  {
@@ -30980,7 +31037,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q3)"
   ],
-  "id": "E0796",
+  "id": "E0798",
   "turn": 500
  },
  {
@@ -31020,7 +31077,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q3)"
   ],
-  "id": "E0797",
+  "id": "E0799",
   "turn": 500
  },
  {
@@ -31055,7 +31112,7 @@
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q3)",
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q4)"
   ],
-  "id": "E0798",
+  "id": "E0800",
   "turn": 500
  },
  {
@@ -31096,7 +31153,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q3)"
   ],
-  "id": "E0799",
+  "id": "E0801",
   "turn": 501
  },
  {
@@ -31138,7 +31195,7 @@
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q3)",
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q4)"
   ],
-  "id": "E0800",
+  "id": "E0802",
   "turn": 501
  },
  {
@@ -31179,7 +31236,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q3)"
   ],
-  "id": "E0801",
+  "id": "E0803",
   "turn": 501
  },
  {
@@ -31215,7 +31272,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q3)"
   ],
-  "id": "E0802",
+  "id": "E0804",
   "turn": 502
  },
  {
@@ -31248,7 +31305,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q3)"
   ],
-  "id": "E0803",
+  "id": "E0805",
   "turn": 502
  },
  {
@@ -31288,7 +31345,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q3)"
   ],
-  "id": "E0804",
+  "id": "E0806",
   "turn": 502
  },
  {
@@ -31328,7 +31385,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q3)"
   ],
-  "id": "E0805",
+  "id": "E0807",
   "turn": 502
  },
  {
@@ -31371,7 +31428,7 @@
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q3)",
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q4)"
   ],
-  "id": "E0806",
+  "id": "E0808",
   "turn": 503
  },
  {
@@ -31417,7 +31474,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q3)"
   ],
-  "id": "E0807",
+  "id": "E0809",
   "turn": 503
  },
  {
@@ -31454,7 +31511,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q3)"
   ],
-  "id": "E0808",
+  "id": "E0810",
   "turn": 504
  },
  {
@@ -31483,7 +31540,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q3)"
   ],
-  "id": "E0809",
+  "id": "E0811",
   "turn": 504
  },
  {
@@ -31539,7 +31596,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q3)"
   ],
-  "id": "E0810",
+  "id": "E0812",
   "turn": 504
  },
  {
@@ -31577,7 +31634,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q3)"
   ],
-  "id": "E0811",
+  "id": "E0813",
   "turn": 504
  },
  {
@@ -31611,7 +31668,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q3)"
   ],
-  "id": "E0812",
+  "id": "E0814",
   "turn": 504
  },
  {
@@ -31660,7 +31717,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q3)"
   ],
-  "id": "E0813",
+  "id": "E0815",
   "turn": 505
  },
  {
@@ -31692,7 +31749,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q3)"
   ],
-  "id": "E0814",
+  "id": "E0816",
   "turn": 505
  },
  {
@@ -31721,7 +31778,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q3)"
   ],
-  "id": "E0815",
+  "id": "E0817",
   "turn": 505
  },
  {
@@ -31756,7 +31813,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q3)"
   ],
-  "id": "E0816",
+  "id": "E0818",
   "turn": 505
  },
  {
@@ -31803,7 +31860,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q3)"
   ],
-  "id": "E0817",
+  "id": "E0819",
   "turn": 505
  },
  {
@@ -31867,7 +31924,7 @@
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q3)",
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q4)"
   ],
-  "id": "E0818",
+  "id": "E0820",
   "turn": 505
  },
  {
@@ -31898,7 +31955,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q3)"
   ],
-  "id": "E0819",
+  "id": "E0821",
   "turn": 506
  },
  {
@@ -31941,7 +31998,7 @@
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q3)",
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q4)"
   ],
-  "id": "E0820",
+  "id": "E0822",
   "turn": 506
  },
  {
@@ -31971,7 +32028,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q4)"
   ],
-  "id": "E0821",
+  "id": "E0823",
   "turn": 507
  },
  {
@@ -32002,7 +32059,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q4)"
   ],
-  "id": "E0822",
+  "id": "E0824",
   "turn": 507
  },
  {
@@ -32035,7 +32092,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q4)"
   ],
-  "id": "E0823",
+  "id": "E0825",
   "turn": 507
  },
  {
@@ -32071,7 +32128,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q4)"
   ],
-  "id": "E0824",
+  "id": "E0826",
   "turn": 507
  },
  {
@@ -32117,7 +32174,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q4)"
   ],
-  "id": "E0825",
+  "id": "E0827",
   "turn": 508
  },
  {
@@ -32150,7 +32207,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q4)"
   ],
-  "id": "E0826",
+  "id": "E0828",
   "turn": 508
  },
  {
@@ -32195,7 +32252,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q4)"
   ],
-  "id": "E0827",
+  "id": "E0829",
   "turn": 508
  },
  {
@@ -32224,7 +32281,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q4)"
   ],
-  "id": "E0828",
+  "id": "E0830",
   "turn": 508
  },
  {
@@ -32258,7 +32315,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q4)"
   ],
-  "id": "E0829",
+  "id": "E0831",
   "turn": 508
  },
  {
@@ -32289,7 +32346,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q4)"
   ],
-  "id": "E0830",
+  "id": "E0832",
   "turn": 510
  },
  {
@@ -32320,7 +32377,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q4)"
   ],
-  "id": "E0831",
+  "id": "E0833",
   "turn": 511
  },
  {
@@ -32353,7 +32410,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q4)"
   ],
-  "id": "E0832",
+  "id": "E0834",
   "turn": 511
  },
  {
@@ -32392,7 +32449,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q4)"
   ],
-  "id": "E0833",
+  "id": "E0835",
   "turn": 511
  },
  {
@@ -32426,7 +32483,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q4)"
   ],
-  "id": "E0834",
+  "id": "E0836",
   "turn": 511
  },
  {
@@ -32455,7 +32512,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q4)"
   ],
-  "id": "E0835",
+  "id": "E0837",
   "turn": 511
  },
  {
@@ -32493,7 +32550,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q4)"
   ],
-  "id": "E0836",
+  "id": "E0838",
   "turn": 512
  },
  {
@@ -32537,7 +32594,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q4)"
   ],
-  "id": "E0837",
+  "id": "E0839",
   "turn": 513
  },
  {
@@ -32582,7 +32639,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q4)"
   ],
-  "id": "E0838",
+  "id": "E0840",
   "turn": 513
  },
  {
@@ -32609,7 +32666,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q4)"
   ],
-  "id": "E0839",
+  "id": "E0841",
   "turn": 513
  },
  {
@@ -32649,7 +32706,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q4)"
   ],
-  "id": "E0840",
+  "id": "E0842",
   "turn": 514
  },
  {
@@ -32683,7 +32740,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Jensen_Huang"
   ],
-  "id": "E0841",
+  "id": "E0843",
   "turn": 514
  },
  {
@@ -32714,7 +32771,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q4)"
   ],
-  "id": "E0842",
+  "id": "E0844",
   "turn": 515
  },
  {
@@ -32744,7 +32801,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q4)"
   ],
-  "id": "E0843",
+  "id": "E0845",
   "turn": 516
  },
  {
@@ -32775,7 +32832,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q4)"
   ],
-  "id": "E0844",
+  "id": "E0846",
   "turn": 516
  },
  {
@@ -32810,7 +32867,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q4)"
   ],
-  "id": "E0845",
+  "id": "E0847",
   "turn": 517
  },
  {
@@ -32840,7 +32897,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q4)"
   ],
-  "id": "E0846",
+  "id": "E0848",
   "turn": 517
  },
  {
@@ -32870,7 +32927,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q4)"
   ],
-  "id": "E0847",
+  "id": "E0849",
   "turn": 517
  },
  {
@@ -32903,7 +32960,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q4)"
   ],
-  "id": "E0848",
+  "id": "E0850",
   "turn": 517
  },
  {
@@ -32966,7 +33023,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q4)"
   ],
-  "id": "E0849",
+  "id": "E0851",
   "turn": 517
  },
  {
@@ -33002,7 +33059,7 @@
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q2)",
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q4)"
   ],
-  "id": "E0850",
+  "id": "E0852",
   "turn": 517
  },
  {
@@ -33031,7 +33088,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q4)"
   ],
-  "id": "E0851",
+  "id": "E0853",
   "turn": 518
  },
  {
@@ -33061,7 +33118,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q4)"
   ],
-  "id": "E0852",
+  "id": "E0854",
   "turn": 519
  },
  {
@@ -33101,7 +33158,7 @@
   "via": [
    "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_(2026_Q4)"
   ],
-  "id": "E0853",
+  "id": "E0855",
   "turn": 519
  }
 ]

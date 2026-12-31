@@ -4,7 +4,7 @@ Verkliga händelser från 20 januari 2017 till 28 december 2026, som underlag f�
 
 | Fil | Innehåll |
 |---|---|
-| `events.json` | 853 utvalda händelser med datum, spelvecka (`turn`), kategori, länder, tyngd 1–5, status, källor och ett förslag på dilemma |
+| `events.json` | 855 utvalda händelser med datum, spelvecka (`turn`), kategori, länder, tyngd 1–5, status, källor och ett förslag på dilemma |
 | `posts.json` | 120 inlägg och plattformshändelser. `quote` är ordagrant citat ur underlaget, annars `null` |
 | `files_affair.json` | 70 steg i den politiska striden om Epstein-filerna, med uppskattad effekt på trycket (-3 till +3) |
 | `style.json` | 40 mönster i hur Trump skriver, med exempel |
