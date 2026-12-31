@@ -1,5 +1,5 @@
 // node test.js [spelstil] : spelar tusentals omgångar automatiskt och kontrollerar regler och balans
-const fs=require('fs'),p=__dirname+'/src/';const m={exports:{}};new Function('module',['data','briefs','rules','leaders','tower','year','engine','worlds','life'].map(f=>fs.readFileSync(p+f+'.js','utf8')).join('\n'))(m);const G=m.exports,assert=require('assert');
+const fs=require('fs'),p=__dirname+'/src/';const m={exports:{}};new Function('module',['data','briefs','rules','leaders','tower','year','engine','worlds','life','golf'].map(f=>fs.readFileSync(p+f+'.js','utf8')).join('\n'))(m);const G=m.exports,assert=require('assert');
 const R=a=>a[Math.floor(Math.random()*a.length)];
 const net=c=>Object.values(c.fx||{}).reduce((a,b)=>a+b,0);
 const bots={
@@ -35,4 +35,6 @@ console.log('våningar:',JSON.stringify(built));
  // Samma frö ger samma spel, olika frön olika kalendrar
  assert(JSON.stringify(NG(9,1))===JSON.stringify(NG(9,1)));assert(JSON.stringify(NG(9,1).cal)!==JSON.stringify(NG(10,1).cal));
  let same=0;for(let i=0;i<200;i++){const O=G.offers(i);assert(O.length===4&&new Set(O.map(o=>o.twist)).size===4);if(JSON.stringify(O)===JSON.stringify(G.offers(i+1)))same++}assert(same<3);
- console.log('regler, dörrar, minne och livsmål: ok')}
+ {let W=0,gr=0;for(let i=1;i<=60;i++){const s=G.newGame(i,i%4);while(!s.over){if(G.canGolf(s)){const w=s.week,n0=s.real.n,g=G.playGolf(s);W+=g.wk.length;if(!g.why||!g.wk.length||(!s.over&&s.week!==w+g.wk.length))throw Error('golf '+i);if(s.life==='real'&&s.real.n!==n0)throw Error('golf avgjorde ett verkligt val');if(/undefined|NaN|\{[cLx]\}/.test(JSON.stringify(g)))throw Error('golftext '+i);if(!s.over&&g.why.k==='event'&&G.canGolf(s))throw Error('golf stannade inte '+i);continue}
+ s.msgs.forEach((m,k)=>{if(m.done===null){const e=G.EV[m.id];G.choose(s,k,e.ch.findIndex(c=>!G.locked(s,c)))}});G.endWeek(s);if(!s.over)G.nextWeek(s)}gr+=s.great}console.log('golf: ok,',Math.round(W/60),'veckor per spel')}
+console.log('regler, dörrar, minne och livsmål: ok')}

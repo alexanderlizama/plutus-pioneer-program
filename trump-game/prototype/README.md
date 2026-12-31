@@ -8,6 +8,7 @@
 - `src/leaders.js`: tolv nya länder, varje ledares plan, minne, hämnd och tack, och världens egna drag
 - `src/year.js`: händelserna juni–december, följdkort som växer ur egna val, och livsmålens egna kort
 - `src/life.js`: de fyra livsmålen, etapperna, de slumpade starterna och sluten
+- `src/golf.js`: golfen, alltså vad varje rådgivare gör när du inte är där och vad som avbryter dig (`BIG`)
 - `src/worlds.js`: The Real One (svit och poäng) och vad som skiljer världar åt (`FACTS`, `CHECK`)
 - `src/worlds.json`: resultatet av de simulerade världarna, skapat av `sim.js`
 - `src/tower.js`: färdighetsträdet Trump Tower, våningarnas effekter, priser och nyheter

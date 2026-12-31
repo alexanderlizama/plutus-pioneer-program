@@ -128,3 +128,15 @@ Senare svar (formulär):
 - **Längd:** en lång, sammanhängande kampanj.
 - **Ovanlighet:** visas ungefär var femte vecka och på slutskärmen.
 - **Styrkorna:** kan vägra order och gå för långt. De byter inte sida och växer inte av sig själva.
+
+### Tid och rundor (ändrar det tidigare beslutet om en månad per tur)
+
+- **En runda är en vecka i hela spelet**, 2017 till ungefär 2035, alltså upp till cirka 940 veckor.
+- **Lugna veckor:** knappen "Play golf". Rådgivarna sköter veckan efter sina egna mål och sin lojalitet. Tiden rullar tills en stor händelse, en kris eller en varning avbryter. Sedan kommer kortet "While you were out". Ibland gick det bättre utan dig.
+- **Stora händelser:** veckan delas upp i dagar eller timmar, med flera val i rad. Först: pandemin 2020, valet 2020 och 6 januari, Butler och valet 2024, krigen 2025–2026.
+- **2021–2024 utan makt:** du bygger vägen tillbaka från Mar-a-Lago med partiet, pengarna och rättegångarna.
+- **Framtiden:** vecka för vecka till ungefär 2035. Odödligheten är spelets sista val, och det som händer sedan berättas i ett långt slut. (Ersätter att spelet fortsätter i hundratals år.)
+- **Power på noll:** spelet är slut, som i dag.
+- **2028:** det stora valet. Lämna, utse arvtagare, ändra grundlagen, ställa in valet eller sitta kvar. Vad som går beror på vad du byggt.
+- **Ledare:** byts som i verkligheten, om du inte stört. Efter 2026 är nya ledare påhittade.
+- **Ordning nu:** golfen, sedan armén och ICE, sedan åren.

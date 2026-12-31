@@ -144,3 +144,9 @@ i>b{display:block;height:100%;background:currentColor;transition:width .5s}.res 
 .gs.rl1{display:flex;justify-content:space-between}.lc.lr{background:#16264a;color:#fff;border-color:#16264a}.lc.lr .ex{color:#dfe4f0}
 .rare{border-block:1.5px solid var(--ink);padding:12px 0 13px;display:grid;gap:8px}.rare h3{margin:0;font-size:22px;font-weight:850}.wd{width:100%;display:block}.rare small{color:var(--mut)}.rare ul{list-style:none;padding:0;margin:0}.rare li{display:flex;justify-content:space-between;gap:14px;padding:5px 0;border-top:1px solid var(--line)}.rare li b{white-space:nowrap}
 .stk>b{flex:none}.stk span{min-width:0}
+/* --- Golfen */
+.gos{display:flex;gap:8px}.gos .go{flex:1;width:auto}.gf{display:flex;align-items:center;gap:6px;border:1.5px solid currentColor;border-radius:4px;padding:0 13px;font-weight:700;font-size:16px;color:var(--ink);white-space:nowrap}.gf svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2.200;stroke-linejoin:round}
+.grn{position:relative;border:1.5px solid var(--ink)}.grn>svg{display:block;width:100%}.grn .on{position:absolute;right:29%;bottom:21%;width:19%}.grn .on svg{width:100%;display:block}
+.gd{display:flex;justify-content:space-between;border-block:1.5px solid var(--ink);padding:9px 0}.gd small{display:block;color:var(--mut)}.gd b{font-size:21px;font-weight:850}
+.wd1{display:flex;gap:12px;align-items:flex-start;border-top:1px solid var(--line);padding-top:9px}.wd1 .av{flex:none}.wd1 small{color:var(--mut);display:block}.wd1 p{margin:2px 0 0;font-size:15px}
+#sheet.golf .in>h2{padding-top:18px;line-height:1.2;overflow:visible}
