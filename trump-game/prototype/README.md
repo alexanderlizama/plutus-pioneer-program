@@ -4,6 +4,7 @@
 
 - `src/briefs.js`: all text i händelsekorten, ordlistan och kartklottret
 - `src/data.js`: siffror och följder, personer, länder och inläggsmallar
+- `src/tower.js`: färdighetsträdet Trump Tower, våningarnas effekter, priser och nyheter
 - `src/engine.js`: regler och balans, utan gränssnitt
 - `src/mapview.js`: ritar världskartan och USA-kartan
 - `src/faces.js`: rådgivarnas porträtt och Mount Rushmore

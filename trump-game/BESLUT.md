@@ -40,6 +40,14 @@
 - Tryck på en mätare för att se vad som ändrade den.
 - Invasion kräver en försvarsminister med lojalitet 50 eller mer.
 
+## Färdighetsträdet: Trump Tower
+- Sex hissar: The Show, The Fist, Fake News, ICE, Revenge, The Brand. Fyra våningar i varje, och en penthouse som kräver två färdiga hissar.
+- En ny våning vid vissa nivåer av Greatness. Högsta nivån du nått räknas, så ingen våning försvinner. Högst 15 av 25 går att bygga, så man måste välja.
+- De tre nedre våningarna är rena förbättringar. **Den översta är mycket stark men förändrar dig för gott**, och priset står på kortet.
+- **ICE:** skämten tystnar uppåt. Våning 3 och 4 är torra, och nyheterna berättar vem som är borta. Personerna är påhittade och namnlösa.
+- **Fake News, överst:** mätarna visar det du vill se. Du varnas en gång. Sedan avslöjar rubrikerna och rådgivarnas miner läget. De riktiga siffrorna visas på slutskärmen.
+- Statsmannens väg valdes bort som hiss, men rimliga beslut påverkar fortfarande historikerna.
+
 ## Utseende
 - Allt är föremål på ett skrivbord: kartan har tryckt ram och veck, händelser är lappar med kartnål, kort är promemorior från Vita huset, val är kryssrutor och beslut signeras.
 - Kartans namn skalas så att de går att läsa på mobil.

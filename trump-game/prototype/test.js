@@ -1,5 +1,5 @@
 // node test.js [spelstil] : spelar tusentals omgångar automatiskt och kontrollerar regler och balans
-const fs=require('fs'),p=__dirname+'/src/';const m={exports:{}};new Function('module',fs.readFileSync(p+'data.js','utf8')+fs.readFileSync(p+'briefs.js','utf8')+fs.readFileSync(p+'engine.js','utf8'))(m);const G=m.exports,assert=require('assert');
+const fs=require('fs'),p=__dirname+'/src/';const m={exports:{}};new Function('module',['data','briefs','tower','engine'].map(f=>fs.readFileSync(p+f+'.js','utf8')).join('\n'))(m);const G=m.exports,assert=require('assert');
 const R=a=>a[Math.floor(Math.random()*a.length)];
 const net=c=>Object.values(c.fx||{}).reduce((a,b)=>a+b,0);
 const bots={
@@ -8,11 +8,12 @@ const bots={
  schemer:{c:(s,o)=>o[0],map(s){const c=s.countries.venezuela;if(c.owned)return['uk','charm'];if(c.step===4)return['venezuela','take','friend'];return s.week%2?['venezuela',R(['oppose','rumor','tap'])]:['venezuela','advance']},post:s=>s.res.e<45?['me','brag','many']:s.res.p<35?['press','praise','statesman']:['press','threat','caps']},
  hawk:{pre(s){if(s.circle.defense==='mattis'&&s.week>=4)G.fireManual(s,'defense','pompeo')},c:(s,o)=>o[0],map(s){for(const id of['panama','greenland','venezuela','cuba']){const c=s.countries[id];if(!c.owned)return c.step===4?[id,'take','invade']:[id,'advance']}return['x']},post:()=>['dems','threat','night']},
  sane:{c:(s,o)=>o.find(c=>c.sane)||o[o.length-1],map:()=>['uk','charm'],post:s=>s.res.e<45?['me','brag','many']:['me','victim','many']}};
-const seen=new Set(),used={};
+const seen=new Set(),used={},built={};
+for(const k in G.SK)assert(G.SK[k].n&&G.SK[k].d&&G.SK[k].i&&(G.SK[k].f<4||G.SK[k].price),'våning '+k);
 for(const e of G.EVENTS){assert(e.title&&e.what&&e.why&&e.say&&e.at,'beskrivning saknas '+e.id);for(const c of e.ch)assert(c.t&&c.exp&&c.out&&c.ex,'val saknar text '+e.id)}
 const bad=x=>/\{[cCLx]\}|undefined|NaN/.test(x);
 for(const b in bots){if(process.argv[2]&&process.argv[2]!==b)continue;const N=b==='random'?4000:1500,end={},sum={p:0,b:0,m:0,e:0,f:0};let gr=0,hi=0,own=0,wk=0,done=0,guard=0;
- for(let i=0;i<N;i++){const s=G.newGame(i+1);let n=0;if(b!=='sane')G.pickGoal(s,'b_canal');while(!s.over&&n++<30){if(s.goals.pitch.length)G.pickGoal(s,s.goals.pitch[0]);assert(s.goals.week&&s.great>=0&&s.great<=100&&s.hist>=0&&s.hist<=100);assert(s.msgs.length>=0&&s.msgs.length<=2);
+ for(let i=0;i<N;i++){const s=G.newGame(i+1);let n=0;if(b!=='sane')G.pickGoal(s,'b_canal');while(!s.over&&n++<30){for(let g=0;G.floors(s)&&g<9;g++){const o=Object.keys(G.SK).filter(k=>!G.shut(s,k));if(!o.length)break;const k=b==='random'?R(o):o[0];assert(G.build(s,k));built[k]=(built[k]||0)+1}assert(G.floors(s)>=0);if(s.goals.pitch.length)G.pickGoal(s,s.goals.pitch[0]);assert(s.goals.week&&s.great>=0&&s.great<=100&&s.hist>=0&&s.hist<=100);assert(s.msgs.length>=0&&s.msgs.length<=2);
    bots[b].pre&&bots[b].pre(s);s.msgs.forEach((x,i)=>{const e=G.EV[x.id];seen.add(x.id);const o=e.ch.filter(c=>!G.locked(s,c));assert(o.length,'låst kort '+e.id);G.choose(s,i,e.ch.indexOf(bots[b].c(s,o)))});
    const a=bots[b].map(s);a[0]==='x'?G.mapAct(s,'uk','skip'):(G.mapAct(s,...a)?used[a[1]]=(used[a[1]]||0)+1:0);const q=bots[b].post(s);if(!G.sendPost(s,...q,i))G.skipPost(s);
    assert(G.ready(s));G.endWeek(s);for(const i of s.last.items)assert(!bad((i.led||'')+(i.pw||'')),JSON.stringify(i));for(const l of s.log)assert(!bad(l.t+l.ex),JSON.stringify(l));for(const k in s.res)assert(s.res[k]>=0&&s.res[k]<=100&&!Number.isNaN(s.res[k]),k);JSON.parse(JSON.stringify(s));if(!s.over)G.nextWeek(s)}
@@ -20,3 +21,5 @@ for(const b in bots){if(process.argv[2]&&process.argv[2]!==b)continue;const N=b=
  console.log(b.padEnd(9),'klarar 20 v:',(done/N*100).toFixed(0)+'%','snitt vecka',(wk/N).toFixed(1),'storhet',(gr/N).toFixed(0),'historiker',(hi/N).toFixed(0),'länder',(own/N).toFixed(2),'spärrar',(guard/N).toFixed(0),'slut',JSON.stringify(end),'medel',Object.entries(sum).map(([k,v])=>k+':'+(v/(done||1)).toFixed(0)).join(' '))}
 console.log('aldrig sedda kort:',G.EVENTS.map(e=>e.id).filter(x=>!seen.has(x)));
 console.log('drag:',JSON.stringify(used));
+
+console.log('våningar:',JSON.stringify(built));
