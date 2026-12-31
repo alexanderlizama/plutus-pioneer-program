@@ -17,12 +17,14 @@
 - `src/mapview.js`: ritar världskartan och USA-kartan
 - `src/faces.js`: rådgivarnas och världsledarnas porträtt och Mount Rushmore
 - `src/show.js`: guldstegen, Trump i andras bilder, livet på kartan, stora ögonblick och ljud (allt ljud görs i webbläsaren)
+- `src/scenes.js`: platserna som återkommer (Ovala rummet, gränsen, Mar-a-Lago med flera), ljuset och föremålen. `SCENEOF` säger vilken plats varje händelse får. En ny händelse behöver en rad där.
+- `src/desk.js`: skrivbordet, alltså mätarna med nålar, föremålen i nederkanten, affischerna, ansikten som byter min och pilarna på kartan
 - `src/ui.js`, `src/style.css`, `src/shell.html`: kort, telefon och styrning
 - `src/map.json`: världskarta från Natural Earth via world-atlas (fri att använda). `src/us.json`: USA via us-atlas (ISC)
 - `src/fonts/`: Archivo och Source Serif 4 (OFL) samt Permanent Marker (Apache 2.0)
 - `python3 build.py` bygger `index.html`. Verkliga kort hämtar datum, sammanfattning och källa ur `../research/events.json`.
 - `node sim.js <antal> <första frö> <utfil>` spelar hela världar. `node sim.js slå <filer...>` slår ihop delarna till `src/worlds.json`. `node sim.js prov <antal>` skriver bara ut siffror. En miljon spel tar ungefär en halvtimme på tre kärnor.
-- **Ändras kort, regler eller motor måste världarna räknas om**, annars stämmer inte siffrorna i spelet. Ändringar i `ui.js`, `show.js` och `style.css` påverkar dem inte.
+- **Ändras kort, regler eller motor måste världarna räknas om**, annars stämmer inte siffrorna i spelet. Ändringar i `ui.js`, `show.js`, `mapview.js`, `places.js`, `scenes.js`, `desk.js` och `style.css` påverkar dem inte.
 - De simulerade spelarna har påhittade vanor. Siffrorna säger hur ovanligt ett spel är, inte hur sannolikt något var i verkligheten.
 - `node test.js [spelstil]` spelar hundratals omgångar per spelstil, kontrollerar regler, dörrar och minne, och visar hur ofta olika spelstilar klarar sig.
 

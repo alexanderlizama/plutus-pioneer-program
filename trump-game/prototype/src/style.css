@@ -216,5 +216,6 @@ i>b{display:block;height:100%;background:currentColor;transition:width .5s}.res 
 .ill.sm .ti{right:132px}[data-era="3"] .gr svg{fill:#fff6d8}.sol .lnk{color:#a9c5ff}#bar:has([data-a=golf0]) .mn b{font-size:16.500px;padding-inline:2px}.ill.sm:has(.lk1) .scn{height:116px}.ill.sm:has(.lk1) .ti small{font-size:17px;font-weight:750}
 @media(max-height:740px){.ill.sm:has(.lk1) .scn{height:96px}}
 .nb{white-space:nowrap}.ill.sm .ti small{white-space:nowrap}
-.go[data-a=decide],#sheet.start .go{position:sticky;bottom:10px;z-index:3;box-shadow:0 0 0 10px var(--paper)}#sheet.sol .go[data-a=decide]{box-shadow:0 0 0 10px #1d1d20}.sp{position:relative;z-index:1}
+.go[data-a=decide],#sheet.start .go{position:sticky;bottom:10px;z-index:3;box-shadow:0 0 0 10px var(--paper),0 14px 0 10px var(--paper)}#sheet.sol .go[data-a=decide]{box-shadow:0 0 0 10px #1d1d20,0 14px 0 10px #1d1d20}.sp{position:relative;z-index:1}
 @media(max-height:740px){#sheet .ill.sm h2,#sheet .ill.sm .lng h2{font-size:22px}}
+.lc{overflow:hidden}.lc>.scn{display:block;width:calc(100% + 32px);height:136px;margin:-15px -16px 4px;border-bottom:2.500px solid #17120f}.lc>b{font:880 27px/1.05 Archivo,sans-serif}.rush svg,.lf,.par,.aim,.rare,.grn{border-width:2px}
