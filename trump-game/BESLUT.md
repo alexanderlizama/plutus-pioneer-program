@@ -147,3 +147,11 @@ Senare svar (formulär):
 - **Strider:** fler enheter på plats ger bättre chans, som visas i procent. Sedan kommer följderna i veckor: motstånd, kostnader och kistor.
 - **ICE i städerna:** en rapport med siffror och beröm. Zoomar man in ser man vad som blev tomt. Inga skämt.
 - **Olagliga order:** en general kan säga nej öppet. Backa, sparka generalen eller skicka ICE i stället. Varje lojal ersättare gör nästa nej ovanligare.
+
+### Ny design: skrivbordet och affischen
+
+- **Riktning:** en blandning av två förslag. Skrivbordet är platsen: kartan ligger på underlägget, och drag, telefon, golf och veckans slut är föremål på bordet. Händelserna får affischens stora bilder och färgstarka val.
+- **Bilder:** platser som återkommer, med olika ljus, personer och föremål efter händelsen. Inte en egen bild till varje händelse.
+- **Två steg:** först en sida som berättar vad som händer, sedan en sida med valen.
+- **Rörelse:** besluten (underskrift, stämpel, visare), kartan (pilar, trupper, färg som sprider sig) och personerna (miner). Allt står still om telefonen är inställd på mindre rörelse.
+- **Oförändrat:** när skämten tystnar blir allt grått och stilla.
