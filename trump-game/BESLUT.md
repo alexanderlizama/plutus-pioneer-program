@@ -231,3 +231,13 @@ Analysen visade att folkets stöd nästan aldrig rörde sig, att regelbrott säl
 - **Verkligheten:** korten är påhittade och märkta så. Noten berättar att det lades fram artiklar om riksrätt tre gånger under 2017, och att huset den 6 december 2017 röstade 364 mot 58 för att lägga Al Greens artiklar åt sidan.
 
 Sparat till senare, ihop med år 2018: en vändpunkt i mitten av året, långsammare glömska, en liten följd av varje steg i ledarnas planer, egna kort för de elva länder som saknar, och fler rum i Vita huset.
+
+## Omgörning av grunden (beslutat, inte byggt, se NYA-REGLER.md)
+
+- Spelet handlar om att **ta över världen**. Kartan är spelet, och hemmaplan är det som kan stoppa dig.
+- Veckan är **en hand med kort**. Kort kommer från länder, rådgivare och val av ett av tre.
+- **Pengar** begränsar korten. Länder kostar i drift varje vecka.
+- Länder tas på **tre vägar** (köpa, skrämma, bli vän), och varje land har olika svagheter.
+- Händelserna blir **motståndets drag**. Motståndet är länder som går ihop, rivaler som också tar länder, och hemmafronten.
+- **Olika segrar**, som i Civilization.
+- Gåvor och månadens väg tas bort. Trupper och ICE blir kort. Tornet slås ihop med korten. Byggena är kvar.
