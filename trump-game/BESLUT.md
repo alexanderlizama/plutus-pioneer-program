@@ -173,3 +173,9 @@ Senare svar (formulär):
 - **Seriegrepp:** bara vind- och fartlinjer. Inga ljudord, pratbubblor eller rasterprickar.
 - **Oförändrat:** allvarliga kort är grå och stilla, utan vind, moln eller guld.
 - **Läsbarhet:** vanlig text ska ha minst 4,5 i kontrast mot det som faktiskt ligger bakom.
+
+### Beslutat efter första titten på den tecknade stilen (inte byggt än)
+
+- **Ljusare och gladare:** mer Wind Waker. Ljusare menyer i början, rundare former, mer hav och himmel.
+- **Balans:** förnuftets väg och maktens väg ska kunna ge lika mycket storhet, men på olika sätt. Simuleringarna måste räknas om efter ändringen.
+- **Ordning:** spelet provspelas först. Sedan byggs detta, och därefter 2018.
