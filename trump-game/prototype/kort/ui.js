@@ -88,7 +88,7 @@ function show(k,a){ov=k?[k,a]:null;const e=$('#ov');e.hidden=!k;if(k){e.classNam
 // Det som väntar: resultatet, valet av kort, våningen, slutet
 function flow(){if(S.lift)return show('lift');if(S.pick)return show('pick');show(null);render()}
 function render(){if(!S)return;drawMap();draw1();save()}
-function use(t){const o=KORT.play(S,sel,t);if(!o)return;sel=null;play(o.take?'brass':o.card==='patrol'?'hush':'stamp');render();if(o.take||o.post||o.rule||o.no||C[o.card].sol)return show('out',o);toast(o)}
+function use(t){const o=KORT.play(S,sel,t);if(!o)return;sel=null;play(o.take?'brass':o.card==='patrol'?'hush':'stamp');render();if(S.lift||S.pick||o.take||o.post||o.rule||o.no||C[o.card].sol)return show('out',o);toast(o)}
 function toast(o){const q=C[o.card],e=$('#toast'),X=[];if(o.left>0)X.push(`${o.left} more and ${nm(o.c)} is yours.`);if(o.join)X.push(`${nm(o.join)} joins the alliance.`);if(o.calm)o.calm.forEach(k=>X.push(`${nm(k)} leaves the alliance.`));if(o.broke)X.push(`${KORT.INST[o.broke]} can’t stop you any more.`);else if(o.hurt)X.push(`${KORT.INST[o.hurt]} got weaker.`);if(o.gone)X.push('The card is used up.');
  e.innerHTML=`<button data-a="toast"><span class="fa">${o.move?mface(o.move):o.c?face(o.c,o.how==='scare'?'angry':'happy'):trump('color')}</span><span><b>${o.move?(o.stop?'Stopped. ':'It helps. ')+esc(KORT.fill(o.move.h,o.move.c)):esc(q.n)+(o.c?', '+nm(o.c):'')}</b> ${esc(o.move?(o.stop?q.t:`It takes ${o.move.hp} more.`):o.txt)}${X.length?` <em>${esc(X.join(' '))}</em>`:''}</span></button>`;e.hidden=false}
 document.addEventListener('click',e=>{const b=e.target.closest('button,[data-n]');if(!b||b.disabled||drag.moved)return;$('#toast').hidden=true;const d=b.dataset,cs=()=>S.hand.find(c=>c.i===sel);

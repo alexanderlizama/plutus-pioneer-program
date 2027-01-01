@@ -2729,11 +2729,11 @@ let NAMES={};const fill=(t,k)=>k&&NAMES[k]?t.replaceAll('{c}',NAMES[k][0]).repla
 const payMove=(s,j)=>{const m=s.moves[j];if(!m||!m.pay||m.stop||s.m<m.pay)return false;s.m-=m.pay;m.stop=1;m.paid=1;return true};
 const borrow=s=>{if(s.over||s.debt+18>45)return false;s.m+=15;s.debt+=18;return true},repay=s=>{const v=Math.min(s.debt,s.m,15);if(v<=0)return false;s.m-=v;s.debt-=v;return true};
 const letgo=(s,k)=>{if(s.over||!s.land[k].own)return false;free1(s,k);return true};
-const canFire=(s,r)=>TEAM[r].length>1&&s.team[r]!==TEAM[r][1]&&(!s.team[r]||s.week-s.fired>=3)&&s.m>=3;
+const canFire=(s,r)=>!s.lift&&!s.pick&&TEAM[r].length>1&&s.team[r]!==TEAM[r][1]&&(!s.team[r]||s.week-s.fired>=3)&&s.m>=3;
 function fire(s,r){if(s.over||!canFire(s,r))return false;const a=s.team[r],b=TEAM[r][1];if(a){drop(s,c=>CARD[c.k].by===a);s.fired=s.week;s.base=clamp(s.base+3)}s.m-=3;s.team[r]=b;DECK(b).forEach(k=>add(s,k));return true}
 // En ny våning vid 25, 45, 65 och 85: ett av dina kort blir starkare
 function lift(s){const n=[25,45,65,85].filter(v=>s.great>=v).length;if(n>s.floor&&!s.lift&&!s.over){const L=shuffle(s,all(s).filter(c=>!c.up&&main(c.k)&&!CARD[c.k].once)).slice(0,3);s.floor=n;if(L.length)s.lift=L.map(c=>c.i)}}
-const doLift=(s,i)=>{if(!s.lift||!s.lift.includes(i))return false;all(s).find(c=>c.i===i).up=1;s.lift=null;return true},doPick=(s,k)=>{if(!s.pick||k&&!s.pick.includes(k))return false;if(k)add(s,k);s.pick=null;return true};
+const doLift=(s,i)=>{if(!s.lift||!s.lift.includes(i))return false;const c=all(s).find(c=>c.i===i);if(c)c.up=1;s.lift=null;return true},doPick=(s,k)=>{if(!s.pick||k&&!s.pick.includes(k))return false;if(k)add(s,k);s.pick=null;return true};
 // Ett av tre: alltid en genväg som skadar något hemma, och två andra
 function reward(s){const L=REWARD.filter(k=>!all(s).some(c=>c.k===k)),a=shuffle(s,L.filter(k=>CARD[k].hurt&&s.inst[CARD[k].hurt]>0)),b=shuffle(s,L.filter(k=>!CARD[k].hurt));return shuffle(s,[...a.slice(0,1),...b].slice(0,3))}
 // --- Fredag: det du inte har stoppat händer
@@ -2843,7 +2843,7 @@ function show(k,a){ov=k?[k,a]:null;const e=$('#ov');e.hidden=!k;if(k){e.classNam
 // Det som väntar: resultatet, valet av kort, våningen, slutet
 function flow(){if(S.lift)return show('lift');if(S.pick)return show('pick');show(null);render()}
 function render(){if(!S)return;drawMap();draw1();save()}
-function use(t){const o=KORT.play(S,sel,t);if(!o)return;sel=null;play(o.take?'brass':o.card==='patrol'?'hush':'stamp');render();if(o.take||o.post||o.rule||o.no||C[o.card].sol)return show('out',o);toast(o)}
+function use(t){const o=KORT.play(S,sel,t);if(!o)return;sel=null;play(o.take?'brass':o.card==='patrol'?'hush':'stamp');render();if(S.lift||S.pick||o.take||o.post||o.rule||o.no||C[o.card].sol)return show('out',o);toast(o)}
 function toast(o){const q=C[o.card],e=$('#toast'),X=[];if(o.left>0)X.push(`${o.left} more and ${nm(o.c)} is yours.`);if(o.join)X.push(`${nm(o.join)} joins the alliance.`);if(o.calm)o.calm.forEach(k=>X.push(`${nm(k)} leaves the alliance.`));if(o.broke)X.push(`${KORT.INST[o.broke]} can’t stop you any more.`);else if(o.hurt)X.push(`${KORT.INST[o.hurt]} got weaker.`);if(o.gone)X.push('The card is used up.');
  e.innerHTML=`<button data-a="toast"><span class="fa">${o.move?mface(o.move):o.c?face(o.c,o.how==='scare'?'angry':'happy'):trump('color')}</span><span><b>${o.move?(o.stop?'Stopped. ':'It helps. ')+esc(KORT.fill(o.move.h,o.move.c)):esc(q.n)+(o.c?', '+nm(o.c):'')}</b> ${esc(o.move?(o.stop?q.t:`It takes ${o.move.hp} more.`):o.txt)}${X.length?` <em>${esc(X.join(' '))}</em>`:''}</span></button>`;e.hidden=false}
 document.addEventListener('click',e=>{const b=e.target.closest('button,[data-n]');if(!b||b.disabled||drag.moved)return;$('#toast').hidden=true;const d=b.dataset,cs=()=>S.hand.find(c=>c.i===sel);

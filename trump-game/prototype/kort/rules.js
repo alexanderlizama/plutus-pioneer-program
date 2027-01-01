@@ -143,11 +143,11 @@ let NAMES={};const fill=(t,k)=>k&&NAMES[k]?t.replaceAll('{c}',NAMES[k][0]).repla
 const payMove=(s,j)=>{const m=s.moves[j];if(!m||!m.pay||m.stop||s.m<m.pay)return false;s.m-=m.pay;m.stop=1;m.paid=1;return true};
 const borrow=s=>{if(s.over||s.debt+18>45)return false;s.m+=15;s.debt+=18;return true},repay=s=>{const v=Math.min(s.debt,s.m,15);if(v<=0)return false;s.m-=v;s.debt-=v;return true};
 const letgo=(s,k)=>{if(s.over||!s.land[k].own)return false;free1(s,k);return true};
-const canFire=(s,r)=>TEAM[r].length>1&&s.team[r]!==TEAM[r][1]&&(!s.team[r]||s.week-s.fired>=3)&&s.m>=3;
+const canFire=(s,r)=>!s.lift&&!s.pick&&TEAM[r].length>1&&s.team[r]!==TEAM[r][1]&&(!s.team[r]||s.week-s.fired>=3)&&s.m>=3;
 function fire(s,r){if(s.over||!canFire(s,r))return false;const a=s.team[r],b=TEAM[r][1];if(a){drop(s,c=>CARD[c.k].by===a);s.fired=s.week;s.base=clamp(s.base+3)}s.m-=3;s.team[r]=b;DECK(b).forEach(k=>add(s,k));return true}
 // En ny våning vid 25, 45, 65 och 85: ett av dina kort blir starkare
 function lift(s){const n=[25,45,65,85].filter(v=>s.great>=v).length;if(n>s.floor&&!s.lift&&!s.over){const L=shuffle(s,all(s).filter(c=>!c.up&&main(c.k)&&!CARD[c.k].once)).slice(0,3);s.floor=n;if(L.length)s.lift=L.map(c=>c.i)}}
-const doLift=(s,i)=>{if(!s.lift||!s.lift.includes(i))return false;all(s).find(c=>c.i===i).up=1;s.lift=null;return true},doPick=(s,k)=>{if(!s.pick||k&&!s.pick.includes(k))return false;if(k)add(s,k);s.pick=null;return true};
+const doLift=(s,i)=>{if(!s.lift||!s.lift.includes(i))return false;const c=all(s).find(c=>c.i===i);if(c)c.up=1;s.lift=null;return true},doPick=(s,k)=>{if(!s.pick||k&&!s.pick.includes(k))return false;if(k)add(s,k);s.pick=null;return true};
 // Ett av tre: alltid en genväg som skadar något hemma, och två andra
 function reward(s){const L=REWARD.filter(k=>!all(s).some(c=>c.k===k)),a=shuffle(s,L.filter(k=>CARD[k].hurt&&s.inst[CARD[k].hurt]>0)),b=shuffle(s,L.filter(k=>!CARD[k].hurt));return shuffle(s,[...a.slice(0,1),...b].slice(0,3))}
 // --- Fredag: det du inte har stoppat händer
