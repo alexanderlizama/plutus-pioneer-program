@@ -24,3 +24,6 @@ nav button:is(:hover,:focus-visible,:active) span{color:#fff}.e3 nav button:befo
 @media(orientation:landscape){#skugga{background:linear-gradient(90deg,color-mix(in srgb,var(--b) 88%,#0000),color-mix(in srgb,var(--b) 62%,#0000) 34%,#0000 58%)}#ned nav{right:auto;width:46%}header,nav button{padding-left:max(20px,4vw)}header{left:0}.hjt{top:0;left:50%}.hjt .vagen{display:none}.hjb{right:50%;height:100%}}
 @media(orientation:landscape) and (max-height:520px){h1{font-size:40px;line-height:.95}h1 span:first-child{font-size:1em;margin:0}h1 span:first-child,h1 span:nth-child(2){display:inline-block;margin-right:.2em}header{top:10px}nav button:not(.stor) span{display:none}nav b{font-size:21px}nav .stor b{font-size:32px}nav button{min-height:44px;padding-top:6px;padding-bottom:6px}nav{padding-bottom:6px}.pratar{max-width:170px;font-size:15px}.hjt>p:not(.pkt){min-height:0;font-size:17px}#over h2{font-size:30px}}
 @media(min-width:900px) and (min-height:600px){header{top:5vh}h1{font-size:96px}nav{padding-bottom:5vh}}
+
+/* Boken: ljust papper över hela skärmen */
+#over:has(.bokin){background:#fff9ea}.bokin{justify-content:flex-start;gap:0;color:#17344f}#over .bokin h2{color:#0b3a6e;margin-bottom:10px}#over .bokin p{color:#17344f}#over .bokin .lit{color:#3b5064;margin-bottom:14px}#over:has(.bokin) .bakat{background:#0b4fae;color:#fff}

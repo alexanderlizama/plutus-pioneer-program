@@ -6,105 +6,129 @@ const KORT={
  offer:{n:'Make an Offer',s:'deal',c:1,hit:6,t:'A number on a napkin. It is a big number.'},
  nod:{n:'Nod Slowly',s:'deal',c:1,skin:6,t:'You haven’t heard a word. It looks like thinking.'},
  napkin:{n:'Let Them Wonder',s:'deal',c:1,int:4,t:'You look at your watch. You aren’t wearing a watch.'},
- shake:{n:'A Very Long Handshake',s:'deal',c:2,hit:7,int:4,t:'You win when the other one lets go.'},
+ shake:{n:'A Very Long Handshake',s:'deal',hum:'glad',c:2,hit:7,int:4,t:'You win when the other one lets go.'},
  smallprint:{n:'The Small Print',s:'deal',c:1,r:1,hit:5,draw:1,t:'Somewhere on page forty it says that they agree.'},
  channel:{n:'A Quiet Channel',s:'deal',c:0,r:1,int:2,t:'A man in a parking garage has a friend who has a friend.'},
- steak:{n:'A Steak, Well Done',s:'deal',c:1,r:1,skin:5,int:2,t:'With ketchup. Nobody can leave until you have finished.'},
- hotel:{n:'A Hotel on Top',s:'deal',c:2,r:1,hit:15,t:'First the letters. Then the building. Then the country under it.'},
+ steak:{n:'A Steak, Well Done',s:'deal',hum:'glad',c:1,r:1,skin:5,int:2,t:'With ketchup. Nobody can leave until you have finished.'},
+ hotel:{n:'A Hotel on Top',s:'deal',hum:'glad',c:2,r:1,hit:17,t:'First the letters. Then the building. Then the country under it.'},
  pen:{n:'A Gold Pen',s:'deal',c:0,r:1,en:1,draw:1,gone:1,t:'It doesn’t write. It isn’t for writing.'},
- door:{n:'Walk to the Door',s:'deal',c:1,r:2,skin:4,intx:2,t:'You stop at the door. You always stop at the door.'},
+ door:{n:'Walk to the Door',s:'deal',hum:'arg',c:1,r:2,skin:4,intx:2,t:'You stop at the door. You always stop at the door.'},
  final:{n:'Final Offer',s:'deal',c:1,r:2,cash:3,t:'It is the fourth final offer today.'},
+ smile:{n:'Smile, Then Ask',s:'deal',hum:'glad',c:1,r:1,hit:5,om:'skin',mer:{hit:8},t:'First the compliment. Then the number.'},
+ story:{n:'A Long Story',s:'deal',c:1,r:1,skin:5,om:'hit',mer:{int:3},t:'It starts on a golf course. They all start on a golf course.'},
+ lawyers:{n:'Forty Lawyers',s:'deal',c:1,r:1,stay:1,jämt:{skin:2,temper:-1},t:'They all say the same thing. It costs forty times as much.'},
+ feet:{n:'Feet on the Table',s:'deal',c:1,r:2,stay:1,int:3,keep:1,t:'You have all the time in the world. It is their table.'},
+ jared:{n:'Jared',s:'deal',c:1,r:1,vem:'jared',hp:6,jämt:{int:2},t:'He has a folder. Nobody has seen him open it.'},
+ ivanka:{n:'Ivanka',s:'deal',c:1,r:2,vem:'ivanka',hp:8,jämt:{skin:3,temper:-1},t:'She says the same thing as you. It sounds different.'},
  // --- The Threat: hårt direkt, men de blir argare för varje hot
  warn:{n:'Warn Them',s:'threat',c:1,hit:9,temper:1,t:'You say that something will happen. You don’t know what.'},
  stare:{n:'Look Very Serious',s:'threat',c:1,skin:7,t:'You have practiced it in the elevator.'},
- ships:{n:'Show Them the Ships',s:'threat',c:2,hit:17,temper:1,t:'They don’t have to do anything. They just have to be gray.'},
+ ships:{n:'Show Them the Ships',s:'threat',hum:'arg',c:2,hit:17,temper:1,t:'They don’t have to do anything. They just have to be gray.'},
  table:{n:'Everything Is on the Table',s:'threat',c:1,fear:1,skin:3,t:'Nobody has ever seen what is on the table. It is quite a small table.'},
  quiet:{n:'Warn Them Quietly',s:'threat',c:1,r:1,hit:5,fear:1,t:'The general only says good morning. They move the meeting.'},
- tariff:{n:'Tariff Man',s:'threat',c:1,r:1,hit:13,temper:2,t:'The most beautiful word in the dictionary. You haven’t seen the others.'},
- sharpie:{n:'A Map With Your Name',s:'threat',c:1,r:1,hit:6,skin:5,t:'You drew it with a thick pen. The pen was the best part.'},
- kidding:{n:'Just Kidding',s:'threat',c:0,r:1,temper:-2,skin:3,t:'Nobody laughs, but they put down the phone.'},
+ tariff:{n:'Tariff Man',s:'threat',hum:'glad',c:1,r:1,hit:13,temper:2,t:'The most beautiful word in the dictionary. You haven’t seen the others.'},
+ sharpie:{n:'A Map With Your Name',s:'threat',hum:'glad',c:1,r:1,hit:6,skin:5,t:'You drew it with a thick pen. The pen was the best part.'},
+ kidding:{n:'Just Kidding',s:'threat',hum:'glad',c:0,r:1,temper:-2,skin:3,t:'Nobody laughs, but they put down the phone.'},
  plan:{n:'There Is a Plan',s:'threat',c:0,r:1,skin:6,gone:1,t:'You can’t say what it is. Nobody has asked twice.'},
- turn:{n:'Good, Be Angry',s:'threat',c:1,r:2,mad:4,t:'The angrier they get, the easier they are to photograph.'},
- fury:{n:'Fire and Fury',s:'threat',c:3,r:2,hit:32,temper:3,gone:1,t:'You read it from a piece of paper. The paper was about something else.'},
+ turn:{n:'Good, Be Angry',s:'threat',hum:'arg',c:1,r:2,mad:4,t:'The angrier they get, the easier they are to photograph.'},
+ fury:{n:'Fire and Fury',s:'threat',hum:'arg',c:3,r:2,hit:32,temper:3,gone:1,t:'You read it from a piece of paper. The paper was about something else.'},
+ count:{n:'I’ll Count to Three',s:'threat',hum:'arg',c:1,r:1,hit:7,om:3,mer:{hit:10},t:'Nobody knows what happens at three. You don’t either.'},
+ badcop:{n:'Good Cop, Bad Cop',s:'threat',c:1,r:1,skin:6,om:'hit',mer:{fear:1},t:'You are both of them.'},
+ wall:{n:'The Wall',s:'threat',c:1,r:1,stay:1,jämt:{skin:3},t:'You have built a small bit of it. They are walking around it.'},
+ sanction:{n:'Sanctions',s:'threat',c:2,r:2,stay:1,jämt:{hit:5},t:'You don’t have to do anything. You do it every day.'},
+ bannon:{n:'Steve Bannon',s:'threat',hum:'arg',c:1,r:1,vem:'bannon',hp:5,jämt:{hit:6,temper:1},t:'He is wearing three shirts. It is a warm day.'},
+ mattis:{n:'General Mattis',s:'threat',c:2,r:2,vem:'mattis',hp:10,jämt:{hit:5},t:'He doesn’t say anything. They have read about him.'},
  // --- The Show: många kort på en gång
  wave:{n:'Wave at the Back Row',s:'show',c:0,hit:3,t:'They can’t see you. They have a screen.'},
- fake:{n:'That Is Fake News',s:'show',c:1,skin:6,t:'You haven’t read it. That is how you know.'},
+ fake:{n:'That Is Fake News',s:'show',hum:'arg',c:1,skin:6,t:'You haven’t read it. That is how you know.'},
  posts:{n:'Three Posts Before Nine',s:'show',c:1,hit:2,x:3,t:'You are in bed. You have a phone.'},
- rally:{n:'A Big Rally',s:'show',c:2,per:4,t:'You promise something. They will remember it, because it is on a hat.'},
- caps:{n:'Caps Lock',s:'show',c:0,r:1,hit:6,ouch:2,t:'Nobody remembers how to turn it off.'},
+ rally:{n:'A Big Rally',s:'show',hum:'glad',c:2,per:4,t:'You promise something. They will remember it, because it is on a hat.'},
+ caps:{n:'Caps Lock',s:'show',hum:'arg',c:0,r:1,hit:6,ouch:2,t:'Nobody remembers how to turn it off.'},
  look:{n:'Look Over There',s:'show',c:0,r:1,draw:1,skin:2,t:'She points. Everybody looks. It is a lamp.'},
  facts:{n:'Alternative Facts',s:'show',c:1,r:1,skin:9,t:'She has other ones. They are in the car.'},
  brief:{n:'Press Briefing',s:'show',c:1,r:1,skin:5,draw:1,t:'He defends the worst thing that happened this week. He runs the last bit.'},
- hat:{n:'One More Hat',s:'show',c:0,r:1,en:1,draw:1,gone:1,t:'They have the hat. They buy the hat.'},
- crowd:{n:'The Biggest Crowd Ever',s:'show',c:1,r:2,per:2,sper:2,t:'You counted it yourself.'},
+ hat:{n:'One More Hat',s:'show',hum:'glad',c:0,r:1,en:1,draw:1,gone:1,t:'They have the hat. They buy the hat.'},
+ crowd:{n:'The Biggest Crowd Ever',s:'show',hum:'glad',c:1,r:2,per:2,sper:1,t:'You counted it yourself.'},
  again:{n:'Say It Again',s:'show',c:1,r:2,again:1,t:'You said it well the first time. You say that too.'},
+ three:{n:'Say It Three Times',s:'show',c:1,r:1,hit:4,lik:4,t:'The first time it is strange. The third time it is the news.'},
+ another:{n:'And Another Thing',s:'show',c:0,r:1,hit:3,om:'hit',mer:{draw:1},t:'You had already said goodbye.'},
+ feed:{n:'Six in the Morning',s:'show',c:1,r:1,stay:1,jämt:{hit:4},t:'You haven’t got up. The phone has.'},
+ tvon:{n:'The TV Is Always On',s:'show',c:1,r:2,stay:1,jämt:{draw:1},t:'It gives you ideas. Some of them are commercials.'},
+ kellyanne:{n:'Kellyanne Conway',s:'show',c:1,r:1,vem:'kellyanne',hp:6,jämt:{skin:3},t:'She answers another question. It is a better question.'},
+ sean:{n:'Sean Spicer',s:'show',c:1,r:1,vem:'sean',hp:4,jämt:{draw:1},t:'He is standing among some bushes. He’ll come out when they have gone.'},
  // --- Finns i alla lekar
  double:{n:'Double Down',s:'all',c:0,dbl:1,gone:1,t:'You are always sure. That is the whole method.'},
  memo:{n:'A Short Memo',s:'all',c:1,draw:2,skin:2,t:'One page. Your name is in every paragraph, so that you read it.'},
+ pence:{n:'Mike Pence',s:'all',c:1,r:1,vem:'pence',hp:16,t:'He looks at you. That is all he does. It helps.'},
  // --- Länderna ger varsitt kort, till alla lekar
  canal:{n:'The Canal',s:'all',land:'panama',c:0,en:1,m:2,gone:1,t:'Every boat pays.'},
- big:{n:'Look How Big',s:'all',land:'greenland',c:1,hit:11,fear:1,t:'On the map it is larger than Africa. You bring the map.'},
- pay:{n:'They Will Pay',s:'all',land:'mexico',c:0,hit:5,m:3,gone:1,t:'They don’t, but the people at the back are singing.'},
- sorry:{n:'Sorry',s:'all',land:'canada',c:0,temper:-3,skin:5,gone:1,t:'They say it for you.'},
+ big:{n:'Look How Big',s:'all',hum:'glad',land:'greenland',c:1,hit:11,fear:1,t:'On the map it is larger than Africa. You bring the map.'},
+ pay:{n:'They Will Pay',s:'all',hum:'glad',land:'mexico',c:0,hit:5,m:3,gone:1,t:'They don’t, but the people at the back are singing.'},
+ sorry:{n:'Sorry',s:'all',hum:'glad',land:'canada',c:0,temper:-3,skin:5,gone:1,t:'They say it for you.'},
  // --- Hans kort: ett för varje verklig händelse. Man får det på fredagen om man valde som han gjorde. Starka, utan baksida
  // Hemma: pressen
- period:{n:'Period',s:'show',ev:1,c:1,hit:14,t:'It is the end of the sentence. It isn’t the end of the questions.'},
- seventy:{n:'Seventy-Seven Minutes',s:'show',ev:1,c:2,per:6,draw:2,t:'They asked one thing. You answered the others.'},
+ period:{n:'Period',s:'show',hum:'glad',ev:1,c:1,hit:14,t:'It is the end of the sentence. It isn’t the end of the questions.'},
+ seventy:{n:'Seventy-Seven Minutes',s:'show',hum:'arg',ev:1,c:2,per:6,draw:2,t:'They asked one thing. You answered the others.'},
  sweden:{n:'Last Night in Sweden',s:'show',ev:1,c:0,hit:9,t:'Nobody knows what happened. That is why it works.'},
  guest:{n:'The Guest List',s:'show',ev:1,c:1,skin:15,t:'It is a short list. You are on it.'},
  unsigned:{n:'Leave the Room',s:'deal',ev:1,c:0,skin:9,t:'The paper is still on the table. So is the question.'},
- covfefe:{n:'Covfefe',s:'show',ev:1,c:0,draw:3,t:'It isn’t a word. Everybody is talking about it.'},
- party:{n:'Your Own Party',s:'show',ev:1,c:1,per:4,skin:6,t:'They have jokes. You have balloons.'},
+ covfefe:{n:'Covfefe',s:'show',hum:'glad',ev:1,c:0,draw:3,t:'It isn’t a word. Everybody is talking about it.'},
+ party:{n:'Your Own Party',s:'show',hum:'glad',ev:1,c:1,per:4,skin:6,t:'They have jokes. You have balloons.'},
  // Domstolarna
  normal:{n:'A Normal Judge',s:'deal',ev:1,c:1,hit:8,skin:8,t:'He has read all the books. He has put them back in the right order.'},
- pardon:{n:'A Friday Night Pardon',s:'threat',ev:1,c:1,hit:10,temper:-2,t:'On Friday night nobody reads the news. That is why it is Friday night.'},
- tonight:{n:'Signed Tonight',s:'threat',ev:1,c:1,hit:16,t:'Nobody has read it. You say that as if it was a good thing.'},
+ pardon:{n:'A Friday Night Pardon',s:'threat',hum:'glad',ev:1,c:1,hit:10,temper:-2,t:'On Friday night nobody reads the news. That is why it is Friday night.'},
+ tonight:{n:'Signed Tonight',s:'threat',hum:'arg',ev:1,c:1,hit:16,t:'Nobody has read it. You say that as if it was a good thing.'},
  samesame:{n:'The Same One Again',s:'show',ev:1,c:1,hit:5,x:3,t:'You have changed the date.'},
- halfcourt:{n:'Half a Court',s:'threat',ev:1,c:2,hit:20,fear:1,t:'If a court says no, you can always cut it in two.'},
+ halfcourt:{n:'Half a Court',s:'threat',hum:'arg',ev:1,c:2,hit:20,fear:1,t:'If a court says no, you can always cut it in two.'},
  thirdtime:{n:'The Third One',s:'threat',ev:1,c:1,hit:11,skin:7,t:'It is the best one. You said that about the others, too.'},
  // Kongressen
  tiebreak:{n:'Fifty-One to Fifty',s:'deal',ev:1,c:1,hit:13,t:'You call it a landslide. It is a very thin landslide.'},
  script:{n:'Word for Word',s:'deal',ev:1,c:1,hit:7,temper:-2,draw:1,t:'You say what it says. Everybody is a bit worried.'},
  quietpen:{n:'A Quiet Pen',s:'deal',ev:1,c:0,skin:6,int:2,t:'It is the thin pen. You only use it when nobody is looking.'},
  nobody:{n:'Nobody Knew',s:'show',ev:1,c:0,skin:7,draw:1,t:'Everybody knew.'},
- cutall:{n:'Cut Everything',s:'threat',ev:1,c:2,hit:25,t:'The clean water can wait. It isn’t going anywhere. That is the problem with it.'},
+ cutall:{n:'Cut Everything',s:'threat',hum:'arg',ev:1,c:2,hit:25,t:'The clean water can wait. It isn’t going anywhere. That is the problem with it.'},
  explode:{n:'Let It Explode',s:'threat',ev:1,c:1,hit:10,skin:8,t:'You stand a bit to the side and point.'},
- fools:{n:'They Look Like Fools',s:'show',ev:1,c:1,hit:8,skin:8,t:'They are your fools. You don’t mention that.'},
- taxcut:{n:'The Big Tax Cut',s:'deal',ev:1,c:1,hit:10,m:4,gone:1,t:'Everybody gets something. Some get a boat.'},
+ fools:{n:'They Look Like Fools',s:'show',hum:'arg',ev:1,c:1,hit:8,skin:8,t:'They are your fools. You don’t mention that.'},
+ taxcut:{n:'The Big Tax Cut',s:'deal',hum:'glad',ev:1,c:1,hit:10,m:4,gone:1,t:'Everybody gets something. Some get a boat.'},
  // FBI
  loyal:{n:'Dinner for Two',s:'deal',ev:1,c:1,int:6,t:'There are two chairs and one right answer.'},
- early:{n:'Before Breakfast',s:'show',ev:1,c:1,hit:3,x:5,t:'You haven’t had coffee. The whole world has.'},
- fired:{n:'You’re Fired',s:'threat',ev:1,c:1,hit:17,t:'It was your best line on television. You have taken it home with you.'},
+ early:{n:'Before Breakfast',s:'show',hum:'arg',ev:1,c:1,hit:3,x:5,t:'You haven’t had coffee. The whole world has.'},
+ fired:{n:'You’re Fired',s:'threat',hum:'arg',ev:1,c:1,hit:17,t:'It was your best line on television. You have taken it home with you.'},
  tapes:{n:'Maybe There Are Tapes',s:'threat',ev:1,c:0,fear:1,skin:5,t:'There aren’t. They don’t know that yet.'},
- witch:{n:'Witch Hunt',s:'show',ev:1,c:1,hit:8,skin:8,t:'You say it every morning, like a vitamin.'},
+ witch:{n:'Witch Hunt',s:'show',hum:'arg',ev:1,c:1,hit:8,skin:8,t:'You say it every morning, like a vitamin.'},
  silence:{n:'One Day of Silence',s:'show',ev:1,c:1,skin:12,draw:2,t:'You don’t write anything. Somebody calls a doctor.'},
  statement:{n:'A Short Statement',s:'deal',ev:1,c:1,skin:15,t:'It is true in one of the versions.'},
  // Hans egna i Vita huset
  phones:{n:'Phones on the Table',s:'threat',ev:1,c:1,skin:7,draw:2,t:'One of them rings. It is a newspaper.'},
  soninlaw:{n:'Son-in-Law',s:'deal',ev:1,c:0,int:4,t:'He has a folder for peace. It is next to the folder for computers.'},
- praise:{n:'Around the Table',s:'show',ev:1,c:1,per:3,sper:3,t:'Everybody thanks you. Then they look at who has stopped clapping.'},
- regret:{n:'I Wouldn’t Have Hired You',s:'threat',ev:1,c:1,hit:10,fear:1,t:'You told a newspaper. He reads the newspaper.'},
+ praise:{n:'Around the Table',s:'show',hum:'glad',ev:1,c:1,per:3,sper:3,t:'Everybody thanks you. Then they look at who has stopped clapping.'},
+ regret:{n:'I Wouldn’t Have Hired You',s:'threat',hum:'arg',ev:1,c:1,hit:10,fear:1,t:'You told a newspaper. He reads the newspaper.'},
  mooch:{n:'A Kiss From the Stage',s:'show',ev:1,c:0,en:1,draw:2,gone:1,t:'He came, he waved, he was gone.'},
  rain:{n:'A Car in the Rain',s:'threat',ev:1,c:1,hit:15,t:'The cars drive off. One of them drives another way.'},
  jet:{n:'Somebody Else’s Jet',s:'deal',ev:1,c:0,en:1,draw:2,gone:1,t:'It is a short trip. It is a long bill.'},
  // Nordkorea
  candle:{n:'Dinner and a Missile',s:'deal',ev:1,c:1,skin:7,int:4,t:'You can read it if somebody holds up a phone.'},
  armada:{n:'An Armada',s:'threat',ev:1,c:1,hit:16,t:'It is on its way. It is on its way somewhere else.'},
- honored:{n:'I Would Be Honored',s:'deal',ev:1,c:1,temper:-3,int:5,t:'You would bring a cake.'},
- locked:{n:'Locked and Loaded',s:'threat',ev:1,c:2,hit:22,skin:8,t:'You liked how it sounded. Nobody else has slept.'},
- rocketman:{n:'Rocket Man',s:'show',ev:1,c:1,hit:14,t:'You have a nickname for everybody. This one has rockets.'},
+ honored:{n:'I Would Be Honored',s:'deal',hum:'glad',ev:1,c:1,temper:-3,int:5,t:'You would bring a cake.'},
+ locked:{n:'Locked and Loaded',s:'threat',hum:'arg',ev:1,c:2,hit:22,skin:8,t:'You liked how it sounded. Nobody else has slept.'},
+ rocketman:{n:'Rocket Man',s:'show',hum:'arg',ev:1,c:1,hit:14,t:'You have a nickname for everybody. This one has rockets.'},
  never:{n:'I Would Never Say That',s:'show',ev:1,c:0,hit:8,t:'Then you say it.'},
  // Länderna
  dontsay:{n:'Don’t Tell the Press',s:'deal',ev:1,c:1,hit:7,int:4,t:'It stays between the two of you, and the person who types it.'},
  calls:{n:'Two Phone Calls',s:'deal',ev:1,c:1,int:4,draw:1,t:'You have changed your mind. You say that they have.'},
- milk:{n:'A Glass of Milk',s:'threat',ev:1,c:1,hit:10,skin:7,t:'You don’t drink it. You look at it for a long time.'},
+ milk:{n:'A Glass of Milk',s:'threat',hum:'arg',ev:1,c:1,hit:10,skin:7,t:'You don’t drink it. You look at it for a long time.'},
  wood:{n:'Twenty Percent',s:'threat',ev:1,c:1,hit:15,t:'The trees haven’t done anything. They are just standing there.'},
- goodjob:{n:'A Very Good Job',s:'deal',ev:1,c:0,int:2,skin:5,t:'You built it. You were minus thirty-two years old.'},
- friend:{n:'New Found Friend',s:'deal',ev:1,c:1,int:5,skin:6,t:'You found him this morning. You will lose him again on Thursday.'},
+ goodjob:{n:'A Very Good Job',s:'deal',hum:'glad',ev:1,c:0,int:2,skin:5,t:'You built it. You were minus thirty-two years old.'},
+ friend:{n:'New Found Friend',s:'deal',hum:'glad',ev:1,c:1,int:5,skin:6,t:'You found him this morning. You will lose him again on Thursday.'},
  absolutely:{n:'Absolutely',s:'threat',ev:1,c:0,hit:9,t:'It is only one word. The man beside you looks at his shoes.'},
  nordic:{n:'A Nice Chair',s:'deal',ev:1,c:0,hit:7,t:'You say that they are wonderful people. You look at the map behind him.'},
  // --- Skräp som motståndaren lägger i leken
  question:{n:'One More Question',s:'junk',c:1,gone:1,t:'It has four parts.'}};
+// Två vägar för varje kort: a gör mer av samma sak, b gör något annat. Kort utan rad här får en enkel b längre ner
+const ANDRA={offer:{int:2},nod:{draw:1},napkin:{c:0,int:3},shake:{c:1,hit:5,int:3},smallprint:{draw:2},channel:{draw:1},steak:{temper:-2},hotel:{m:3},pen:{en:2,draw:0},door:{int:2},final:{cash:2,spar:1},smile:{mer:{hit:8,draw:1}},story:{mer:{int:3,draw:1}},lawyers:{jämt:{temper:-1,int:1}},feet:{c:0},jared:{c:0},ivanka:{hum:'glad'},
+ warn:{temper:0},stare:{hit:3},ships:{fear:1},table:{c:0,skin:0},quiet:{temper:-1},tariff:{temper:0},sharpie:{draw:1},kidding:{temper:-4},plan:{draw:1},turn:{c:0,mad:3},fury:{c:2},count:{om:2},badcop:{mer:{fear:1,temper:-2}},wall:{m:4},sanction:{c:1,jämt:{hit:4}},bannon:{jämt:{hit:6}},mattis:{fear:1},
+ wave:{draw:1},fake:{draw:1},posts:{c:0,x:2},rally:{c:1,per:3},caps:{ouch:0},look:{hit:3},facts:{temper:-2},brief:{c:0},hat:{en:2,draw:0},crowd:{c:0},again:{skin:5},three:{c:0,lik:3},another:{mer:{draw:2}},feed:{draw:2},tvon:{jämt:{draw:1,skin:2}},kellyanne:{jämt:{skin:3,hit:3}},sean:{hp:11},
+ double:{snäll:1},memo:{c:0,skin:0},pence:{c:0},canal:{draw:2},big:{skin:6},pay:{draw:1},sorry:{gone:0}};
 const START={deal:['offer','offer','nod','nod','napkin','shake','double','memo'],threat:['warn','warn','stare','stare','ships','table','double','memo'],show:['wave','wave','fake','fake','posts','rally','double','memo']};
 // Motståndarna. h: tar tålamod, x: gånger, g: ursäkter som skyddar deras nej, t: blir argare, q: lägger en fråga i leken, d: du får färre kort
 const MOT={
@@ -130,11 +154,17 @@ const MOT={
   m:[{h:6,t:'He tests something over the sea'},{h:3,g:8,t:'A very long parade'},{h:8,t:'He has looked up a word for you'}]}};
 const SORT={deal:{n:'The Deal',k:'Slow. It builds up.'},threat:{n:'The Threat',k:'Hard. They get angrier.'},show:{n:'The Show',k:'Many cards at once.'}};
 // Kartans tal. växer: så mycket svårare blir alla för varje vecka. rike: och för varje land man redan äger. ally: och varje gång man har hotat eller förlorat
-const MAX=45,HAND=5,EN=3,VECKOR=12,TAL={växer:.06,rike:.3,ally:2,lön:8,drift:{deal:3,threat:3}};
+const MAX=45,HAND=5,EN=3,VECKOR=12,TAL={växer:.09,rike:.3,ally:2,lön:8,drift:{deal:3,threat:3}};
 const rnd=s=>{s.r=(s.r+0x6D2B79F5)|0;let t=Math.imul(s.r^s.r>>>15,1|s.r);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296};
 const blanda=(s,a)=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(rnd(s)*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
-// Ett starkare kort: samma kort, högre siffror
-const kort=id=>{const k=id.replace('+',''),q=KORT[k];if(id===k)return q;const o={...q,n:q.n+'+',plus:1};if(o.hit)o.hit=o.x?o.hit+1:Math.ceil(o.hit*1.4);if(o.skin)o.skin=Math.ceil(o.skin*1.45);if(o.int)o.int+=2;if(o.per)o.per+=1;if(o.sper)o.sper+=1;if(o.cash)o.cash+=1;if(o.mad)o.mad+=2;if(o.draw&&!o.hit)o.draw+=1;if(o.m)o.m+=2;if(o.intx||o.again||o.dbl)o.c=Math.max(0,o.c-1);if(o.fear&&!o.hit)o.fear+=1;if(o.dbl)o.draw=1;return o};
+// Ett starkare kort: offer+a tar mer, offer+b gör något annat
+const bas=id=>id?id.split('+')[0]:'',SPAR={};
+function mera(q){const o={...q,plus:1};if(o.hit)o.hit=o.x?o.hit+1:Math.ceil(o.hit*1.4);if(o.skin)o.skin=Math.ceil(o.skin*1.45);if(o.int)o.int+=2;if(o.per)o.per+=1;if(o.sper)o.sper+=1;if(o.lik)o.lik+=2;if(o.cash)o.cash+=1;if(o.mad)o.mad+=2;if(o.draw&&!o.hit)o.draw+=1;if(o.m)o.m+=2;if(o.intx||o.again||o.dbl)o.c=Math.max(0,o.c-1);if(o.fear&&!o.hit)o.fear+=1;if(o.dbl)o.draw=1;
+ if(o.mer){o.mer={...o.mer};if(o.mer.hit)o.mer.hit+=3;if(o.mer.int)o.mer.int+=2}if(o.hp)o.hp=Math.round(o.hp*1.5);if(o.jämt){const j=o.jämt={...o.jämt};if(j.hit)j.hit+=2;if(j.skin)j.skin+=2;if(j.int)j.int+=1;if(j.draw&&!o.hp)o.c=Math.max(0,o.c-1)}return o}
+const andra=(k,q)=>({...q,plus:1,...(ANDRA[k]||(q.c>1?{skin:(q.skin||0)+7}:q.c?{draw:(q.draw||0)+1}:{skin:(q.skin||0)+4}))});
+const kort=id=>{const k=bas(id);return id===k?KORT[k]:SPAR[id]||(SPAR[id]=id.endsWith('b')?andra(k,KORT[k]):mera(KORT[k]))};
+// Nytt kommer lite i taget: veckan då varje sorts kort först kan dyka upp, och då Trump börjar få känslor
+const typ=q=>q.vem?'med':q.stay?'stay':q.om||q.lik?'kedja':'',FRÅN={kedja:1,stay:3,med:4,humör:3};
 // --- Kampanjen: tolv veckor på kartan. Varje spel drar sina egna händelser ur högen, och lägger dem i datumordning
 // D: {HEMMA, LAND, NYTT, TYST} ur match-data.js. Varje motståndare hemma kommer minst en gång och högst tre
 const HEMMA=()=>Object.keys(MOT).filter(k=>MOT[k].typ==='hem');
@@ -146,7 +176,7 @@ function planera(s,D){const tre=()=>blanda(s,[0,1,2]);if(!D)return Array.from({l
  let m=0;for(const e of blanda(s,D.NYTT)){const i=när(e.d);if(i>=0&&!P[i].nytt&&!(P[i].land&&P[i].land.who===e.who)&&m<4){P[i].nytt=e;m++}}
  // Ett tyst kort per spel, mellan två veckor
  const T=blanda(s,D.TYST).find(e=>när(e.d)>0);if(T)P[när(T.d)].tyst=T;return P}
-const nytt=(seed,D)=>{const s={r:seed|0||1,week:1,money:24,pat:MAX,leks:{deal:START.deal.slice(),threat:START.threat.slice(),show:START.show.slice()},land:Object.fromEntries(Object.keys(MOT).filter(k=>MOT[k].typ==='land').map(k=>[k,{own:0,steg:0,arg:0,mad:0}])),ally:0,slut:0,vunna:0,förl:0,val:null,lika:0};s.plan=planera(s,D);return s};
+const nytt=(seed,D)=>{const s={r:seed|0||1,week:1,money:24,pat:MAX,leks:{deal:START.deal.slice(),threat:START.threat.slice(),show:START.show.slice()},land:Object.fromEntries(Object.keys(MOT).filter(k=>MOT[k].typ==='land').map(k=>[k,{own:0,steg:0,arg:0,mad:0}])),ally:0,slut:0,vunna:0,förl:0,val:null,lika:0,mött:{}};s.plan=planera(s,D);return s};
 const veckan=s=>s.plan[Math.min(s.week,VECKOR)-1],hemma=s=>veckan(s).hem.who,ägda=s=>Object.keys(s.land).filter(k=>s.land[k].own);
 // Köpta länder är billiga att behålla. Skrämda är dyra
 const drift=s=>ägda(s).reduce((a,k)=>a+(s.land[k].hot?TAL.drift.threat:TAL.drift.deal),0);
@@ -156,41 +186,61 @@ const pris=(s,k,sort)=>sort==='deal'?MOT[k].pris:0;
 // Pengar i förväg: varje påse gör deras nej lägre innan matchen börjar
 const PÅSE={m:8,no:12,max:3};
 // --- Matchen
-function start(s,who,sort,val){const M=MOT[who],L=s.land[who],no=nejet(s,who);const g={who,sort,M,no,noMax:no,pat:s.pat,skydd:0,temper:(L?L.arg+Math.floor(s.ally/2):0),int:0,fear:0,skin:0,en:0,round:0,hand:[],drag:[],disc:[],borta:[],spelat:[],träff:0,dbl:0,dblDrag:0,färre:0,m:0,nr:0,slut:0,s,steg:Math.floor((s.week-1)/4),arkiv:[],tagit:0,läckt:null};
+function start(s,who,sort,val){const M=MOT[who],L=s.land[who],no=nejet(s,who);const g={who,sort,M,no,noMax:no,pat:s.pat,skydd:0,temper:(L?L.arg+Math.floor(s.ally/2):0),int:0,fear:0,skin:0,en:0,round:0,hand:[],drag:[],disc:[],borta:[],spelat:[],träff:0,dbl:0,dblDrag:0,färre:0,m:0,nr:0,slut:0,s,steg:Math.floor((s.week-1)/4),arkiv:[],tagit:0,läckt:null,bord:[],med:null,lagda:[],känslor:s.week>=FRÅN.humör?1:0,hum:''};
  if(val&&val.påsar){s.money-=val.påsar*PÅSE.m;g.no-=val.påsar*PÅSE.no}
  const e=val&&val.ev?val.ev.v[val.i].e:null;s.val=e?{ev:val.ev,i:val.i}:null;g.drag=blanda(s,s.leks[sort].map((id,i)=>({id,u:i})));
  // Valet före matchen ändrar hur den börjar
  if(e){if(e.no){g.no+=e.no;g.noMax=Math.max(g.noMax,g.no)}if(e.temper)g.temper+=e.temper;if(e.en)g.extra=e.en;if(e.kort)g.färre=-e.kort;if(e.int)g.int=e.int;if(e.fear)g.fear=e.fear;if(e.m)s.money=Math.max(0,s.money+e.m)}runda(g);if(e&&e.skin)g.skin=e.skin;return g}
 const ta=(g,n)=>{const ut=[];for(let i=0;i<n;i++){if(!g.drag.length){if(!g.disc.length)break;g.drag=blanda(g.s,g.disc);g.disc=[]}if(g.hand.length>=9)break;const c=g.drag.pop();g.hand.push(c);ut.push(c)}return ut};
-function runda(g){g.round++;g.skin=0;g.en=EN+(g.extra||0);g.extra=0;g.spelat=[];g.sist=null;g.träff=0;g.rört=0;g.tagit=0;ta(g,HAND-g.färre);g.färre=0;g.läckt=g.M.rule==='leak'&&g.hand.length?g.hand[Math.floor(rnd(g.s)*g.hand.length)].u:null}
+// Det som ligger på bordet, och den som står bredvid, gör sitt varje runda. Det är inga kort, så motståndarens regel gäller inte
+function jobb(g,id){const j=kort(id).jämt||{},u={id,hit:0,stopp:0,...j,nya:0};u.hit=0;if(j.hit&&g.no>0){const a=Math.min(g.skydd,j.hit);g.skydd-=a;u.stopp=a;u.hit=Math.min(g.no,j.hit-a);g.no-=u.hit;g.tagit+=u.hit;g.rört=1}if(j.skin)g.skin+=j.skin;if(j.int)g.int+=j.int;if(j.temper){const f=g.temper;g.temper=Math.max(0,f+j.temper);u.temper=g.temper-f}if(j.draw)u.nya=ta(g,j.draw).length;if(g.no<=0)g.slut=1;return u}
+function runda(g){g.round++;g.skin=0;g.en=EN+(g.extra||0);g.extra=0;g.spelat=[];g.sist=null;g.träff=0;g.rört=0;g.tagit=0;ta(g,HAND-g.färre+(g.hum==='sårad'?1:0));g.färre=0;const V=[];for(const id of[...g.bord.map(c=>c.id),...(g.med?[g.med.c.id]:[])])if(kort(id).jämt&&!g.slut)V.push(jobb(g,id));g.läckt=g.M.rule==='leak'&&g.hand.length?g.hand[Math.floor(rnd(g.s)*g.hand.length)].u:null;return V}
 const kost=(g,c)=>kort(c.id).c+(g.M.rule==='vote'&&!g.spelat.length?1:0)+(g.läckt!=null&&c.u===g.läckt?1:0);
-const varför=(g,c)=>g.slut?'over':kost(g,c)>g.en?'energy':g.M.rule==='legal'&&g.spelat.some(x=>x.replace('+','')===c.id.replace('+',''))?'legal':c.id.startsWith('again')&&!g.sist?'again':'';
+const varför=(g,c)=>g.slut?'over':kost(g,c)>g.en?'energy':g.M.rule==='legal'&&g.spelat.some(x=>bas(x)===bas(c.id))?'legal':c.id.startsWith('again')&&!g.sist?'again':'';
 // Vad ett träffande kort faktiskt gör, med motståndarens regel inräknad
-const bas=id=>id?id.replace('+',''):'';
 function slag(g,v,id){if(v<=0)return 0;if(g.M.rule==='arkiv'&&g.arkiv.includes(bas(id)))v=Math.ceil(v/2);if(g.M.rule==='slow'&&g.träff>=2)return 0;if(g.M.rule==='first'&&g.träff===0)v=Math.ceil(v/2);return v}
-const värde=(g,q)=>{let v=(q.hit||0)*(q.x||1);if(q.per)v+=q.per*(g.spelat.length+1);if(q.cash)v+=q.cash*g.int;if(q.mad)v+=q.mad*g.temper;return v};
+// Vad ett kort är för slags: tar det av deras nej, eller skyddar det
+const är=(q,x)=>x==='hit'?!!(q.hit||q.per||q.cash||q.mad):!!(q.skin||q.sper),lika=g=>g.spelat.filter(id=>är(kort(id),'hit')).length;
+// Kedjor: gäller villkoret just nu, och vad gör kortet i så fall
+const gäller=(g,q)=>q.lik?lika(g)>0:typeof q.om==='number'?g.spelat.length>=q.om-1:!!q.om&&!!g.sist&&är(kort(g.sist),q.om);
+const form=(g,q)=>{if(!q.om||!gäller(g,q))return q;const o={...q};for(const k in q.mer)o[k]=(o[k]||0)+q.mer[k];return o};
+// Humöret: arg tar mer men tål mindre, glad skyddar bättre, sårad tar mindre men får ett kort till
+const ARG=3,GLAD=2,SÅRAD=2,ONT=10;
+const värde=(g,q)=>{let v=(q.hit||0)*(q.x||1);if(q.lik)v+=q.lik*lika(g);if(q.per)v+=q.per*(g.spelat.length+1);if(q.cash)v+=q.cash*g.int;if(q.mad)v+=q.mad*g.temper;if(v>0)v=Math.max(1,v+(g.hum==='arg'?ARG:g.hum==='sårad'?-SÅRAD:0));return v};
+const skyddar=(g,q)=>{const v=(q.skin||0)+(q.sper||0)*(g.spelat.length+1);return v&&g.hum==='glad'?v+GLAD:v},intr=(g,q)=>q.int?q.int+(g.hum==='glad'?1:0):0;
 function verka(g,q,ut,id){let v=värde(g,q);if(v){const f=slag(g,v,id);g.träff++;g.rört=1;const a=Math.min(g.skydd,f);g.skydd-=a;g.no=Math.max(0,g.no-(f-a));g.tagit+=f-a;ut.hit+=f-a;ut.stopp+=a;ut.halv=f<v}
- if(q.cash)g.int=0;if(q.skin)g.skin+=q.skin;if(q.sper)g.skin+=q.sper*(g.spelat.length+1);if(q.int)g.int+=q.int;if(q.intx)g.int*=q.intx;if(q.temper){const t=q.temper>0&&g.M.rule==='grudge'?q.temper*2:q.temper;g.temper=Math.max(0,g.temper+t);ut.temper+=t}if(q.fear)g.fear+=q.fear;if(q.en)g.en+=q.en;if(q.m)g.m+=q.m;if(q.ouch){g.pat=Math.max(1,g.pat-q.ouch)}if(q.draw)ut.nya.push(...ta(g,q.draw))}
-function spela(g,c){if(varför(g,c))return null;const q=kort(c.id),ut={hit:0,stopp:0,temper:0,nya:[],q};g.en-=kost(g,c);g.hand=g.hand.filter(x=>x!==c);if(g.M.rule==='notes'&&g.spelat.length>=3){g.pat=Math.max(1,g.pat-1);ut.not=1}
- if(q.dbl){g.dbl=1;g.dblDrag=1;if(q.draw)ut.nya.push(...ta(g,q.draw))}else{const p=q.again?kort(g.sist):q,n=g.dbl?2:1;if(n===2){g.dbl=0;ut.dubbel=1}for(let i=0;i<n&&g.no>0;i++)verka(g,p,ut,q.again?g.sist:c.id);if(!q.again)g.sist=c.id}
- g.spelat.push(c.id);if(!g.arkiv.includes(bas(c.id)))g.arkiv.push(bas(c.id));(q.gone?g.borta:g.disc).push(c);if(g.no<=0)g.slut=1;return ut}
-const kopia=g=>({...g,hand:g.hand.slice(),drag:g.drag.slice(),disc:g.disc.slice(),borta:g.borta.slice(),spelat:g.spelat.slice(),arkiv:g.arkiv.slice(),s:{...g.s}});
+ if(q.cash&&!q.spar)g.int=0;const sk=skyddar(g,q);g.skin+=sk;ut.skin+=sk;g.int+=intr(g,q);if(q.intx)g.int*=q.intx;if(q.temper){const t=q.temper>0&&g.M.rule==='grudge'?q.temper*2:q.temper;g.temper=Math.max(0,g.temper+t);ut.temper+=t}if(q.fear)g.fear+=q.fear;if(q.en)g.en+=q.en;if(q.m)g.m+=q.m;if(q.ouch){g.pat=Math.max(1,g.pat-q.ouch)}if(q.draw)ut.nya.push(...ta(g,q.draw))}
+function spela(g,c){if(varför(g,c))return null;const q=kort(c.id),ut={hit:0,stopp:0,skin:0,temper:0,nya:[],q};g.en-=kost(g,c);g.hand=g.hand.filter(x=>x!==c);if(g.M.rule==='notes'&&g.spelat.length>=3){g.pat=Math.max(1,g.pat-1);ut.not=1}
+ if(q.dbl){g.dbl=1;g.dblDrag=q.snäll?0:1;if(q.draw)ut.nya.push(...ta(g,q.draw))}else{if(q.again)verka(g,{...q,again:0},ut,c.id);const p=form(g,q.again?kort(g.sist):q),n=g.dbl?2:1;if(n===2){g.dbl=0;ut.dubbel=1}for(let i=0;i<n&&g.no>0;i++)verka(g,p,ut,q.again?g.sist:c.id);if(!q.again)g.sist=c.id}
+ // Vart kortet tar vägen: kvar på bordet, bredvid dig, bort för den här matchen, eller i högen när rundan är slut
+ if(q.vem){if(g.med)g.lagda.push(g.med.c);g.med={c,hp:q.hp,max:q.hp}}else if(q.stay)g.bord.push(c);else(q.gone?g.borta:g.lagda).push(c);
+ if((q.vem||q.stay)&&q.jämt&&g.no>0){ut.jobb=jobb(g,c.id);ut.nya.push(...g.hand.slice(g.hand.length-ut.jobb.nya))}
+ if(q.hum&&g.känslor&&g.hum!==q.hum)g.hum=ut.hum=q.hum;
+ g.spelat.push(c.id);if(!g.arkiv.includes(bas(c.id)))g.arkiv.push(bas(c.id));if(g.no<=0)g.slut=1;return ut}
+const kopia=g=>({...g,hand:g.hand.slice(),drag:g.drag.slice(),disc:g.disc.slice(),borta:g.borta.slice(),bord:g.bord.slice(),med:g.med&&{...g.med},lagda:g.lagda.slice(),spelat:g.spelat.slice(),arkiv:g.arkiv.slice(),s:{...g.s}});
 const prova=(g,c)=>{const h=kopia(g),ut=spela(h,h.hand.find(x=>x===c));return ut&&{g:h,ut}};
 // Motståndarens nästa drag syns alltid
-function avsikt(g){const d=g.M.m[g.nr%g.M.m.length],ut={...d,x:d.x||1};if(d.h){let h=d.h+g.temper+g.steg+(g.M.rule==='eko'?Math.floor(g.tagit/6):0);if(g.fear)h=Math.ceil(h/2);if(g.dblDrag)h*=2;ut.h=h;ut.tot=h*ut.x}return ut}
-function klar(g){const ut={int:0,nära:0,drag:null,tog:0};if(g.slut)return ut;
- if(g.M.rule==='ignore'&&!g.rört){ut.nära=Math.min(8,g.no);g.no-=ut.nära}if(g.int>0&&g.no>0){ut.int=Math.min(g.int,g.no);g.no-=ut.int;g.int--}
- g.disc.push(...g.hand);g.hand=[];if(g.no<=0){g.slut=1;return ut}
- const d=ut.drag=avsikt(g);g.skydd=0;if(d.tot){const t=Math.max(0,d.tot-g.skin);ut.tog=t;g.pat=Math.max(0,g.pat-t)}if(d.g)g.skydd=d.g;if(d.tm)g.temper+=d.tm;if(d.q)g.disc.push({id:'question',u:'q'+g.round});if(d.d)g.färre=d.d;
- if(g.fear)g.fear--;g.dblDrag=0;g.nr++;if(g.pat<=0){g.slut=-1;return ut}runda(g);return ut}
+function avsikt(g){const d=g.M.m[g.nr%g.M.m.length],ut={...d,x:d.x||1};if(d.h){let h=d.h+g.temper+g.steg+(g.hum==='arg'?Math.ceil(ARG/ut.x):0)+(g.M.rule==='eko'?Math.floor(g.tagit/6):0);if(g.fear)h=Math.ceil(h/2);if(g.dblDrag)h*=2;ut.h=h;ut.tot=h*ut.x}return ut}
+// Vad nästa drag kostar dig, när skyddet och den som står bredvid har tagit sitt
+const förlust=g=>Math.max(0,(avsikt(g).tot||0)-g.skin-(g.med?g.med.hp:0));
+function klar(g){const ut={int:0,nära:0,drag:null,tog:0,varje:[]};if(g.slut)return ut;
+ if(g.M.rule==='ignore'&&!g.rört){ut.nära=Math.min(8,g.no);g.no-=ut.nära}if(g.int>0&&g.no>0){ut.int=Math.min(g.int,g.no);g.no-=ut.int;if(!g.bord.some(c=>kort(c.id).keep))g.int--}
+ g.disc.push(...g.lagda,...g.hand);g.hand=[];g.lagda=[];if(g.no<=0){g.slut=1;return ut}
+ const d=ut.drag=avsikt(g);g.skydd=0;if(d.tot){let t=Math.max(0,d.tot-g.skin);if(t&&g.med){const a=Math.min(t,g.med.hp);ut.medtog=a;t-=a;g.med.hp-=a;if(!g.med.hp){ut.hem=g.med.c.id;g.borta.push(g.med.c);g.med=null}}ut.tog=t;g.pat=Math.max(0,g.pat-t);if(t>=ONT&&g.känslor&&g.hum!=='sårad')g.hum=ut.hum='sårad'}if(d.g)g.skydd=d.g;if(d.tm)g.temper+=d.tm;if(d.q)g.disc.push({id:'question',u:'q'+g.round});if(d.d)g.färre=d.d;
+ if(g.fear)g.fear--;g.dblDrag=0;g.nr++;if(g.pat<=0){g.slut=-1;return ut}ut.varje=runda(g);return ut}
 // --- Efter matchen
 const PRYL=26;
-function efter(s,g){const k=g.who,L=s.land[k],ut={vann:g.slut>0};s.money+=g.m;if(g.slut>0){s.pat=g.pat;s.vunna++;if(L){L.steg++;L.arg=g.M.rule==='grudge'?Math.min(4,Math.floor(g.temper/2)):0;if(g.sort==='threat'){L.hot=1;s.ally++;ut.ally=1}if(g.sort==='deal'){s.money-=MOT[k].pris;ut.pris=MOT[k].pris}if(L.steg>=MOT[k].no.length){L.own=1;ut.land=k;for(const l in s.leks)s.leks[l].push(MOT[k].card);ut.kort=MOT[k].card}else ut.halv=1}else{s.money+=12;ut.m=12;ut.hem=1;s.stopp=k;const A=[];for(const l in s.leks)s.leks[l].forEach((id,i)=>{if(!id.endsWith('+')&&!A.some(a=>a.id===id&&a.l===l))A.push({l,i,id})});ut.bättre=blanda(s,A).slice(0,3)}
-  const P=Object.keys(KORT).filter(x=>KORT[x].s===g.sort&&KORT[x].r),val=[];while(val.length<3){const z=rnd(s)<.24+s.week*.02?2:1,q=blanda(s,P.filter(x=>KORT[x].r===z&&!val.includes(x)))[0];if(q)val.push(q)}ut.val=val}
+function efter(s,g){const k=g.who,L=s.land[k],ut={vann:g.slut>0};s.money+=g.m;
+ // Valde man som han gjorde kommer hans kort bland belöningarna, utan förklaring
+ if(s.val){const{ev,i}=s.val;if(i===ev.han){s.lika++;if(g.slut>0&&ev.kort)ut.hans=ev.kort}s.val=null}if(g.slut>0){s.pat=g.pat;s.vunna++;if(L){L.steg++;L.arg=g.M.rule==='grudge'?Math.min(4,Math.floor(g.temper/2)):0;if(g.sort==='threat'){L.hot=1;s.ally++;ut.ally=1}if(g.sort==='deal'){s.money-=MOT[k].pris;ut.pris=MOT[k].pris}if(L.steg>=MOT[k].no.length){L.own=1;ut.land=k;for(const l in s.leks)s.leks[l].push(MOT[k].card);ut.kort=MOT[k].card}else ut.halv=1}else{s.money+=12;ut.m=12;ut.hem=1;s.stopp=k;const A=[];for(const l in s.leks)s.leks[l].forEach((id,i)=>{if(!id.includes('+')&&!A.some(a=>a.id===id&&a.l===l))A.push({l,i,id})});ut.bättre=blanda(s,A).slice(0,3)}
+  // Tre nya kort. Har en ny sort öppnat ligger den överst första gången
+  const P=Object.keys(KORT).filter(x=>{const q=KORT[x],y=typ(q);return q.r&&(q.s===g.sort||q.s==='all')&&(!y||s.week>=FRÅN[y])}),val=[],ny=['kedja','stay','med'].find(y=>!s.mött[y]&&P.some(x=>typ(KORT[x])===y));if(ny&&L){s.mött[ny]=1;ut.ny=ny;val.push(blanda(s,P.filter(x=>typ(KORT[x])===ny))[0])}
+  while(val.length<3){const z=rnd(s)<.24+s.week*.02?2:1,q=blanda(s,P.filter(x=>KORT[x].r===z&&!val.includes(x)&&!((KORT[x].stay||KORT[x].vem)&&s.leks[g.sort].some(y=>bas(y)===x))))[0];if(q)val.push(q)}if(ut.hans&&L)val.splice(1,1,ut.hans);ut.val=val}
  else{s.förl++;s.pat=14;s.money-=8;ut.m=-8;if(L){L.mad=1;s.ally++;ut.ally=1}}return ut}
-const fåKort=(s,sort,id)=>{if(id)s.leks[sort].push(id)},golf=s=>{const f=s.pat;s.pat=Math.min(MAX,s.pat+24);return s.pat-f},starkare=(s,sort,i)=>{const L=s.leks[sort];if(!L[i].endsWith('+'))L[i]+='+'},vila=s=>{s.pat=Math.min(MAX,s.pat+PRYL)};
+// Ett nytt kort hamnar i leken man just använde. Hans kort hamnar där det hör hemma
+const fåKort=(s,sort,id)=>{if(!id)return;if(KORT[id].ev)hanskort(s,id);else s.leks[sort].push(id)},MINST=6,taBort=(s,sort,id)=>{const L=s.leks[sort],i=L.indexOf(id);if(i>=0&&L.length>MINST)L.splice(i,1)},golf=s=>{const f=s.pat;s.pat=Math.min(MAX,s.pat+24);return s.pat-f},starkare=(s,sort,i,v='a')=>{const L=s.leks[sort];if(!L[i].includes('+'))L[i]+='+'+v},vila=s=>{s.pat=Math.min(MAX,s.pat+PRYL)};
 // Hans kort läggs i den lek det hör till. De som hör till alla lekar läggs i alla
 const hanskort=(s,id)=>{for(const l in s.leks)if(KORT[id].s===l||KORT[id].s==='all')s.leks[l].push(id)};
-function fredag(s){const ut={},h=hemma(s),H=MOT[h].hot,W=veckan(s);ut.hem=W.hem;ut.tyst=W.tyst;if(s.val){const{ev,i}=s.val;ut.val=s.val;if(i===ev.han){s.lika++;ut.lika=1;if(ev.kort){hanskort(s,ev.kort);ut.hans=ev.kort}}}s.val=null;if(s.stopp!==h){if(H.pat)s.pat=Math.max(5,s.pat-H.pat);if(H.m)s.money-=H.m;ut.hot=h}s.stopp=null;s.money+=TAL.lön;s.money-=drift(s);ut.drift=drift(s);if(s.money<0){const a=ägda(s);if(a.length){const k=a[a.length-1];s.land[k].own=0;s.land[k].steg=MOT[k].no.length-1;for(const l in s.leks){const i=s.leks[l].indexOf(MOT[k].card);if(i>=0)s.leks[l].splice(i,1)}ut.fri=k}s.money=0}s.week++;if(s.week>VECKOR||ägda(s).length===Object.keys(s.land).length)s.slut=1;return ut}
-const API={TAL,planera,veckan,hanskort,HEMMA,bas,PÅSE,KORT,START,MOT,SORT,MAX,VECKOR,PRYL,kort,nytt,hemma,ägda,drift,nejet,pris,start,spela,varför,kost,värde,slag,avsikt,klar,efter,fåKort,starkare,vila,golf,fredag,rnd,kopia,prova,nyhet};
+function fredag(s){const ut={},h=hemma(s),H=MOT[h].hot,W=veckan(s);ut.hem=W.hem;ut.tyst=W.tyst;if(s.stopp!==h){if(H.pat)s.pat=Math.max(5,s.pat-H.pat);if(H.m)s.money-=H.m;ut.hot=h}s.stopp=null;s.money+=TAL.lön;s.money-=drift(s);ut.drift=drift(s);if(s.money<0){const a=ägda(s);if(a.length){const k=a[a.length-1];s.land[k].own=0;s.land[k].steg=MOT[k].no.length-1;for(const l in s.leks){const i=s.leks[l].indexOf(MOT[k].card);if(i>=0)s.leks[l].splice(i,1)}ut.fri=k}s.money=0}s.week++;if(s.week>VECKOR||ägda(s).length===Object.keys(s.land).length)s.slut=1;return ut}
+const API={typ,FRÅN,är,gäller,form,skyddar,intr,förlust,taBort,MINST,ARG,GLAD,SÅRAD,ONT,ANDRA,jobb,TAL,planera,veckan,hanskort,HEMMA,bas,PÅSE,KORT,START,MOT,SORT,MAX,VECKOR,PRYL,kort,nytt,hemma,ägda,drift,nejet,pris,start,spela,varför,kost,värde,slag,avsikt,klar,efter,fåKort,starkare,vila,golf,fredag,rnd,kopia,prova,nyhet};
 if(typeof module!=='undefined'&&module.exports)module.exports=API;else ut.MATCH=API})(typeof window!=='undefined'?window:globalThis);
