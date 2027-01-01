@@ -218,3 +218,16 @@ Senare svar (formulär):
 - **Datumen styr:** ett steg kommer som tidigast veckan före det verkliga datumet. Det kan bli försenat, och du kan hjälpa eller stoppa det.
 - **Det som är påhittat är märkt:** Le Pen som president, och länder som dras till Ryssland eller Kina ("In your world").
 - **Undvikt:** planerna upprepar aldrig en händelse som redan är ett kort, så att de inte säger emot dina val.
+
+## Humör, riksrätt, inlägg och karta (byggt efter analysen av tusentals simulerade spel)
+
+Analysen visade att folkets stöd nästan aldrig rörde sig, att regelbrott sällan kostade något, att samma inlägg alltid var bäst och att lapparna på kartan krockade.
+
+- **Folkets humör:** varannan eller var tredje vecka vill väljarna något nytt (bråk, lugn, höra om dig, att du vinner, lägre priser, besked om ryktet, eller bara jubla). Det sägs rent ut på kartan, i telefonen och under ögat. Får de det stiger stödet, annars sjunker det. I veckor med verkliga dödsfall är humöret tyst och räknas inte.
+- **Riksrätt i tre steg:** utredning, omröstning i huset, omröstning i senaten. Man ser alltid hur många av 100 senatorer som skulle rösta mot dig, och att det krävs 67. Nya regelbrott och låg makt ökar antalet. Lunch med senatorer, att svara på frågor och att sköta sig minskar det. Om kongressen slutar fungera läggs utredningen ner (den mörka vägen).
+- **Senatskortet är sitt eget sista varsel:** ingen kan avsättas i senaten utan att ha fått det kortet först.
+- **Inlägget är ett val:** samma sorts inlägg som nyligen ger hälften, sedan en fjärdedel, sedan inget. Kostnaden är kvar. Alla sorter har ett pris.
+- **Kartan:** högst en handskriven lapp per land (4 på telefon, 6 på bred skärm), den viktigaste vinner. En lapp som skulle hamna på ett namn göms tills man zoomar in. Skylten om händelser hemma står ute på havet.
+- **Verkligheten:** korten är påhittade och märkta så. Noten berättar att det lades fram artiklar om riksrätt tre gånger under 2017, och att huset den 6 december 2017 röstade 364 mot 58 för att lägga Al Greens artiklar åt sidan.
+
+Sparat till senare, ihop med år 2018: en vändpunkt i mitten av året, långsammare glömska, en liten följd av varje steg i ledarnas planer, egna kort för de elva länder som saknar, och fler rum i Vita huset.

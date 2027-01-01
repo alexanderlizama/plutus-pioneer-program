@@ -100,3 +100,19 @@ Källorna är lästa som sökträffar och sammanfattningar, inte i sin helhet. A
 ## Tillägg: dolda värden
 
 Efter det första spelet på en riktig telefon doldes Power, Base och Ego. De syns nu i kartan, i bilderna under ögat och i ansiktena på valen. Det gör spelet svårare att läsa av, så ett sista varsel kommer alltid före ett slut.
+
+## Tillägg: vad simuleringarna lärde oss
+
+Mätt på 1 500 simulerade spel före och efter, med samma sorts spelare:
+
+| | Före | Efter |
+|---|---|---|
+| Väljarnas bild byts per spel | 4,7–4,9 gånger | 8,5 gånger |
+| Veckor med något värde i fara | 3 % | 8 % |
+| Klarar hela året | 98,7 % | 94 % |
+| Riksrättsutredning | fanns inte | 53 % av spelen |
+| Huset röstar | 23–45 % | 17 % |
+| Senaten röstar | fanns inte | 6 % |
+| Krockande texter på kartan, vecka 39 | 8–9 | 0 |
+
+Den som struntar i riksrätten når senaten i 15 % av spelen och avsätts i 2 %. Den som försöker rädda sig når dit i 2,5 %, och avsätts nästan aldrig.
