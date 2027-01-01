@@ -162,3 +162,14 @@ Senare svar (formulär):
 - Skrivbordet har en lampa uppe till vänster. Alla skuggor där faller nedåt höger.
 - Allt är papper: kartan har vikningar och affischerna har korn. Bara toningar, inga tunga filter, så att det går mjukt på mobilen.
 - Allvarliga kort är svartvita. Bara ljusens lågor har färg.
+
+## Tecknad stil: ljust blir mörkt (ersätter skrivbordets och papperets utseende)
+
+- **Riktning:** cel-shading och serietidning. Känslan är Wind Waker i början och Hades mot slutet, men allt är eget ritat. Inget är kopierat från spelen.
+- **Ljuset följer makten:** guldsteg 0 är klar himmel, runda moln och blått hav. Steg 1 är solnedgång, steg 2 lila skymning, steg 3 svart, eldrött och guld. Kvällshändelser är ljusa i steg 0.
+- **Skuggor:** två toner med skarp gräns, aldrig mjuka toningar. Svart kontur runt allt.
+- **Figurer:** hela kroppar, långa och kantiga, med tung svart skugga och en färgad ljuskant bakifrån. Kantens färg följer guldsteget.
+- **Menyer:** platsen fyller skärmen och personen står stor i bild. Texten ligger direkt i skuggan, utan ramar. Valen är enfärgade band, och färgen visar vad de mest påverkar.
+- **Seriegrepp:** bara vind- och fartlinjer. Inga ljudord, pratbubblor eller rasterprickar.
+- **Oförändrat:** allvarliga kort är grå och stilla, utan vind, moln eller guld.
+- **Läsbarhet:** vanlig text ska ha minst 4,5 i kontrast mot det som faktiskt ligger bakom.
