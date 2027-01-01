@@ -126,18 +126,40 @@ Ett kort som inte ändrar kartan, kortleken eller en fiende får inte vara med. 
 3. **Mätning.** Tusentals simulerade spel visar om alla fyra vägar går att vinna, och om något kort alltid är bäst.
 4. **Hela 2017 flyttas över**, och det gamla tas bort.
 
+## Tillägg: spänning (beslutat och byggt)
+
+Mätningen av den första provversionen visade att spelet stannade av halvvägs, att det sällan var farligt och att man aldrig kunde satsa mer. Därför har tre regler tillkommit.
+
+- **Double down.** En gång i veckan kan du höja insatsen på ett land. Effekten blir dubbel, men misslyckas det går landet med i alliansen. Du ser bara ledarens min: nervös, lugn eller arg. Nervösa är lätta att skrämma. Lugna är lätta att köpa och bli vän med.
+- **Stora möten vecka 4, 8 och 12.** De syns två veckor i förväg, och du kan börja förbereda dig direkt. Varje möte har en egen regel under sin vecka. Vinner du får du pengar, högre inkomst och ett starkare kort. Det finns två möten för varje tillfälle, och spelet väljer ett.
+- **Ledare med egna vanor.** Fem vanor, två länder har varje.
+
+| Vana | Vad den gör | Länder |
+|---|---|---|
+| One thing at a time | Bara ett kort i veckan fungerar | Grönland, Sverige |
+| Never forgets | Hot och övertramp gör allt två steg dyrare | Kanada, Mexiko |
+| Wants what walks away | Kommer närmare om du ignorerar dem | Venezuela, Panama |
+| Likes to be seen | Vänskap ger mer, men de backar om du glömmer dem | Storbritannien, Frankrike |
+| Every gift counts | Pengar ger också vänskap, och tvärtom | Saudiarabien, Ungern |
+
+- **Farligare mot slutet.** Från vecka 9 slår hemmafronten hårdare och senatorerna lugnar sig inte om du har brutit mot regler. Har sex länder gått ihop två fredagar i rad är spelet slut.
+- **Alltid en varning.** Ingen kan förlora utan att varningen har synts en hel vecka. Det testas i 12 000 slarviga spel med `node kort/varning.js`.
+
+Inte valt nu: kort som bygger på varandra. Inget kort blir starkare av ett annat, så det är fortfarande den största skillnaden mot Slay the Spire.
+
 ## Provversionen: vad mätningen säger hittills
 
-500 simulerade spel för varje spelstil. En enkel datorspelare följer en enda väg, så en människa bör klara sig bättre.
+500 simulerade spel för varje spelstil. En enkel datorspelare följer en enda väg. Den kan se minerna men planerar inte framåt.
 
-| Väg | Vinner inom tolv veckor | Länder i snitt |
-|---|---|---|
-| The Empire | 24 % | 3,6 |
-| The Brand | 35 % | 2,5 |
-| The Nobel | 21 % | 3,1 |
-| King for Life | 5 %, och 18 % blir avsatta | 1,8 |
-| Bara skrämma | 1 % | 1,5 |
+| Väg | Vinner | Förlorar före vecka 12 | Vann förut |
+|---|---|---|---|
+| The Brand | 50 % | 13 % | 35 % |
+| The Empire | 35 % | 28 % | 24 % |
+| The Nobel | 31 % | 10 % | 21 % |
+| King for Life | 7 % | 36 % | 5 % |
+| Bara skrämma | 5 % | 51 % | 1 % |
 
-- **Att bara skrämma räcker inte.** Alliansen växer till nästan fem länder och befriar dem.
-- **King for Life är svårast.** Om den är för svår avgör vi när du har spelat.
-- **Svaga kort:** datorspelaren använder nästan aldrig A Hotel on Top, A Nicer Judge och Split the Map. De kan behöva ändras.
+- **Spelet stannar fortfarande av för den som vill ta många länder:** 4,3 länder vecka 6 och 3,5 i slutet.
+- **Mötena är svåra för den som bara tänker på länder:** var tredje till var femte klaras. Den som skaffar vänner klarar fyra av fem.
+- **King for Life är svårast.** En tredjedel blir avsatta eller förlorar på annat sätt.
+- **Split the Map** används aldrig av datorspelaren.

@@ -248,3 +248,6 @@ Sparat till senare, ihop med år 2018: en vändpunkt i mitten av året, långsam
 - **Han skriver ibland själv** klockan tre på natten när egot är sårat. Det syns i förväg.
 - **Stödet kommer i stället** från det du gör på kartan, från massmöten med löften och från presskonferensen.
 - **Provversionen är byggd** som en egen fil, `prototype/kort.html`. Källan ligger i `prototype/kort/` och byggs med `python3 kort/build.py`. Reglerna testas med `node kort/test.js`.
+- **Tre regler för mer spänning är byggda:** double down, stora möten vecka 4, 8 och 12, och ledare med egna vanor. Minen i ansiktet visar chansen, aldrig en siffra.
+- **Farligare mot slutet,** men aldrig en förlust utan en varning veckan före.
+- **Inte valt:** kort som bygger på varandra.
