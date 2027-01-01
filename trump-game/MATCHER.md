@@ -71,22 +71,127 @@ Ett spel är tolv veckor.
 
 | Man väljer | Vad det är | Kostar | Ger |
 |---|---|---|---|
-| **The Deal** | Förhandling med ett land. Långsam, den byggs upp | Landets pris när de säger ja, $11B till $16B | Ett av tre nya kort till den leken |
+| **The Deal** | Förhandling med ett land. Långsam, den byggs upp | Landets pris om man köper, $11B till $16B. Gratis om man blir vänner | Landet eller en vän, och ett av tre nya kort till den leken |
 | **The Threat** | Attack på ett land. Hård direkt, men de blir argare | Gratis, men alla andra länders Nej blir 2 högre | Ett av tre nya kort till den leken |
-| **The Show** | Hemma mot pressen, domstolarna, kongressen, FBI, hans egna eller Nordkorea | Veckan | Hotet försvinner, $12B, 26 tålamod, och ett av dina kort blir starkare på ett av två sätt |
+| **The Show** | Hemma mot pressen, domstolarna, kongressen, FBI, hans egna eller Nordkorea | Veckan | Hotet försvinner, $12B, 26 tålamod, och ett av dina kort blir starkare på ett av två sätt. Eller makt, se *Tre sätt att vinna* |
+| **Putin eller Xi** | En match mot en rival, med vilken lek man vill | Veckan | Han vänder om eller släpper ett land, och ett av tre nya kort |
 | **Golf** | Hoppa över veckan | Det som händer hemma händer | 24 tålamod |
 
 - **Små länder tar en match, stora tar två.** När man tar ett land får man dess kort i alla tre lekar.
-- **Varje land kostar $3B i veckan** att äga, och allas Nej blir högre ju fler länder man har **(mitt förslag)**.
+- **Ett köpt land kostar $3B i veckan** att äga, ett som man har hotat till sig $4B, och allas Nej blir högre ju fler länder man har **(mitt förslag)**.
 - **Skicka pengar först (mitt förslag):** varje $8B gör deras Nej 12 lägre innan matchen börjar, högst tre gånger.
 - **Förlorar man** kostar det $8B, tålamodet hamnar på 14, och de andra länderna hjälper varandra.
 - **Struntar man i hemmaplan** händer det som stod där, till exempel 10 tålamod eller $6B.
 - **Ta bort ett kort.** I stället för ett nytt kort kan man ta bort ett gammalt. En lek har alltid minst sex kort **(mitt förslag)**.
 - **Kan man inte betala** för sina länder blir det senaste fritt igen.
 
+## Greatness och tornet
+
+Man vinner Greatness, och Trump Tower växer. Siffran syns alltid bredvid pengarna. Den betalar man aldrig med.
+
+| Det här ger Greatness | Hur mycket |
+|---|---|
+| Ta ett land | 8 |
+| Få en vän | 6 |
+| Slå Putin eller Xi | 6 |
+| Vinna vilken match som helst, också hemma | 3 |
+| Vinna stort: på tre rundor, eller med minst 32 tålamod kvar | 3 till |
+| Förlora en match | 3 mindre |
+
+- **En ny våning vid 8, 20, 36, 54, 75 och 100.** Den man har nått försvinner aldrig, även om man förlorar sedan.
+- **På varje våning väljer man ett av tre kort.** Det är ett av varje sort: ett stort, ett litet och en regel **(att det är ett av varje är mitt förslag)**.
+- **Korten fungerar i alla tre lekarna.** Regeln tar ingen plats i leken, den gäller bara.
+- **Tornet kan man titta på när man vill** genom att trycka på raden med de tre vägarna. Där står alla våningar, hur långt det är till nästa, och hur långt man har kommit på varje väg.
+
+Siffrorna är **mitt förslag**.
+
+<!-- torn -->
+
+| Kort | Sort | Energi | Vad det gör | Starkare: välj mellan |
+|---|---|---|---|---|
+| *The Helicopter Is Too Loud* | Stort, en gång per match | 1 | deras nästa drag blir inte av, en gång per match | 0 energi, deras nästa drag blir inte av, en gång per match **eller** deras nästa drag blir inte av, skydd 8, en gång per match |
+| *Start Over* | Stort, en gång per match | 0 | släng handen och ta 5 nya kort, energi +1, en gång per match | släng handen och ta 7 nya kort, energi +1, en gång per match **eller** släng handen och ta 5 nya kort, energi +2, en gång per match |
+| *A Statue of You* | Stort, en gång per match | 2 | varje runda: −5 på deras Nej, skydd 3 | varje runda: −7 på deras Nej, skydd 5 **eller** 1 energi, varje runda: −5 på deras Nej, skydd 3 |
+| *Your Face on a Mountain* | Stort, en gång per match | 2 | −20 på deras Nej, skrämmer: halva deras drag, en gång per match | −28 på deras Nej, skrämmer: halva deras drag, en gång per match **eller** 1 energi, −16 på deras Nej, skrämmer: halva deras drag, en gång per match |
+| *A Letter From the Doctor* | Stort, en gång per match | 1 | 14 tålamod tillbaka, en gång per match | 20 tålamod tillbaka, en gång per match **eller** 14 tålamod tillbaka, dra 2 kort, en gång per match |
+| *Count Again* | Stort, en gång per match | 1 | deras Nej delas med 3, en gång per match | 0 energi, deras Nej delas med 3, en gång per match **eller** deras Nej delas med 3, skydd 10, en gång per match |
+| *A Song About You* | Stort, en gång per match | 1 | −5 för varje kort den här rundan, gör honom glad, en gång per match | −6 för varje kort den här rundan, gör honom glad, en gång per match **eller** −5 för varje kort den här rundan, dra 2 kort, gör honom glad, en gång per match |
+| *Two Scoops* | Litet, kostar ingen energi | 0 | skydd 3, dra 2 kort | skydd 5, dra 3 kort **eller** −4 på deras Nej, skydd 3, dra 2 kort |
+| *A Button on the Desk* | Litet, kostar ingen energi | 0 | skydd 2, energi +1 | skydd 3, energi +2 **eller** dra 1 kort, energi +1 |
+| *A Very Long Tie* | Litet, kostar ingen energi | 0 | skydd 4, dra 1 kort | skydd 6, dra 2 kort **eller** skydd 4, ilska −1, dra 1 kort |
+| *Ketchup* | Litet, kostar ingen energi | 0 | −4 på deras Nej, dra 1 kort | −6 på deras Nej, dra 1 kort **eller** −4 på deras Nej, skydd 3, dra 1 kort |
+| *Hair Spray* | Litet, kostar ingen energi | 0 | skydd 7 | skydd 11 **eller** −3 på deras Nej, skydd 7 |
+| *Thumbs Up* | Litet, kostar ingen energi | 0 | intresse +2, gör honom glad | intresse +4, gör honom glad **eller** intresse +2, dra 1 kort, gör honom glad |
+| *A Higher Chair* | Litet, kostar ingen energi | 0 | skydd 4, ilska −2 | skydd 6, ilska −2 **eller** skydd 4, ilska −2, dra 1 kort |
+| *The Lobby* | Regel, gäller hela spelet |  | skydd 8 i första rundan av varje match |  |
+| *The Gold Elevator* | Regel, gäller hela spelet |  | 2 energi mer i första rundan av varje match |  |
+| *The Penthouse* | Regel, gäller hela spelet |  | 1 kort mer varje runda |  |
+| *The Boardroom* | Regel, gäller hela spelet |  | det första kortet varje runda kostar ingen energi |  |
+| *The Restaurant* | Regel, gäller hela spelet |  | 4 tålamod varje fredag |  |
+| *The Gift Shop* | Regel, gäller hela spelet |  | $3B varje fredag |  |
+| *Sixty Screens* | Regel, gäller hela spelet |  | 1 kort mer att välja mellan efter varje vinst |  |
+| *Golf on the Top Floor* | Regel, gäller hela spelet |  | golf ger 12 tålamod mer |  |
+
+<!-- slut -->
+
+## Länderna och vägen dit
+
+- **Man väljer sin egen väg.** Från början är Kanada, Mexiko och Panama öppna. Tar man ett land, eller blir vän med det, öppnas grannarna. Ett spel räcker aldrig till alla åtta.
+- **Europa är en egen sida av kartan.** Man byter med knappen *Europe*. En röd prick betyder att något händer på andra sidan.
+- **När ett land säger ja till The Deal väljer man.** *Buy it*: landet blir ditt, det kostar pengar nu och varje vecka. *Be friends*: gratis, man får $1B i veckan, och ingen annan kan ta det.
+- **Hotar man en vän** är den inte längre en vän, och alla ser det.
+- **Frankrike** har den president som landet hade då: Hollande till den 14 maj, sedan Macron.
+- Att Frankrike är granne med Mexiko och Panama är **mitt förslag**: det ska finnas en väg till Europa från söder också.
+
+<!-- länder -->
+
+| Land | Matcher | Nej | Grannar | Kortet man får |
+|---|---|---|---|---|
+| Panama | 1 | 64 | Mexico, France | *The Canal*: energi +1, $2B, en gång per match |
+| Greenland | 1 | 72 | Canada, Britain, Sweden | *Look How Big*: −11 på deras Nej, skrämmer: halva deras drag, gör honom glad |
+| Mexico | 2 | 66 och 86 | Panama, France | *They Will Pay*: −5 på deras Nej, $3B, gör honom glad, en gång per match |
+| Canada | 2 | 64 och 84 | Greenland, Britain | *Sorry*: skydd 5, ilska −3, gör honom glad, en gång per match |
+| Britain | 2 | 62 och 82 | Canada, Greenland, France | *A Cup of Tea*: skydd 7, ilska −1 |
+| France | 2 | 64 och 86 | Mexico, Panama, Britain, Germany | *A Long Lunch*: intresse +5, skydd 5, gör honom glad |
+| Germany | 2 | 66 och 88 | France, Sweden | *The Manual*: skydd 3, dra 3 kort |
+| Sweden | 1 | 70 | Germany, Greenland | *A Flat Package*: −5 på deras Nej, dra 1 kort |
+
+<!-- slut -->
+
+## Putin och Xi
+
+- **Man ser vart de är på väg.** På kartan står det till exempel *Putin: 2 weeks* vid landet han vill ha. Xi börjar vecka 3 och Putin vecka 4, och varje land tar dem fyra veckor **(tiderna är mitt förslag)**.
+- **De tar aldrig ett land som är ditt eller din vän.** Men ett land som de har kan man inte ta förrän man har slagit dem.
+- **Man kan möta dem i en match,** med vilken lek man vill. Vinner man vänder han om. Har han redan ett land släpper han det i stället.
+- **De ringer och erbjuder affärer.** Säger man ja får han landet samma dag, och man får pengar, hjälp eller lugn. Säger man nej fortsätter han ändå. Det ringer tre gånger per spel, och i slumpade veckor **(mitt förslag)**.
+
+| Han erbjuder | Vad man får |
+|---|---|
+| Pengar | $20B |
+| Hjälp | Ett annat lands Nej blir 30 lägre |
+| Lugn | Inget bråk hemma i tre veckor |
+| En golfbana | Allt tålamod tillbaka |
+
+## Tre sätt att vinna
+
+Raden under pengarna visar hela tiden hur långt man har kommit på alla tre. När man vinner kan man sluta där eller spela vidare till vecka tolv, och man kan vinna på flera sätt.
+
+| Väg | Man vinner när |
+|---|---|
+| **The Empire** | Man har fyra länder. Med Amerika är det fem av nio på kartan |
+| **The Nobel** | Man har fem vänner och inte har hotat någon på sex veckor |
+| **King for Life** | Pressen, domstolarna, kongressen och FBI har förlorat all makt, två bitar var |
+
+- **Makt tar man efter en vinst hemma.** I stället för ett starkare kort och vila betalar man $20B och tar en bit. Har man tagit båda kan de inte göra något mot en längre.
+- **Man väljer själv vem man går efter.** Under veckans motståndare finns *Go after somebody else*.
+- **Varje bit gör alla hemma 3 svårare.**
+- **Varje vän gör att de andra vill ha mer:** deras Nej blir 20 procent högre för varje vän, precis som för varje land.
+
+Siffrorna är **mitt förslag**.
+
 ## Motståndarna
 
-FBI, hans egna i Vita huset och Nordkorea är nya. Reglerna deras är **mitt förslag**.
+Reglerna för ledarna i Europa, Putin, Xi, FBI, Vita huset och Nordkorea är **mitt förslag**.
 
 <!-- motståndare -->
 
@@ -96,6 +201,12 @@ FBI, hans egna i Vita huset och Nordkorea är nya. Reglerna deras är **mitt fö
 | Greenland | 72 | One thing at a time | Only your first two cards against his No count each round. |
 | Mexico | 66 och 86 | Says no before you have finished | Your first card against his No each round only does half. |
 | Canada | 64 och 84 | Never forgets a threat | Threats make him twice as angry, and he is still angry next time. |
+| Britain | 62 och 82 | Strong and stable | No card takes more than 12 off her No. |
+| France | 64 och 86 | Won’t let go of your hand | Each round he holds one of your cards. You can’t play it until you have played two others. |
+| Germany | 66 och 88 | Has read all of it | She starts every round with 6 excuses. They go before her No. |
+| Sweden | 70 | Likes it just right | Your cards can’t take more than 20 off his No in one round. |
+| Putin | 92 | Says that it didn’t happen | When the round is over, he takes back a quarter of what you took off his No. |
+| Xi | 88 | Buys what you play | The first card you play each round is his for the rest of the match. |
 | The press | 74 | They write everything down | From your fourth card each round, every card costs you 1 patience. |
 | The courts | 64 | It has to be legal | You can’t play the same card twice in one round. |
 | Congress | 60 | They want something first | Your first card each round costs 1 more. |
@@ -109,10 +220,10 @@ I Vita huset möter man stabschefen som hade jobbet då: Reince Priebus till den
 
 ## De verkliga händelserna
 
-- **Olika varje gång.** Varje spel drar tolv händelser ur en hög på 41 från 2017, i datumordning. Två spel har i snitt 3,5 gemensamma.
+- **Olika varje gång.** Varje spel drar tolv händelser ur en hög på 41 från 2017, i datumordning. Till det kommer 21 händelser på länderna och hos Putin och Xi. Två spel har i snitt 3,5 gemensamma.
 - **Tre val: klokt, fräckt och galet.** De ligger i slumpad ordning och utan etikett. Under varje val står bara vad det gör med matchen.
 - **Facit avbryter aldrig spelet.** Vad han gjorde på riktigt står i *boken*, med länk till källan. Den ligger i menyn och bredvid golfen på kartan, och fylls på med det du har mött. Den sparas mellan spelen.
-- **På fredagen kommer en tidning om dig.** Förstasidan har en påhittad rubrik om det du just gjorde, och ett foto från matchen. Det finns en rubrik för vart och ett av de 147 valen, och egna för matcherna och golfen.
+- **På fredagen kommer en tidning om dig.** Förstasidan har en påhittad rubrik om det du just gjorde, och ett foto från matchen. Det finns en rubrik för vart och ett av de 186 valen, och egna för matcherna och golfen.
 - **Gör man som han gjorde dyker hans kort upp som belöning**, med guldkant och utan förklaring. Man tar det, eller tar bort ett gammalt kort i stället. Hans kort finns bara där, och det är bara bra.
 - **Gul lapp på ett land** betyder att något har hänt där den veckan. Går man dit får man de tre valen först.
 - **Ett tyst kort per spel.** En händelse där människor dog, olika varje gång. Den har inga skämt, ingen musik och ingen belöning, bara vad som hände och vad han gjorde. Sådana händelser blir aldrig en match.
@@ -143,10 +254,12 @@ Det är **mitt förslag** vilket val som är klokt, fräckt eller galet. Det han
 | 4/3 | A Saturday morning | The FBI | Ask the FBI. You are their boss. | Tell one newspaper, and say that you didn’t | Write that Obama did it | galet |
 | 6/3 | The same order, again | The courts | Put it in a drawer | Sign a shorter one | Sign the same one, in bigger letters | fräckt |
 | 16/3 | The budget | Congress | Take a little from everything | Take it from the other party’s states | Take it from science, clean water and the poor | galet |
+| 17/3 | The photographers want something | Germany (land) | Shake her hand | Look at the photographers | Ask if she has washed them | fräckt |
 | 24/3 | Not enough votes | Congress | Ask the other side what they want | Vote anyway, and lose on television | Take it back, and wait for the old one to explode | galet |
 | 27/3 | Three big jobs | Your own people | Find three people who can do it | Give them to three friends | Give them all to your son-in-law | galet |
 | 30/3 | The prime minister of Denmark | Greenland (land) | Talk about the old islands, and about defense | Ask if they have more islands | Ask what the white one costs | klokt |
 | 31/3 | One more question | The press | Answer, and sign | Sign, and say nothing | Walk out, without signing | galet |
+| 7/4 | A short history lesson | Xi (land) | Listen to all of it | Listen for ten minutes | Ask if there is a film | fräckt |
 | 12/4 | Where are the ships? | North Korea | Say that you’ll wait and see | Say that an armada is on its way | Say that the armada is there, but you can’t see it | fräckt |
 | 20/4 | A problem with the milk | Canada (land) | Ask a farmer how it works | Say that it is a disgrace | Send a cow to the prime minister | fräckt |
 | 24/4 | All those trees | Canada (land) | Send somebody who knows about wood | Put a tariff on the wood | Ask if the trees can be yours | fräckt |
@@ -156,13 +269,19 @@ Det är **mitt förslag** vilket val som är klokt, fräckt eller galet. Det han
 | 9/5 | The man who asks questions | The FBI | Let him finish | Ask him to come home, and fire him in your office | Fire him while he is in Los Angeles | galet |
 | 12/5 | What did you say to him? | The FBI | Say nothing | Write that there may be tapes | Record everybody from now on | fräckt |
 | 18/5 | The new man | The FBI | Say that he can ask you anything | Write that it is a witch hunt | Send him a broom | fräckt |
+| 25/5 | He doesn’t let go | France (land) | Let go, and smile | Hold on until your hand turns white | Pull him over the table | fräckt |
+| 30/5 | All those cars | Germany (land) | Ask why people buy them | Write that this will change | Forbid the letters B, M and W | fräckt |
 | 31/5 | Half a word | The press | Take it away at once | Say that it was the phone | Go to sleep, and say later that it means something | galet |
 | 8/6 | He is on television | The FBI | Don’t write anything all day | Write one thing for each lie | Go there, and sit in the first row | klokt |
+| 11/6 | Tea with a queen | Britain (land) | Wait until they like you more | Ask the prime minister to fix it | Ask for a bigger carriage | klokt |
 | 12/6 | The first big meeting | Your own people | Ask them how the work is going | Let everybody say something nice about you | Let them say it again, but louder | fräckt |
 | 19/6 | The president of Panama | Panama (land) | Ask him how the children are | Say that you did a good job building it | Ask if he has kept the receipt | fräckt |
 | 1/7 | Canada turns 150 | Canada (land) | Write something kind | Remind him about the milk | Ask if they would rather be you | klokt |
 | 7/7 | The chair beside you | Mexico (land) | Say that you are good friends | Say “absolutely” | Ask him for his wallet | fräckt |
 | 8/7 | Your son met somebody | The FBI | Tell them everything at once | Say that it was mostly about adoption | Say that you have never met your son | fräckt |
+| 8/7 | She needs somebody to sell to | Britain (land) | Ask to see the list | Say that it will be very, very big, and very, very quick | Ask if London comes with it | fräckt |
+| 9/7 | You have had an idea together | Putin (land) | Ask your own people to do it | Ask him to promise not to do it again | Guard them together with him | galet |
+| 10/7 | Somebody has to sit there | Germany (land) | Ask one of your ministers to sit there | Ask your daughter to sit there | Hang your tie on it | fräckt |
 | 19/7 | The attorney general | Your own people | Talk to him about it | Tell a newspaper that you shouldn’t have chosen him | Put his job in the newspaper, under “wanted” | fräckt |
 | 21/7 | You need a new voice | Your own people | Hire somebody calm | Hire a man from New York who loves the cameras | Do it yourself, with another name | fräckt |
 | 28/7 | A thumb in the night | Congress | Call the three who said no | Write that they look like fools | Make them vote every hour until somebody falls asleep | fräckt |
@@ -170,10 +289,15 @@ Det är **mitt förslag** vilket val som är klokt, fräckt eller galet. Det han
 | 2/8 | You don’t like this one | Congress | Sign it, with no cameras | Say no, and let them vote again | Ask Russia what it thinks | klokt |
 | 8/8 | Golf, and a question | North Korea | Say that the diplomats are working on it | Say that he should be careful | Promise fire and fury like the world has never seen | galet |
 | 25/8 | A friend in trouble | The courts | Wait until October | Say that he is a good man, and wait | Pardon him now, on a Friday night | galet |
+| 1/9 | They are looking for a pen | Sweden (land) | Ask them what it says | Let your general write them a letter | Buy all the pens in Stockholm | fräckt |
+| 18/9 | Two hours of tanks | France (land) | Thank him for the chair | Tell him that yours will be bigger | Ask if you can borrow the tanks | fräckt |
 | 19/9 | Your first speech at the UN | North Korea | Talk about peace | Say that somebody should behave | Call him Rocket Man, and say that you can destroy his country | galet |
 | 24/9 | The third one | The courts | Let it end | Put North Korea on it, and sign it again | Ban everybody, to be fair | fräckt |
 | 29/9 | A very expensive seat | Your own people | Say that you don’t like it, and let him go | Say that it is a fine plane | Ask if you can borrow it | klokt |
+| 9/11 | Whose fault is it? | Xi (land) | Ask for a fair deal | Ask for the money back | Say that it is America’s own fault | galet |
+| 11/11 | You ask him again | Putin (land) | Believe your own people | Say that he means it | Ask if he can do it again | fräckt |
 | 12/11 | He called you old | North Korea | Let it go | Write that you would never call him short and fat | Run up the stairs of the plane, twice | fräckt |
+| 29/11 | The wrong Theresa | Britain (land) | Call her, and listen | Write that you are doing just fine | Write to all of them | fräckt |
 | 22/12 | Before Christmas | Congress | Read it over Christmas | Sign it now, before the next news | Sign it twice, with a choir | fräckt |
 
 <!-- slut -->
@@ -184,6 +308,10 @@ Det är **mitt förslag** vilket val som är klokt, fräckt eller galet. Det han
 
 | Datum | Nyhet | Vad den gör |
 |---|---|---|
+| 3/2 | The deputy prime minister of Sweden has signed a climate law. In the photo there are only women. People think that it looks like one of your photos, but the other way around. | Sweden’s No is 8 higher this week. |
+| 28/5 | The chancellor of Germany has said that Europe can’t always count on others any more. She said it in a beer tent, so it is serious. | Germany’s No is 12 higher this week. |
+| 2/6 | You have left the climate deal. The president of France says, in English, that he wants to make the planet great again. | France’s No is 10 higher this week. |
+| 9/6 | The prime minister of Britain called an election to get stronger. She got weaker. | Britain’s No is 14 lower this week. |
 | 31/1 | The president of Mexico has cancelled his visit. He still won’t pay for the wall. | Mexico’s No is 10 higher this week. |
 | 13/2 | The prime minister of Canada has visited you. Everybody looked at the handshake. | Canada’s No is 14 lower this week. |
 | 1/6 | You have left the climate deal. The prime minister of Denmark says that it is a sad day for the world. | Greenland’s No is 10 higher this week. |
@@ -287,6 +415,10 @@ Varje lek börjar med åtta kort. *Double Down* och *A Short Memo* finns i alla 
 | *Look How Big* | 1 | −11 på deras Nej, skrämmer: halva deras drag, gör honom glad | −16 på deras Nej, skrämmer: halva deras drag, gör honom glad **eller** −11 på deras Nej, skydd 6, skrämmer: halva deras drag, gör honom glad | Greenland ger det |
 | *They Will Pay* | 0 | −5 på deras Nej, $3B, gör honom glad, en gång per match | −7 på deras Nej, $5B, gör honom glad, en gång per match **eller** −5 på deras Nej, dra 1 kort, $3B, gör honom glad, en gång per match | Mexico ger det |
 | *Sorry* | 0 | skydd 5, ilska −3, gör honom glad, en gång per match | skydd 8, ilska −3, gör honom glad, en gång per match **eller** skydd 5, ilska −3, gör honom glad | Canada ger det |
+| *A Cup of Tea* | 0 | skydd 7, ilska −1 | skydd 11, ilska −1 **eller** skydd 7, ilska −1, dra 1 kort | Britain ger det |
+| *A Long Lunch* | 1 | intresse +5, skydd 5, gör honom glad | intresse +7, skydd 8, gör honom glad **eller** 0 energi, intresse +5, skydd 5, gör honom glad | France ger det |
+| *The Manual* | 1 | skydd 3, dra 3 kort | skydd 5, dra 4 kort **eller** 0 energi, skydd 3, dra 2 kort | Germany ger det |
+| *A Flat Package* | 0 | −5 på deras Nej, dra 1 kort | −7 på deras Nej, dra 1 kort **eller** −5 på deras Nej, dra 2 kort | Sweden ger det |
 
 <!-- slut -->
 
@@ -313,10 +445,12 @@ Varje lek börjar med åtta kort. *Double Down* och *A Short Memo* finns i alla 
 | *Before Breakfast* | The Show | 1 | −3 × 5 på deras Nej, gör honom arg | 4/3 A Saturday morning |
 | *The Same One Again* | The Show | 1 | −5 × 3 på deras Nej | 6/3 The same order, again |
 | *Cut Everything* | The Threat | 2 | −25 på deras Nej, gör honom arg | 16/3 The budget |
+| *You Didn’t Hear* | The Deal | 0 | skydd 9 | 17/3 The photographers want something |
 | *Let It Explode* | The Threat | 1 | −10 på deras Nej, skydd 8 | 24/3 Not enough votes |
 | *Son-in-Law* | The Deal | 0 | intresse +4 | 27/3 Three big jobs |
 | *A Nice Chair* | The Deal | 0 | −7 på deras Nej | 30/3 The prime minister of Denmark |
 | *Leave the Room* | The Deal | 0 | skydd 9 | 31/3 One more question |
+| *Ten Minutes* | The Show | 1 | skydd 6, dra 2 kort | 7/4 A short history lesson |
 | *An Armada* | The Threat | 1 | −16 på deras Nej | 12/4 Where are the ships? |
 | *A Glass of Milk* | The Threat | 1 | −10 på deras Nej, skydd 7, gör honom arg | 20/4 A problem with the milk |
 | *Twenty Percent* | The Threat | 1 | −15 på deras Nej | 24/4 All those trees |
@@ -326,13 +460,19 @@ Varje lek börjar med åtta kort. *Double Down* och *A Short Memo* finns i alla 
 | *You’re Fired* | The Threat | 1 | −17 på deras Nej, gör honom arg | 9/5 The man who asks questions |
 | *Maybe There Are Tapes* | The Threat | 0 | skydd 5, skrämmer: halva deras drag | 12/5 What did you say to him? |
 | *Witch Hunt* | The Show | 1 | −8 på deras Nej, skydd 8, gör honom arg | 18/5 The new man |
+| *White Knuckles* | The Deal | 1 | −7 på deras Nej, skydd 9, gör honom arg | 25/5 He doesn’t let go |
+| *A Massive Deficit* | The Threat | 1 | −14 på deras Nej, gör honom arg | 30/5 All those cars |
 | *Covfefe* | The Show | 0 | dra 3 kort, gör honom glad | 31/5 Half a word |
 | *One Day of Silence* | The Show | 1 | skydd 12, dra 2 kort | 8/6 He is on television |
+| *Another Year* | The Deal | 1 | intresse +3, skydd 10 | 11/6 Tea with a queen |
 | *Around the Table* | The Show | 1 | −3 för varje kort den här rundan, skydd 3 för varje kort, gör honom glad | 12/6 The first big meeting |
 | *A Very Good Job* | The Deal | 0 | intresse +2, skydd 5, gör honom glad | 19/6 The president of Panama |
 | *New Found Friend* | The Deal | 1 | intresse +5, skydd 6, gör honom glad | 1/7 Canada turns 150 |
 | *Absolutely* | The Threat | 0 | −9 på deras Nej | 7/7 The chair beside you |
 | *A Short Statement* | The Deal | 1 | skydd 15 | 8/7 Your son met somebody |
+| *Very, Very Quickly* | The Deal | 0 | −3 × 2 på deras Nej, dra 1 kort, gör honom glad | 8/7 She needs somebody to sell to |
+| *An Impenetrable Unit* | The Deal | 1 | intresse +2, skydd 14, gör honom glad | 9/7 You have had an idea together |
+| *A Very Standard Chair* | The Deal | 0 | intresse +2, dra 1 kort | 10/7 Somebody has to sit there |
 | *I Wouldn’t Have Hired You* | The Threat | 1 | −10 på deras Nej, skrämmer: halva deras drag, gör honom arg | 19/7 The attorney general |
 | *A Kiss From the Stage* | The Show | 0 | dra 2 kort, energi +1, en gång per match | 21/7 You need a new voice |
 | *They Look Like Fools* | The Show | 1 | −8 på deras Nej, skydd 8, gör honom arg | 28/7 A thumb in the night |
@@ -340,37 +480,42 @@ Varje lek börjar med åtta kort. *Double Down* och *A Short Memo* finns i alla 
 | *A Quiet Pen* | The Deal | 0 | intresse +2, skydd 6 | 2/8 You don’t like this one |
 | *Locked and Loaded* | The Threat | 2 | −22 på deras Nej, skydd 8, gör honom arg | 8/8 Golf, and a question |
 | *A Friday Night Pardon* | The Threat | 1 | −10 på deras Nej, ilska −2, gör honom glad | 25/8 A friend in trouble |
+| *A Letter From the General* | The Threat | 1 | −6 på deras Nej, skrämmer: halva deras drag | 1/9 They are looking for a pen |
+| *We Have to Top It* | The Show | 2 | −5 för varje kort den här rundan, skydd 8, gör honom glad | 18/9 Two hours of tanks |
 | *Rocket Man* | The Show | 1 | −14 på deras Nej, gör honom arg | 19/9 Your first speech at the UN |
 | *The Third One* | The Threat | 1 | −11 på deras Nej, skydd 7 | 24/9 The third one |
 | *Somebody Else’s Jet* | The Deal | 0 | dra 2 kort, energi +1, en gång per match | 29/9 A very expensive seat |
+| *Great Credit* | The Deal | 1 | −8 på deras Nej, intresse +4, gör honom glad | 9/11 Whose fault is it? |
+| *He Means It* | The Deal | 1 | intresse +5, ilska −2 | 11/11 You ask him again |
 | *I Would Never Say That* | The Show | 0 | −8 på deras Nej | 12/11 He called you old |
+| *The Wrong Theresa* | The Show | 0 | −5 på deras Nej, dra 1 kort, gör honom arg | 29/11 The wrong Theresa |
 | *The Big Tax Cut* | The Deal | 1 | −10 på deras Nej, $4B, gör honom glad, en gång per match | 22/12 Before Christmas |
 
 <!-- slut -->
 
 ## Mätt i simulerade spel
 
-200 kampanjer på tolv veckor för varje sätt att spela, där datorn räknar ut bra drag:
+266 spel på tolv veckor för varje sätt att spela, där datorn räknar ut bra drag:
 
-| Så spelar man | Länder av 4 | Tar alla fyra | Förlorade matcher | Nio av tio matcher klara på |
-|---|---|---|---|---|
-| Bara köpa | 3,3 | 47 % | 0,0 | 6 rundor |
-| Bara hota | 2,9 | 44 % | 0,6 | 8 rundor |
-| Blandat | 3,1 | 42 % | 0,2 | 7 rundor |
-| Blandat, och hemma när det behövs | 3,4 | 51 % | 0,0 | 7 rundor |
-| Samma, och alltid hans val | 3,4 | 52 % | 0,1 | 7 rundor |
-| Slarvigt, utan att titta på bubblan | 0,6 | 0 % | 2,5 | 6 rundor |
+| Så spelar man | I snitt | Vinner | Förlorade matcher | Våningar | Nio av tio matcher klara på |
+|---|---|---|---|---|---|
+| Bara köpa | 3,2 länder | The Empire 54 % | 0,1 | 5,3 | 6 rundor |
+| Bara hota | 2,4 länder | The Empire 29 % | 0,2 | 4,7 | 7 rundor |
+| Blandat | 2,8 länder | The Empire 57 % | 0,1 | 5,0 | 7 rundor |
+| Blandat, och alltid hans val | 2,9 länder | The Empire 63 % | 0,0 | 5,0 | 7 rundor |
+| Blandat, och ja till alla samtal | 2,8 länder | The Empire 39 % | 0,2 | 4,8 | 7 rundor |
+| Bara vänner | 4,6 vänner | The Nobel 61 % | 0,0 | 4,0 | 6 rundor |
+| Bara makt hemma | 7,3 av 8 bitar | King for Life 49 % | 0,2 | 2,1 | 7 rundor |
+| Slarvigt, utan att titta på bubblan | 1,0 land | 2 % | 3,3 | 1,5 | 6 rundor |
 
-De nya korten gör det lite lättare för den som planerar än i förra versionen, fast ländernas Nej växer snabbare nu. För den slarviga är det lika svårt som förut.
+- **De tre vägarna är ungefär lika svåra** för den som bestämmer sig tidigt. Att bara hota är svårast, för det är dyrt att behålla länder som inte vill.
+- **Att säga ja i telefon** ger mer pengar och färre länder att välja på. Det lönar sig ibland, men inte varje gång.
+- **Putin och Xi är svårast av alla.** En slarvig spelare med en tunn lek slår dem nästan aldrig med The Threat.
 
-- **Alla 49 händelser går att vinna** med vilket som helst av de tre valen. I snitt kostar det kloka valet 11 tålamod, det fräcka 13 och det galna 12.
-- **Att alltid välja som han** ger ungefär lika många länder som att välja själv. Hans kort tar plats i leken, och man vet inte vilket val det är.
-- **Svårast för en slarvig spelare** är att hota Mexiko, och sedan kongressen och FBI.
-
-Den som spelar bra i simuleringen förlorar sällan en enskild match. Om en människa tycker att det är för lätt är det motståndarnas drag som ska bli hårdare, inte deras Nej högre.
+Det här är en dator som räknar. En människa som spelar första gången lär hamna närmare den slarviga. Om det ändå är för lätt är det motståndarnas drag som ska bli hårdare, inte deras Nej högre.
 
 ## Inte med än
 
-- Rådgivarna, stora möten, de fyra segrarna, rivaler som också tar länder och The Real One.
-- Andra länder än de fyra i Nordamerika, och åren efter 2017.
+- Rådgivarna, stora möten, The Brand (den fjärde segern) och The Real One.
+- Asien, Mellanöstern, Sydamerika och Afrika, och åren efter 2017.
 - Sparat spel. Laddar man om sidan börjar det om.

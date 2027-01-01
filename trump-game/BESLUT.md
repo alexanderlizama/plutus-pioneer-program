@@ -293,6 +293,17 @@ Sparat till senare, ihop med år 2018: en vändpunkt i mitten av året, långsam
 - **Starkare kort:** man väljer mellan två versioner.
 - **Nytt kommer in lite i taget.** En match ska fortfarande ta två till tre minuter.
 
+## Greatness, Europa, rivaler och segrar (byggt i matchprototypen)
+
+- **Greatness ger nivåer.** Den kommer av att vinna matcher och av att vinna stort. Att ta ett land ger mest. En nivå man har nått försvinner inte.
+- **Ny nivå:** Trump Tower får en våning till, och man väljer ett av tre kort som fungerar i alla tre lekarna.
+- **Tre sorters tornkort:** stora som spelas en gång per match, små som alltid är bra, och regler som gäller hela spelet.
+- **Europa:** Storbritannien, Frankrike, Tyskland och Sverige.
+- **Man väljer sin egen väg.** Tolv veckor, och när man tar ett land öppnas grannarna. Det finns aldrig tid för allt.
+- **Putin och Xi:** man ser vart de är på väg, kan möta dem i en match, och de ringer och erbjuder affärer. Att de tar länder från dig valdes bort.
+- **Tre sätt att vinna:** The Empire, The Nobel och King for Life. The Brand valdes bort nu. Man ser hela tiden hur långt man har kommit.
+- King for Life skulle enligt ett tidigare beslut lyckas ungefär vart femte försök. I simuleringen lyckas datorn vartannat när den bara satsar på det.
+
 ## Trumps utseende
 
 Vindhår, kisande ögon och putande mun, rund som en boll, mer orange hud, öppen kavaj med jättelång slips, och mer guld ju mäktigare han blir. Dansen med knytnävarna, dragspelet, tummen upp och armarna i kors. Keps, telefon och tjock svart penna. Läsk och hamburgare valdes bort.
