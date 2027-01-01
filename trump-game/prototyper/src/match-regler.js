@@ -154,7 +154,7 @@ const MOT={
   m:[{h:6,t:'He tests something over the sea'},{h:3,g:8,t:'A very long parade'},{h:8,t:'He has looked up a word for you'}]}};
 const SORT={deal:{n:'The Deal',k:'Slow. It builds up.'},threat:{n:'The Threat',k:'Hard. They get angrier.'},show:{n:'The Show',k:'Many cards at once.'}};
 // Kartans tal. växer: så mycket svårare blir alla för varje vecka. rike: och för varje land man redan äger. ally: och varje gång man har hotat eller förlorat
-const MAX=45,HAND=5,EN=3,VECKOR=12,TAL={växer:.09,rike:.3,ally:2,lön:8,drift:{deal:3,threat:3}};
+const MAX=45,HAND=5,EN=3,VECKOR=12,TAL={sent:6,sentNo:12,sentPat:4,/* efter runda sex är det sent och alla vill hem: så mycket av deras Nej och av ditt tålamod varje runda */växer:.09,rike:.3,ally:2,lön:8,drift:{deal:3,threat:3}};
 const rnd=s=>{s.r=(s.r+0x6D2B79F5)|0;let t=Math.imul(s.r^s.r>>>15,1|s.r);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296};
 const blanda=(s,a)=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(rnd(s)*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
 // Ett starkare kort: offer+a tar mer, offer+b gör något annat
@@ -227,7 +227,7 @@ function klar(g){const ut={int:0,nära:0,drag:null,tog:0,varje:[]};if(g.slut)ret
  if(g.M.rule==='ignore'&&!g.rört){ut.nära=Math.min(8,g.no);g.no-=ut.nära}if(g.int>0&&g.no>0){ut.int=Math.min(g.int,g.no);g.no-=ut.int;if(!g.bord.some(c=>kort(c.id).keep))g.int--}
  g.disc.push(...g.lagda,...g.hand);g.hand=[];g.lagda=[];if(g.no<=0){g.slut=1;return ut}
  const d=ut.drag=avsikt(g);g.skydd=0;if(d.tot){let t=Math.max(0,d.tot-g.skin);if(t&&g.med){const a=Math.min(t,g.med.hp);ut.medtog=a;t-=a;g.med.hp-=a;if(!g.med.hp){ut.hem=g.med.c.id;g.borta.push(g.med.c);g.med=null}}ut.tog=t;g.pat=Math.max(0,g.pat-t);if(t>=ONT&&g.känslor&&g.hum!=='sårad')g.hum=ut.hum='sårad'}if(d.g)g.skydd=d.g;if(d.tm)g.temper+=d.tm;if(d.q)g.disc.push({id:'question',u:'q'+g.round});if(d.d)g.färre=d.d;
- if(g.fear)g.fear--;g.dblDrag=0;g.nr++;if(g.pat<=0){g.slut=-1;return ut}ut.varje=runda(g);return ut}
+ if(g.fear)g.fear--;g.dblDrag=0;g.nr++;if(g.pat<=0){g.slut=-1;return ut}if(g.round>=TAL.sent){ut.sent=g.round===TAL.sent?1:2;ut.sentNo=Math.min(g.no-1,TAL.sentNo);g.no-=ut.sentNo;g.pat=Math.max(1,g.pat-TAL.sentPat)}ut.varje=runda(g);return ut}
 // --- Efter matchen
 const PRYL=26;
 function efter(s,g){const k=g.who,L=s.land[k],ut={vann:g.slut>0};s.money+=g.m;

@@ -276,13 +276,22 @@ Sparat till senare, ihop med år 2018: en vändpunkt i mitten av året, långsam
 
 ## De verkliga händelserna (byggt i matchprototypen)
 
-- **Aldrig "He did this" vid valet.** Man får veta det efteråt, i fredagsrapporten.
+- **Aldrig "He did this" vid valet.** Man får veta det i boken, om man vill.
 - **Tre val:** klokt, fräckt och galet. Ibland är det galnaste det sanna.
 - **Olika varje gång:** tolv händelser dras ur en stor hög från 2017.
-- **Samma val som han** ger ett kort som bara finns där. Korten är bara bra, utan baksida.
+- **Samma val som han** ger ett kort som bara finns där. Korten är bara bra, utan baksida. Det dyker upp som belöning utan förklaring: ta det, eller ta bort ett gammalt kort i stället.
 - **Nya motståndare hemma:** FBI, hans egna i Vita huset och Nordkorea.
 - **Länderna** får en lapp på kartan när något har hänt där, med tre val först.
 - **Ett tyst kort per spel** för det allvarliga, utan skämt, musik eller belöning.
+
+## Mer avancerade matcher (byggt i matchprototypen)
+
+- **Inget facit efter matcher och händelser.** Det står i en bok i menyn, med länk till källan, och avbryter aldrig spelet.
+- **Fredagen är en tidning om dig,** med en påhittad rubrik om det du just gjorde och veckans pengar längst ner.
+- **Tre nya sorters kort:** kort som ligger kvar på bordet, folk som hjälper till, och kort som hänger ihop. Bluffar valdes bort.
+- **Trumps humör:** korten gör honom glad, arg eller sårad, det syns på honom och ändrar vad korten gör.
+- **Starkare kort:** man väljer mellan två versioner.
+- **Nytt kommer in lite i taget.** En match ska fortfarande ta två till tre minuter.
 
 ## Trumps utseende
 

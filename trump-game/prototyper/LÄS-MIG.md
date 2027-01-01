@@ -18,14 +18,16 @@ Den svarta raden överst hör inte till spelet. Där byter man läge.
 
     python3 bygg.py kort          # eller figurer, meny, handelser, match. Utan namn byggs alla
     node kontroll.js kort         # fel, tryckytor, textstorlek, kontrast
-    DEL=1/2 node kontroll.js match # halva kontrollen, kör DEL=2/2 samtidigt så går det fortare
+    DEL=1/4 node kontroll.js match # en fjärdedel, ungefär en minut. Kör två samtidigt, sedan 3/4 och 4/4
 
 - Utseendet ligger i `src/<namn>.css`, det som händer i `src/<namn>.js`. Det som delas ligger i `src/gemensam.*`.
 - Regler och texter lånas från `../prototype`. Ändras en text där ändras den här också.
 - **Nytt kort:** en rad i `UT` i `src/kort.js`, och kortets namn i `ORD`.
 - **Ny händelse:** en rad i `V` i `src/handelser.js`. Texten hämtas från `DEED` i `../prototype/kort/world.js`.
 - **Matchen:** reglerna och korten står i `src/match-regler.js`, de verkliga veckorna i `src/match-data.js`, kortens bilder i `src/kortbilder.js` och kartans brickor i `src/karta3.js`. `node match-prov.js` räknar på balansen och kontrollerar att varje händelse har en källa. Reglerna i klartext: `../MATCHER.md`, och `node match-dok.js` skriver om tabellerna där.
-- **Ny händelse i matchen:** en rad i `HEMMA` eller `LAND` i `src/match-data.js`, med tre val i ordningen klokt, fräckt, galet, vilket han gjorde (`han`) och källan. Något där människor dog läggs i `TYST`.
+- **Nytt kort:** en rad i `KORT` i `src/match-regler.js`, en andra starkare version i `ANDRA`, och en bild i `src/kortbilder.js`. `stay:1` ligger kvar, `vem` och `hp` är någon som hjälper till (personen ritas i `MÄN` i `src/tre.js`), `om` och `mer` hänger ihop med kortet innan, `jämt` görs varje runda, `hum` ändrar humöret.
+- **Tidningen** ligger i `src/match-tidning.js`: en rubrik och en underrad för varje val. **Boken** ligger i `src/bok.js` och hämtar allt från `src/match-data.js`.
+- **Ny händelse i matchen:** en rad i `HEMMA` eller `LAND` i `src/match-data.js`, med tre val i ordningen klokt, fräckt, galet, vilket han gjorde (`han`) och källan. Lägg tre rubriker i `src/match-tidning.js` också. Något där människor dog läggs i `TYST`.
 - **Nytt kort från en händelse:** en rad i `KORT` med `ev:1`, en bild i `src/kortbilder.js`, och kortets namn som `kort` på händelsen.
 - **Nytt menyläge:** en rad i `LAGE` i `src/meny.js`.
 
