@@ -7305,7 +7305,7 @@ let sx=null;yta.addEventListener('pointerdown',e=>sx=e.target.closest('.hj')&&!e
 addEventListener('pointermove',e=>{if(lugnt())return;const x=(e.clientX/innerWidth-.5),y=(e.clientY/innerHeight-.5);W3.mx=x;W3.my=y},{passive:true});
 let hg=hog();addEventListener('resize',()=>{if(!yta.hidden&&hg!==hog()){hg=hog();stapel=[];rita()}});
 // I det riktiga spelet säger spel.js vilket läge menyn är i. I provet finns en svart rad att byta läge med
-if(SKARPT)window.MENY={visa(i,x={}){lage=i;ARVET=x.arv||'';BÄST=x.bäst||'';for(const L of LAGE)L.spar=x.spar||null;pn=0;stapel=[];ljudPa=(()=>{try{return snd.on}catch(e){return true}})();yta.hidden=false;W3.S.hit();rita(1);W3.S.start()},stäng(){W3.S.stopp()}};
+if(SKARPT)window.MENY={visa(i,x={}){lage=i;ARVET=x.arv||'';BÄST=x.bäst||'';for(const L of LAGE)L.spar=x.spar||null;pn=0;stapel=[];ljudPa=(()=>{try{return snd.on}catch(e){return true}})();yta.hidden=false;W3.S.hit();rita(1);W3.S.start()},stäng(){W3.S.stopp()},åter(){W3.S.hit()}};
 else{provrad('menyn',LAGE.map(l=>l.n),0,i=>{lage=i;pn=0;stapel=[];rita(1)});rita(1);W3.S.start()}window.__p={borja,oppna,W3}
 }
 </script></body></html>

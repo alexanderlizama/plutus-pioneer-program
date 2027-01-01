@@ -4,7 +4,8 @@ const N='tgp-spel',N2='tgp-arv',N3='tgp-lugn',läs=k=>{try{return JSON.parse(loc
 // Går det inte att spara (privat läge) finns spelet kvar så länge sidan är öppen
 let nu=läs(N),arv=läs(N2)||{},klar=0;if(nu&&(nu.v!==1||!nu.s))nu=null;
 if(läs(N3))document.body.classList.add('lugn');
-const bygg=()=>{if(!klar){klar=1;laddaMatch()}};
+// Båda världarna ritas på samma duk. Spelet tar den när det byggs, så menyn får tillbaka den direkt
+const bygg=()=>{if(!klar){klar=1;laddaMatch();MENY.åter()}};
 const TAL=['No countries','One country','Two countries','Three countries','Four countries','Five countries','Six countries','Seven countries','Eight countries','Nine countries'];
 function hem(){const s=nu&&nu.s,n=s?Object.values(s.land).filter(x=>x.own).length:0,slut=nu&&nu.steg==='slut',d=s&&(slut?'It is over. See how it went':s.week>=12?'The last week':`Week ${s.week} of 12`);
  const i=s?(n>=4||s.nivå>=5||Object.keys(s.seger||{}).length?2:1):arv.vann?3:0;if(klar)SPELET.W3.S.stopp();q1('#yta').inert=true;q1('#yta').style.visibility='hidden';

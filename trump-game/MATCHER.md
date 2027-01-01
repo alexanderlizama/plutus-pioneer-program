@@ -10,7 +10,7 @@ Kartan är spelplanen. Varje vecka väljer man ett land eller sin hemmaplan, och
 2. **Tre energi och fem kort varje runda.** Energin sparas inte. Pengar används bara på kartan.
 3. **Deras nästa drag syns i bubblan** över huvudet, med den riktiga siffran. Märker man ett kort ser man vad det skulle ändra.
 4. **Tålamodet följer med** till nästa match. Det är som mest 45.
-5. **En match är tre till sex rundor.** Nio av tio är klara på åtta. Efter runda sex är det sent: varje runda tar 12 av deras Nej och 4 av ditt tålamod, så att ingen match blir lång **(mitt förslag)**.
+5. **En match är tre till sex rundor.** Nio av tio är klara på nio. Efter runda sex är det sent: varje runda tar 12 av deras Nej och 4 av ditt tålamod, så att ingen match blir lång **(mitt förslag)**.
 
 Fyra ord att lära sig **(mitt förslag)**:
 
@@ -173,9 +173,9 @@ Vem man möter beror på vilken väg man har kommit längst på. Man har sovit, 
 | Väg | Vem | Nej | Regel |
 |---|---|---|---|
 | The Empire | Tre som du inte äger, och rivalerna först | 102, 118, 134 | Deras egna regler från kartan |
-| The Nobel | The one with the list | 88 | The second time you play the same card, it only takes half off her No. |
-| The Nobel | The one who waits | 100 | Every energy you don’t use takes 8 off his No when the round is over. |
-| The Nobel | The one in the middle | 104 | Your cards can’t take more than 20 off her No in one round. |
+| The Nobel | The reader | 88 | The second time you play the same card, it only takes half off her No. |
+| The Nobel | The quiet one | 100 | Every energy you don’t use takes 8 off his No when the round is over. |
+| The Nobel | The chair | 104 | Your cards can’t take more than 20 off her No in one round. |
 | King for Life | Domstolarna, kongressen och pressen, en i taget varje runda | 205 | Den som talar har sin regel den rundan |
 
 <!-- slut -->
@@ -606,24 +606,26 @@ Varje lek börjar med åtta kort. *Double Down* och *A Short Memo* finns i alla 
 
 ## Mätt i simulerade spel
 
-266 spel på tolv veckor för varje sätt att spela, där datorn räknar ut bra drag:
+66 spel på tolv veckor för varje sätt att spela, där datorn räknar ut bra drag. *Störst* betyder att man hade en seger före vecka tolv, vågade spela vidare och vann finalen.
 
-| Så spelar man | I snitt | Vinner | Förlorade matcher | Våningar | Nio av tio matcher klara på |
+| Så spelar man | I snitt | Vinner | Störst | Förlorade matcher före finalen | Nio av tio matcher klara på |
 |---|---|---|---|---|---|
-| Bara köpa | 3,2 länder | The Empire 54 % | 0,1 | 5,3 | 6 rundor |
-| Bara hota | 2,4 länder | The Empire 29 % | 0,2 | 4,7 | 7 rundor |
-| Blandat | 2,8 länder | The Empire 57 % | 0,1 | 5,0 | 7 rundor |
-| Blandat, och alltid hans val | 2,9 länder | The Empire 63 % | 0,0 | 5,0 | 7 rundor |
-| Blandat, och ja till alla samtal | 2,8 länder | The Empire 39 % | 0,2 | 4,8 | 7 rundor |
-| Bara vänner | 4,6 vänner | The Nobel 61 % | 0,0 | 4,0 | 6 rundor |
-| Bara makt hemma | 7,3 av 8 bitar | King for Life 49 % | 0,2 | 2,1 | 7 rundor |
-| Slarvigt, utan att titta på bubblan | 1,0 land | 2 % | 3,3 | 1,5 | 6 rundor |
+| Bara köpa | 4,2 länder | The Empire 86 % | 23 % | 0,2 | 8 rundor |
+| Bara hota | 2,5 länder | The Empire 38 % | 11 % | 0,7 | 9 rundor |
+| Blandat | 3,4 länder | The Empire 65 % | 26 % | 0,5 | 8 rundor |
+| Blandat, och alltid hans val | 3,4 länder | The Empire 65 % | 26 % | 0,5 | 9 rundor |
+| Blandat, och ja till alla samtal | 3,4 länder | The Empire 61 % | 8 % | 0,7 | 9 rundor |
+| Bara vänner | 4,0 vänner | The Nobel 58 % | 15 % | 0,5 | 7 rundor |
+| Bara makt hemma | 5,5 av 8 bitar | King for Life 17 % | 5 % | 1,6 | 7 rundor |
+| Slarvigt, utan att titta på bubblan | 0,3 länder | 2 % | 0 % | 4,1 | 6 rundor |
 
-- **De tre vägarna är ungefär lika svåra** för den som bestämmer sig tidigt. Att bara hota är svårast, för det är dyrt att behålla länder som inte vill.
-- **Att säga ja i telefon** ger mer pengar och färre länder att välja på. Det lönar sig ibland, men inte varje gång.
-- **Putin och Xi är svårast av alla.** En slarvig spelare med en tunn lek slår dem nästan aldrig med The Threat.
+- **Att klara sig är lätt, att bli störst är svårt.** Även datorn blir *The Greatest President* högst var fjärde gång. En slarvig spelare nästan aldrig.
+- **En seger i förväg är värd något:** då är chansen i finalen tre av fyra. Den som kommer till finalen med lite mindre klarar den ungefär varannan gång.
+- **King for Life är svårast,** ungefär var femte gång, som du ville ha det.
+- **Att bara köpa är lättast.** Är det för lätt när du spelar är det finalens Nej som ska höjas, inte matchernas.
+- **En match tar fyra till fem rundor, finalen åtta till tretton.**
 
-Det här är en dator som räknar. En människa som spelar första gången lär hamna närmare den slarviga. Om det ändå är för lätt är det motståndarnas drag som ska bli hårdare, inte deras Nej högre.
+Det här är en dator som räknar. En människa som spelar första gången lär hamna mellan den och den slarviga.
 
 ## Inte med än
 

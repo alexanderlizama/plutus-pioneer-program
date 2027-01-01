@@ -21,6 +21,7 @@ Den svarta raden överst hör inte till spelet. Där byter man läge.
     python3 bygg.py kort          # eller figurer, meny, handelser, match, spel. Utan namn byggs allt
     node kontroll.js kort         # fel, tryckytor, textstorlek, kontrast
     DEL=1/4 node kontroll.js match # en fjärdedel, ungefär en minut. Kör två samtidigt, sedan 3/4 och 4/4
+    VAL=tillfinal node kontroll.js match # bara de lägen som har ordet i något steg
 
     node spel-prov.js rike        # spelar spelet.html från menyn till slutet och laddar om sidan hela tiden. Också nobel, kung, allt, real, rörelse, 360x640
 
