@@ -163,3 +163,25 @@ Inte valt nu: kort som bygger på varandra. Inget kort blir starkare av ett anna
 - **Mötena är svåra för den som bara tänker på länder:** var tredje till var femte klaras. Den som skaffar vänner klarar fyra av fem.
 - **King for Life är svårast.** En tredjedel blir avsatta eller förlorar på annat sätt.
 - **Split the Map** används aldrig av datorspelaren.
+
+## Tillägg: verkligheten i spelet (beslutat och byggt i provversionen)
+
+Datan finns i `prototype/kort/world.js`. Allt som är verkligt har en källa som spelaren kan trycka på. Allt annat är märkt som påhittat.
+
+- **Veckans verkliga kort.** Varje vecka ligger en sak som Trump gjorde just då på kartan. Kortet är gratis och försvinner på fredag. Spelaren gör som han gjorde, gör det på sitt sätt, eller låter bli. Syrien i vecka 11 är allvarligt: grått och utan skämt.
+- **Världen svarar.** Svaret kommer veckan efter, och bara om man gjorde saken. Utan inreseförbud kommer ingen domare i Seattle. Den första tullen får svar från Kanada.
+- **Klockan.** Verkliga händelser kommer den vecka de hände, om förutsättningarna finns kvar. Flynn kan bara avgå om han har jobbet.
+- **Historien viker av.** Ju fler egna val och ju fler länder, desto oftare kommer händelser som aldrig hände. Skärmen säger att de beror på det man har gjort.
+- **Världen utan dig.** Åtta verkliga nyheter, en viss vecka. Den veckan gör en sorts kort ett mer i det landet.
+- **Facit.** Fredagsrapporten visar vad du gjorde, vad som hände på riktigt, och källan. Slutet visar hur många av valen som blev som hans.
+- **Länderna vill något.** Varje land har ett verkligt intresse. Är det uppfyllt kostar det ett mindre att köpa dem eller bli vänner.
+- **Grannar.** När du tar ett land kommer en granne ett steg närmare. En annan blir arg i två veckor och kan gå med i alliansen. Det står på landets sida före.
+- **Länderna hjälper till.** Varje land gör ett litet jobb i veckan: pengar, väljare, eller ett steg mindre på det starkaste draget.
+- **På sin vakt.** Från tre länder kräver alla andra ett mer, från fem två mer.
+- **Kort som bygger på varandra.** Två kort av samma rådgivare, ett andra hot eller en andra vänlighet samma vecka, eller vänlighet efter ett hot, gör ett mer var. Högst två mer totalt. Kortet lyser när det är starkare.
+- **Folk vänder dig ryggen.** Rådgivarna tröttnar när man bryter regler, skriver på natten eller pressar för hårt. Först läcker de och vägrar bryta regler, sedan skriver de ett avskedsbrev. En gång i veckan kan man säga något snällt, och det stoppar också läckan eller brevet.
+- **King for Life.** Varje försvagad institution gör nästa sådana kort billigare. Det som får vara i fred läker var fjärde vecka. Det som är knäckt läker aldrig.
+
+Mätt med `node kort/test.js bot`: The Empire omkring 46 %, The Nobel omkring 50 %, King for Life omkring 20 %. Den som bara köper vinner omkring 40 % (Empire eller Brand), och den som bara skräms omkring 20 %. Boten spelar jämnt, så en människa ligger troligen lägre. Ett spel ger 7 till 9 verkliga händelser och 6 till 8 påhittade följder. Ingen förlust kommer utan varning.
+
+Ännu obalanserat: `Split the Map` används aldrig av boten, och The Brand vinner mer sällan än de andra.

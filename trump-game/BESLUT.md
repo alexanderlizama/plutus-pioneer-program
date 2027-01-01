@@ -251,3 +251,14 @@ Sparat till senare, ihop med år 2018: en vändpunkt i mitten av året, långsam
 - **Tre regler för mer spänning är byggda:** double down, stora möten vecka 4, 8 och 12, och ledare med egna vanor. Minen i ansiktet visar chansen, aldrig en siffra.
 - **Farligare mot slutet,** men aldrig en förlust utan en varning veckan före.
 - **Inte valt:** kort som bygger på varandra.
+
+## Verkligheten i simulationen (provversionen)
+
+- Verkliga händelser kommer in på fyra sätt: klockan, veckans verkliga kort, länder som svarar, och nyheter som händer utan spelaren.
+- Historien viker av: egna val stänger verkliga händelser och öppnar påhittade.
+- Facit med källa står i fredagsrapporten.
+- Varje land har ett verkligt intresse som går att läsa på landets sida.
+- Nya regler: kort som bygger på varandra, länder som påverkar varandra, rådgivare som vänder dig ryggen. Tjänster och hållhakar valdes bort.
+- Ägda länder gör ett litet jobb varje vecka.
+- King for Life ska lyckas ungefär vart femte försök.
+- Provversionen är fortfarande tolv veckor.
