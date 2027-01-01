@@ -13,6 +13,8 @@
 - `src/worlds.js`: The Real One (svit och poäng) och vad som skiljer världar åt (`FACTS`, `CHECK`)
 - `src/worlds.json`: resultatet av de simulerade världarna, skapat av `sim.js`
 - `src/tower.js`: färdighetsträdet Trump Tower, våningarnas effekter, priser och nyheter
+- `src/plan.js`: plånboken och lånen, avsikterna (`foresee`, `s.intent`), byggena (`BUILD`, `s.sites`), månadens väg (`ROAD`), gåvorna (`GIFTS`), för mycket av något (`TOOHIGH`), de extra svaren (`more`), råden i stället för procent (`advise`) och arvet till nästa spel (`KEEP`)
+- `src/planui.js`: skärmarna för allt i `plan.js`. Bakas in i slutet av `ui.js`. `src/sites.js`: byggena på kartan
 - `src/engine.js`: regler och balans, utan gränssnitt
 - `src/mapview.js`: ritar världskartan och USA-kartan
 - `src/faces.js`: rådgivarnas och världsledarnas porträtt och Mount Rushmore
@@ -26,9 +28,11 @@
 - `src/fonts/`: Archivo, Source Serif 4 och Limelight (OFL 1.1, Limelight av Sorkin Type Co) samt Permanent Marker (Apache 2.0)
 - `python3 build.py` bygger `index.html`. Verkliga kort hämtar datum, sammanfattning och källa ur `../research/events.json`.
 - `node sim.js <antal> <första frö> <utfil>` spelar hela världar. `node sim.js slå <filer...>` slår ihop delarna till `src/worlds.json`. `node sim.js prov <antal>` skriver bara ut siffror. En miljon spel tar ungefär en halvtimme på tre kärnor.
-- **Ändras kort, regler eller motor måste världarna räknas om**, annars stämmer inte siffrorna i spelet. Ändringar i `ui.js`, `show.js`, `mapview.js`, `places.js`, `scenes.js`, `desk.js`, `faces.js`, `figures.js`, `toon.css` och `style.css` påverkar dem inte.
+- **Ändras kort, regler eller motor måste världarna räknas om**, annars stämmer inte siffrorna i spelet. Ändringar i `ui.js`, `show.js`, `mapview.js`, `places.js`, `scenes.js`, `desk.js`, `planui.js`, `sites.js`, `faces.js`, `figures.js`, `toon.css` och `style.css` påverkar dem inte.
 - De simulerade spelarna har påhittade vanor. Siffrorna säger hur ovanligt ett spel är, inte hur sannolikt något var i verkligheten.
 - Spelet sparas i webbläsaren efter varje drag, med en reservkopia från veckans början. Trasiga sparningar upptäcks (`okSave` i `ui.js`) och fält som saknas i äldre spel fylls i. Ändras sparningens form så att gamla spel inte kan fyllas i: höj `VER` och `v` i `newGame`.
 - `node test.js [spelstil]` spelar hundratals omgångar per spelstil, kontrollerar regler, dörrar och minne, och visar hur ofta olika spelstilar klarar sig.
 
 Repliker, inlägg och reaktioner är påhittade. Lojalitet och kompetens är satiriska spelvärden.
+
+Pengarna i `res.m` är miljarder dollar. Ändra dem med `gain` eller `cash`, aldrig med `inc` eller `clamp`. Ett val som är för dyrt låses av `broke`, men aldrig så att ett kort saknar öppna val. Arvet sparas i `trump-legacy` och följer med även när man börjar om. Simuleringarna spelas utan arv.

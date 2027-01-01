@@ -4,7 +4,7 @@ Object.assign(GOALS,{
  l_k1a:{k:'life',r:'ag',t:'Stop the Courts from saying no',s:'They are only nine people, sir.',at:s=>Math.max(0,Math.round(100-s.guards.courts)),n:41},
  l_k1b:{k:'life',r:'chief',t:'Stop Congress from saying no',s:'There are 535 of them, sir. They are mostly afraid.',at:s=>Math.max(0,Math.round(100-s.guards.congress)),n:41},
  l_k1c:{k:'life',r:'press',t:'Stop the free press from asking',s:'What if nobody wrote it down, sir?',at:s=>Math.max(0,Math.round(100-s.guards.press)),n:41},
- l_k2a:{k:'life',r:'chief',t:'Have four advisers with loyalty 70',s:'It is a small room, sir. It should agree.',at:s=>Object.values(s.circle).filter(i=>loy(s,i)>=70).length,n:4},
+ l_k2a:{k:'life',r:'chief',t:'Have four advisers who would never say no',s:'It is a small room, sir. It should agree.',at:s=>Object.values(s.circle).filter(i=>loy(s,i)>=70).length,n:4},
  l_k2b:{k:'life',r:'nsa',t:'Reach Power 68',s:'People should stand up before you come in, sir.',at:s=>Math.round(s.res.p),n:68},
  l_k2c:{k:'life',r:'ag',t:'Break ten rules',s:'After ten, sir, it is called a tradition.',at:s=>crossed(s),n:10},
  l_k3a:{k:'life',r:'ag',t:'Break four institutions',s:'Four is a majority, sir. Of six.',at:s=>low(s),n:4},
@@ -40,10 +40,10 @@ const LIFE={
 const TWIST={
  truth:{t:'The calendar is real',d:'Every real event comes in its real week. You find out what he did after you have chosen.',f:s=>{s.gone2=[];for(const e of EVENTS)if(e.w&&e.real)s.cal[e.id]=e.w;s.cal.k_rolls=18}},
  loyal:{t:'A grateful Congress',d:'They owe you their seats, for now. Power +10.',f:s=>{s.res.p+=10}},
- broke:{t:'An empty Treasury',d:'The last tenant took the money. Money −18, Base +8.',f:s=>{s.res.m-=18;s.res.b+=8}},
+ broke:{t:'An empty Treasury',d:'The last tenant took the money. You begin with $18B less, and Base +8.',f:s=>{s.res.m-=18;s.res.b+=8}},
  cold:{t:'An angry Europe',d:'They heard your campaign. It was translated. Relations in Europe −16.',f:s=>{for(const k of EUR)s.countries[k].rel-=16}},
  moscow:{t:'A friend in Moscow',d:'He called before anyone else did. Russia +30, Files +5.',f:s=>{s.countries.russia.rel+=30;s.files+=5;s.floor+=5}},
- boom:{t:'A booming economy',d:'You inherited it, and will never mention that. Money +16, Base −6.',f:s=>{s.res.m+=16;s.res.b-=6}},
+ boom:{t:'A booming economy',d:'You inherited it, and will never mention that. You begin with $16B more, and Base −6.',f:s=>{s.res.m+=16;s.res.b-=6}},
  loose:{t:'A loose folder',d:'Somebody has already been asking about the Files. Files +9, Ego +8.',f:s=>{s.files+=9;s.floor+=6;s.res.e+=8}},
  general:{t:'Mattis said no',d:'He preferred his books. Tom Cotton runs the Pentagon, and he has a list.',f:s=>{s.circle.defense='cotton';s.gone.push('mattis')}},
  family:{t:'A family business',d:'Your son-in-law is Chief of Staff from day one. It breaks a rule from 1967.',f:s=>{s.circle.chief='kushner';breakRule(s,'family','Started with Jared Kushner as Chief of Staff')}},
@@ -51,10 +51,10 @@ const TWIST={
  border:{t:'A bad phone call',d:'You called Mexico before anyone could stop you. Mexico −25, Base +6.',f:s=>{s.countries.mexico.rel-=25;s.res.b+=6;remember(s,'mexico','the first phone call',-4)}}};
 // Tre förslag vid start: varje mål med egen etapp och egen början
 function offers(seed){const r={seed:seed|0},t=Object.keys(TWIST).filter(k=>k!=='truth');const o=Object.keys(LIFE).filter(k=>k!=='real').map(l=>{const w=t.splice(Math.floor(rnd(r)*t.length),1)[0];return{life:l,twist:w,plan:LIFE[l].st.map(a=>pick(r,a))}});o.push({life:'real',twist:'truth',plan:LIFE.real.st.map(a=>a[0])});return o}
-function startLife(s,o){s.life=o.life;s.twist=o.twist;s.plan=o.plan;s.stage=0;TWIST[o.twist].f(s);for(const k in s.res)s.res[k]=clamp(s.res[k]);for(const k in s.countries)s.countries[k].rel=clamp(s.countries[k].rel);
+function startLife(s,o){s.life=o.life;s.twist=o.twist;s.plan=o.plan;s.stage=0;TWIST[o.twist].f(s);for(const k in s.res)s.res[k]=k==='m'?cash(s.res.m):clamp(s.res[k]);for(const k in s.countries)s.countries[k].rel=clamp(s.countries[k].rel);
  const ev=[...LIFE[o.life].ev],wk=[5,13,21,30,39];while(ev.length){const e=ev.splice(Math.floor(rnd(s)*ev.length),1)[0];s.cal[e]=wk.shift()+Math.floor(rnd(s)*5)}lifeStage(s)}
 function lifeStage(s){s.goals.big=s.stage<3?goalOf(s,s.plan[s.stage],LAST):null;if(s.goals.big&&s.plan[s.stage]==='l_n3a')s.queue.push({w:Math.max(38,s.week+1),id:'n_final'})}
 const MEDAL={own:['The Winner','It is the biggest medal in the world, and nobody else has one. That is how you know that it is real. The man who made it has already sent the bill.'],bought:['The Holder','You have a Nobel Prize. It belongs to somebody else, and says so on the edge. You keep your thumb there.']};
 const lifeText=s=>{const e=lifeEnd(s);return e==='win'&&MEDAL[s.flags.medal]||LIFE[s.life][e]};
 const lifeEnd=s=>s.stage>=3?'win':s.stage>0?'mid':'no';
-if(typeof module!=='undefined')module.exports={FACTS,CHECK,maskOf,rarity,isReal,closer,LIKE,RULES,DOORS,LIFE,TWIST,GOALS,AIMS,offers,crossed,memSum,lifeEnd,noteText,lockWhy,RB,SK,SHAFTS,build,shut,floors,lvl,has,shown,danger,GOALS,pickGoal,prog,loy,ACTS,blocked,newGame,choose,mapAct,sendPost,skipPost,endWeek,nextWeek,ready,locked,advChance,takeChance,postFx,compose,refuses,fireManual,EV,EVENTS,COUNTRIES,PEOPLE,PRESETS,GUARDS};
+if(typeof module!=='undefined')module.exports={GIFTS,ROAD,BUILD,KEEP,takeGift,startSite,pushSite,siteWhy,borrow,repay,advise,advChance,takeChance,openAt,gift,friends,owns,intentInfo,takeCost,low,FACTS,CHECK,maskOf,rarity,isReal,closer,LIKE,RULES,DOORS,LIFE,TWIST,GOALS,AIMS,offers,crossed,memSum,lifeEnd,noteText,lockWhy,RB,SK,SHAFTS,build,shut,floors,lvl,has,shown,danger,GOALS,pickGoal,prog,loy,ACTS,blocked,newGame,choose,mapAct,sendPost,skipPost,endWeek,nextWeek,ready,locked,advChance,takeChance,postFx,compose,refuses,fireManual,EV,EVENTS,COUNTRIES,PEOPLE,PRESETS,GUARDS};

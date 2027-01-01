@@ -1,5 +1,5 @@
 // node test.js [spelstil] : spelar tusentals omgångar automatiskt och kontrollerar regler och balans
-const fs=require('fs'),p=__dirname+'/src/';const m={exports:{}};new Function('module',['data','briefs','rules','leaders','tower','year','forces','engine','worlds','life','golf'].map(f=>fs.readFileSync(p+f+'.js','utf8')).join('\n'))(m);const G=m.exports,assert=require('assert');
+const fs=require('fs'),p=__dirname+'/src/';const m={exports:{}};new Function('module',['data','briefs','rules','leaders','tower','year','forces','plan','engine','worlds','life','golf'].map(f=>fs.readFileSync(p+f+'.js','utf8')).join('\n'))(m);const G=m.exports,assert=require('assert');
 const R=a=>a[Math.floor(Math.random()*a.length)];
 const net=c=>Object.values(c.fx||{}).reduce((a,b)=>a+b,0);
 const bots={

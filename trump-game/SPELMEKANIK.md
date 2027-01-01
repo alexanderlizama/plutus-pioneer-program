@@ -67,6 +67,8 @@ Spelet är bra på **berättelse, minne och variation**. Det är svagt på **sp�
 
 ## Förslag, i den ordning jag skulle bygga
 
+**Läget nu:** 1, 3, 4, 5, 6, 7 och 8 är byggda. Kvar är hållhakarna (2) och svårighetsreglaget (9). Under arbetet blev också Money en plånbok, Greatness nycklar, och fyra saker dolda. Se `BESLUT.md`.
+
 1. **Världen visar sina avsikter.** På kartan syns vad två, tre ledare gör nästa vecka. Man kan stoppa det, utnyttja det eller låta det hända. Planerna finns redan i motorn, så detta ger mest för minst arbete.
 2. **Lådan: hållhakar och tjänster.** Man samlar på små hemligheter, benådningar och gentjänster, och lägger en för att tvinga fram ett ja. Andra har hållhakar på dig också. Alla hemligheter är påhittade och fåniga, aldrig brott som en verklig person inte är känd för.
 3. **Byggen som tar tid.** Muren, en bas, ett avtal, ett torn i Panama. De syns på kartan, räknar ned och kan saboteras.

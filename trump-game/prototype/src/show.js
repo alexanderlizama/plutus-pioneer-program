@@ -39,6 +39,7 @@ function life(s){const mv=!calm(),C=s.countries,T=Object.keys(C).filter(k=>C[k].
  for(const k in C){const c=C[k],p=SEA[k];if(!c.owned&&c.step>=3){const n=c.step-1;for(let i=0;i<n;i++)h+=`<g transform="translate(${p[0]+(i%2?11:-9)} ${p[1]+i*6-4})"><g>${warship}${mv?`<animateTransform attributeName="transform" type="translate" values="-3 0;3 .6;-3 0" dur="${7+i*2}s" repeatCount="indefinite"/>`:''}</g></g>`}
   if(c.owned){const q=placeXY(k);if(c.owned==='troops')h+=signs(q[0]+15,q[1]+9,2,mv);else h+=`<g transform="translate(${q[0]+15} ${q[1]+3})">${statueG(.3)}</g>`}
   if(c.base&&!c.owned)h+=`<g transform="translate(${p[0]} ${p[1]})">${warship}</g>`}
+ h+=sitesSVG(s,mv);
  for(const k in F(s).at){const q=placeXY(k);if(q)h+=`<g transform="translate(${q[0]-13} ${q[1]+4}) scale(.72)">${soldier(0,0,F(s).at[k])}</g>`}
  // Presidentplanet: till landet du just talat med, annars till golfen
  const w=s.map&&['charm','pact','deal','base'].includes(s.map.act)&&placeXY(s.map.id),to=w||[284,206],a=[292,158],mid=[(a[0]+to[0])/2,Math.min(a[1],to[1])-(w?26:-14)];h+=go(`<g transform="scale(${w?1.150:.8})">${plane(era>1?'#f0c23a':'#fff')}</g>`,`M${a}Q${mid} ${to}`,w?9:14,3,1);

@@ -177,7 +177,33 @@ Senare svar (formulär):
 - **Ljusare och gladare (byggt):** i steg 0 och 1 är menyerna ljusa med mörk text. Överkanten är himmel, kartan är hav och nederkanten är sandstrand. Valen har klara, glada färger. I steg 2 och 3 slår allt om till mörkt.
 - **Former som hårdnar:** figurer, ansikten och knappar är runda i början och blir kantigare för varje guldsteg. Ögonen blir mindre och skuggorna svartare.
 
-### Beslutat efter första titten på den tecknade stilen (inte byggt än)
+### Beslutat efter första titten på den tecknade stilen (byggt)
 
 - **Balans:** förnuftets väg och maktens väg ska kunna ge lika mycket storhet, men på olika sätt. Simuleringarna måste räknas om efter ändringen.
 - **Spelmekaniken:** jämförd med Slay the Spire, Crusader Kings 3, Civilization och Hades i `SPELMEKANIK.md`. Där finns förslagen på vad som ska byggas.
+
+## Ny spelmekanik (beslutat efter jämförelsen i SPELMEKANIK.md)
+
+- **Byggs först:** synliga planer, byggen som tar tid och gåvor att välja mellan.
+- **Svårighet:** för mycket är också farligt. Högt Ego gör att mätarna visar fel, för hög Base kräver mer, för hög Power gör att ingen varnar.
+- **Förlust:** nästa spel minns. Slutet låser upp en ny start, person eller sak.
+- **Planering:** man väljer månadens väg och ser risk och belöning först.
+- **Samtidigt:** förnuftets och maktens väg blir lika starka, och världarna räknas om en gång för allt.
+
+### Vad siffrorna är till för, och vad som är dolt
+
+- **Money är en plånbok:** riktiga priser. Har man inte råd är valet låst. Man kan låna, men skulden växer.
+- **Greatness är nycklar:** den spenderas aldrig. Vid vissa nivåer öppnas våningar i tornet och större projekt.
+- **Power och Base öppnar val:** höga värden ger extra, djärvare svar på korten.
+- **Dolt, märks bara genom ledtrådar:** historikernas dom (avslöjas i slutet), lojalitet, The Files och chansen att lyckas. Råden om chansen stämmer bara om rådgivaren är kompetent.
+
+### Så blev det (byggt)
+
+- **Fredag:** uppe på kartan visas vad världen gör i slutet av veckan: planer, hämnd, tack, tillfällen och försök att stoppa byggen. Spelaren kan alltid göra något åt det innan.
+- **Byggen:** muren, Infrastructure Week, torn utomlands (Greatness 16), fredsplan (24), balsal (36), ansiktet på berget (52) och tredje perioden (68). Högst två åt gången. Att börja eller skydda ett bygge är veckans drag.
+- **Månadens väg:** tre rådgivare, tre vägar, varje med en fördel och en nackdel i fyra veckor. Når man målet får man välja en av tre gåvor. Det finns 15.
+- **För mycket:** Ego från 85 avrundar de andra mätarna uppåt. Base från 85 kräver ett angrepp i veckan. Power från 70 tar bort riskerna från korten och gör alla råd glada.
+- **Extra svar:** 19 kort har ett djärvare svar som kräver Power eller Base. Det syns även när det är låst.
+- **Arvet:** åtta slut lämnar var sin sak, och man får ta med en till nästa spel. Världen minns det förra spelet lite.
+- **Ett bygge mot verkligheten:** där det finns en verklig motsvarighet står det när bygget är klart.
+
