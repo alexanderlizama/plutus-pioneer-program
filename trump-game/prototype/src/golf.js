@@ -17,7 +17,7 @@ const AIDE={
  sanders:{w:'wants no questions today',sane:-2,rule:1,fx:{b:1},post:['me','brag','many']},
  conway:{w:'wants two versions of everything',sane:-3,rule:3,fx:{b:.8,e:.8},post:['press','insult','many']}};
 // Det här får ingen annan avgöra: döda, kriser, livsmål och årets största händelser
-const BIG=new Set(['ban','flynn','comey','mueller','healthcare','paris','icbm','daca','fury','irandeal','jerusalem','tax','button2','impeach','resign','x_nato','bloc']);
+const BIG=new Set(['ban','flynn','comey','mueller','healthcare','paris','icbm','daca','fury','irandeal','jerusalem','tax','button2','impeach','imp_a','imp_c','resign','x_nato','bloc']);
 const bigEv=(s,m)=>{const e=EV[m.id];return m.done===null&&!!(e.solemn||BIG.has(e.id)||/^([knef]|last)_/.test(e.id)||(s.life==='real'&&isReal(e)))};
 const alarm=s=>['p','b','m','e'].find(k=>s.res[k]<22)||(s.files>84?'f':null);
 const golfStop=s=>s.msgs.find(m=>bigEv(s,m));
@@ -40,4 +40,4 @@ function playGolf(s){if(!canGolf(s))return null;const g={from:s.week,wk:[],d:{p:
  while(!g.why){const r=golfWeek(s);g.wk.push(r);for(const k in g.d)g.d[k]+=r.d[k];if(s.over){g.why={k:'over'};break}const A=alarm(s);nextWeek(s);const b=golfStop(s);
   if(b)g.why={k:'event',id:b.id,t:fill(EV[b.id].title,b.ctx),sol:!!EV[b.id].solemn,who:decider(s,EV[b.id])};else if(A&&(A!==al||n>0))g.why={k:'warn',m:A,who:s.circle.chief};else if(s.stage!==st)g.why={k:'stage',who:s.circle.press};n++}
  g.to=s.week;const sum=g.d.p+g.d.b+g.d.m;g.v=sum>4?1:sum<-4?-1:0;s.golfed=g;return g}
-if(typeof module!=='undefined')Object.assign(module.exports,{homeMove,HOME_ACTS,CITY_ACTS,CITY,F,brigades,teams,upkeep,AIDE,canGolf,golfStop,playGolf,golfWeek});
+if(typeof module!=='undefined')Object.assign(module.exports,{staleN,impOn,crossed,MOODS,homeMove,HOME_ACTS,CITY_ACTS,CITY,F,brigades,teams,upkeep,AIDE,canGolf,golfStop,playGolf,golfWeek});
