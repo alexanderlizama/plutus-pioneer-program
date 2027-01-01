@@ -1,6 +1,6 @@
 // node kontroll.js [figurer|kort|meny|handelser] : fel, tryckytor, textstorlek, kontrast och spill i tre storlekar
 const {chromium}=require('playwright'),path=require('path');
-const LAGEN={figurer:[[],['[data-v="3"]','[data-h=angry]'],['[data-p="1"]']],
+const LAGEN={figurer:[[],['[data-v="3"]','[data-hum=angry]'],['[data-flik=ror]','[data-ror=sur]'],['[data-flik=kla]','[data-kla="3"]'],['[data-p="1"]']],
  kort:[[],['.kort[data-k=ships]'],['.kort[data-k=ships]','.kort[data-k=ships]'],['[data-p="1"]'],['[data-p="2"]'],['[data-p="3"]']],
  meny:[[],['[data-v=hur]'],['[data-v=hur]','[data-o=nasta]','[data-o=nasta]','[data-o=nasta]'],['[data-v=mer]'],['[data-p="1"]'],['[data-p="1"]','[data-v=ny]'],['[data-p="2"]'],['[data-p="2"]','[data-v=mer]'],['[data-p="3"]'],['[data-p="3"]','[data-v=hur]']],
  handelser:[0,1,2].flatMap(i=>[[],['[data-v=did]'],['[data-v=did]','[data-o=facit]'],['[data-v=own]'],['[data-v=own]','[data-o=facit]'],['[data-v=skip]']].map(x=>[`[data-p="${i}"]`,...x])).concat([0,1].map(i=>[`[data-p="${i}"]`,'[data-v=did]','[data-o=facit]','[data-o=sen]']))};
