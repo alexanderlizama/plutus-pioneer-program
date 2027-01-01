@@ -18,7 +18,7 @@ const AIDE={
  conway:{w:'wants two versions of everything',sane:-3,rule:3,fx:{b:.8,e:.8},post:['press','insult','many']}};
 // Det här får ingen annan avgöra: döda, kriser, livsmål och årets största händelser
 const BIG=new Set(['ban','flynn','comey','mueller','healthcare','paris','icbm','daca','fury','irandeal','jerusalem','tax','button2','impeach','resign','x_nato','bloc']);
-const bigEv=(s,m)=>{const e=EV[m.id];return m.done===null&&!!(e.solemn||BIG.has(e.id)||/^[knef]_/.test(e.id)||(s.life==='real'&&isReal(e)))};
+const bigEv=(s,m)=>{const e=EV[m.id];return m.done===null&&!!(e.solemn||BIG.has(e.id)||/^([knef]|last)_/.test(e.id)||(s.life==='real'&&isReal(e)))};
 const alarm=s=>['p','b','m','e'].find(k=>s.res[k]<22)||(s.files>84?'f':null);
 const golfStop=s=>s.msgs.find(m=>bigEv(s,m));
 const canGolf=s=>!s.over&&!golfStop(s)&&(!s.last||s.last.week!==s.week);

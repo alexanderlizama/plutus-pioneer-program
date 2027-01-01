@@ -96,3 +96,7 @@ Alla regeländringar (1–9) gör att de simulerade världarna måste räknas om
 - [Reigns](https://gamedeveloper.com/design/game-design-deep-dive-creating-an-adaptive-narrative-in-i-reigns-i-), [Suzerain](https://gamingtrend.com/reviews/youve-got-my-vote-suzerain-review/), [Into the Breach](https://gamedeveloper.com/design/-i-into-the-breach-i-dev-on-ui-design-sacrifice-cool-ideas-for-the-sake-of-clarity-every-time-)
 
 Källorna är lästa som sökträffar och sammanfattningar, inte i sin helhet. Att något "alltid nästan är klart" i Civilization, att man ser nästa gåva i Hades och att man väljer en sak av flera i Slay the Spire är allmän kunskap om spelen.
+
+## Tillägg: dolda värden
+
+Efter det första spelet på en riktig telefon doldes Power, Base och Ego. De syns nu i kartan, i bilderna under ögat och i ansiktena på valen. Det gör spelet svårare att läsa av, så ett sista varsel kommer alltid före ett slut.

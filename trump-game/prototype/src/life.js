@@ -5,7 +5,7 @@ Object.assign(GOALS,{
  l_k1b:{k:'life',r:'chief',t:'Stop Congress from saying no',s:'There are 535 of them, sir. They are mostly afraid.',at:s=>Math.max(0,Math.round(100-s.guards.congress)),n:41},
  l_k1c:{k:'life',r:'press',t:'Stop the free press from asking',s:'What if nobody wrote it down, sir?',at:s=>Math.max(0,Math.round(100-s.guards.press)),n:41},
  l_k2a:{k:'life',r:'chief',t:'Have four advisers who would never say no',s:'It is a small room, sir. It should agree.',at:s=>Object.values(s.circle).filter(i=>loy(s,i)>=70).length,n:4},
- l_k2b:{k:'life',r:'nsa',t:'Reach Power 68',s:'People should stand up before you come in, sir.',at:s=>Math.round(s.res.p),n:68},
+ l_k2b:{k:'life',r:'nsa',t:'Make Washington stand up when you come in',hid:'p',s:'It is a question of chairs, sir.',at:s=>Math.round(s.res.p),n:68},
  l_k2c:{k:'life',r:'ag',t:'Break ten rules',s:'After ten, sir, it is called a tradition.',at:s=>crossed(s),n:10},
  l_k3a:{k:'life',r:'ag',t:'Break four institutions',s:'Four is a majority, sir. Of six.',at:s=>low(s),n:4},
  l_k3b:{k:'life',r:'press',t:'Break Elections',s:'You already won one, sir. Why do it again?',at:s=>Math.max(0,Math.round(100-s.guards.elections)),n:41},
@@ -39,16 +39,16 @@ const LIFE={
 // Varje spel börjar på sitt eget sätt
 const TWIST={
  truth:{t:'The calendar is real',d:'Every real event comes in its real week. You find out what he did after you have chosen.',f:s=>{s.gone2=[];for(const e of EVENTS)if(e.w&&e.real)s.cal[e.id]=e.w;s.cal.k_rolls=18}},
- loyal:{t:'A grateful Congress',d:'They owe you their seats, for now. Power +10.',f:s=>{s.res.p+=10}},
- broke:{t:'An empty Treasury',d:'The last tenant took the money. You begin with $18B less, and Base +8.',f:s=>{s.res.m-=18;s.res.b+=8}},
+ loyal:{t:'A grateful Congress',d:'They owe you their seats, for now. They listen.',f:s=>{s.res.p+=10}},
+ broke:{t:'An empty Treasury',d:'The last tenant took the money. You begin with $18B less, and voters who feel sorry for you.',f:s=>{s.res.m-=18;s.res.b+=8}},
  cold:{t:'An angry Europe',d:'They heard your campaign. It was translated. Relations in Europe −16.',f:s=>{for(const k of EUR)s.countries[k].rel-=16}},
  moscow:{t:'A friend in Moscow',d:'He called before anyone else did. Russia +30, Files +5.',f:s=>{s.countries.russia.rel+=30;s.files+=5;s.floor+=5}},
- boom:{t:'A booming economy',d:'You inherited it, and will never mention that. You begin with $16B more, and Base −6.',f:s=>{s.res.m+=16;s.res.b-=6}},
- loose:{t:'A loose folder',d:'Somebody has already been asking about the Files. Files +9, Ego +8.',f:s=>{s.files+=9;s.floor+=6;s.res.e+=8}},
+ boom:{t:'A booming economy',d:'You inherited it, and will never mention that. You begin with $16B more, and voters who have heard.',f:s=>{s.res.m+=16;s.res.b-=6}},
+ loose:{t:'A loose folder',d:'Somebody has already been asking about the Files. The folder is thicker, and you are flattered.',f:s=>{s.files+=9;s.floor+=6;s.res.e+=8}},
  general:{t:'Mattis said no',d:'He preferred his books. Tom Cotton runs the Pentagon, and he has a list.',f:s=>{s.circle.defense='cotton';s.gone.push('mattis')}},
  family:{t:'A family business',d:'Your son-in-law is Chief of Staff from day one. It breaks a rule from 1967.',f:s=>{s.circle.chief='kushner';breakRule(s,'family','Started with Jared Kushner as Chief of Staff')}},
  beijing:{t:'China got there first',d:'Beijing has been working while you campaigned. Two countries are harder to get.',f:s=>{s.countries.china.plan=1;for(const k of['panama','greenland']){s.countries[k].by='china';s.countries[k].wall=12}}},
- border:{t:'A bad phone call',d:'You called Mexico before anyone could stop you. Mexico −25, Base +6.',f:s=>{s.countries.mexico.rel-=25;s.res.b+=6;remember(s,'mexico','the first phone call',-4)}}};
+ border:{t:'A bad phone call',d:'You called Mexico before anyone could stop you. Mexico is furious. Your voters are not.',f:s=>{s.countries.mexico.rel-=25;s.res.b+=6;remember(s,'mexico','the first phone call',-4)}}};
 // Tre förslag vid start: varje mål med egen etapp och egen början
 function offers(seed){const r={seed:seed|0},t=Object.keys(TWIST).filter(k=>k!=='truth');const o=Object.keys(LIFE).filter(k=>k!=='real').map(l=>{const w=t.splice(Math.floor(rnd(r)*t.length),1)[0];return{life:l,twist:w,plan:LIFE[l].st.map(a=>pick(r,a))}});o.push({life:'real',twist:'truth',plan:LIFE.real.st.map(a=>a[0])});return o}
 function startLife(s,o){s.life=o.life;s.twist=o.twist;s.plan=o.plan;s.stage=0;TWIST[o.twist].f(s);for(const k in s.res)s.res[k]=k==='m'?cash(s.res.m):clamp(s.res[k]);for(const k in s.countries)s.countries[k].rel=clamp(s.countries[k].rel);

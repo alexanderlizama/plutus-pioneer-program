@@ -207,3 +207,14 @@ Senare svar (formulär):
 - **Arvet:** åtta slut lämnar var sin sak, och man får ta med en till nästa spel. Världen minns det förra spelet lite.
 - **Ett bygge mot verkligheten:** där det finns en verklig motsvarighet står det när bygget är klart.
 
+
+## Dolda värden och verkliga planer (beslutat efter spel på riktig telefon)
+
+- **Överst syns bara Money och Greatness.** Power, Base och Ego finns kvar i motorn men visas aldrig som siffror förrän spelet är slut.
+- **Världen visar dem:** båtar med kepsar eller plakat (väljarna), huset i Washington med flyttbil eller folk som gör honnör (Washington), och en ballong av ditt ansikte (du). Ögat uppe till höger öppnar tre bilder: torget, mötesrummet och spegeln. Samma bilder ligger i veckorapporten.
+- **På valen:** pengar som siffra, resten som små ansikten som gillar eller ogillar det.
+- **Sista varslet:** ingen kan avsättas, tappa sina väljare eller bryta ihop utan att ett eget kort har kommit först. Kortet har alltid en räddning som kostar något. Testet i `test.js` vaktar regeln.
+- **Ledarnas planer är verkliga:** varje land har en bakgrund och fyra saker som hände 2017, med datum och källa. Händelsen är verklig, tonen är spelets. Där människor dog är texten saklig.
+- **Datumen styr:** ett steg kommer som tidigast veckan före det verkliga datumet. Det kan bli försenat, och du kan hjälpa eller stoppa det.
+- **Det som är påhittat är märkt:** Le Pen som president, och länder som dras till Ryssland eller Kina ("In your world").
+- **Undvikt:** planerna upprepar aldrig en händelse som redan är ett kort, så att de inte säger emot dina val.

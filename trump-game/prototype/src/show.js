@@ -44,7 +44,7 @@ function life(s){const mv=!calm(),C=s.countries,T=Object.keys(C).filter(k=>C[k].
  // Presidentplanet: till landet du just talat med, annars till golfen
  const w=s.map&&['charm','pact','deal','base'].includes(s.map.act)&&placeXY(s.map.id),to=w||[284,206],a=[292,158],mid=[(a[0]+to[0])/2,Math.min(a[1],to[1])-(w?26:-14)];h+=go(`<g transform="scale(${w?1.150:.8})">${plane(era>1?'#f0c23a':'#fff')}</g>`,`M${a}Q${mid} ${to}`,w?9:14,3,1);
  // Folk på gatorna: fler ju mer som gått sönder, tills ingen vågar
- const n=era>2?0:Math.min(5,brokenOf(s).length*2+(s.res.b<45?1:0)+(s.week===1?3:0));if(n)h+=signs(283,150,n,mv);if(n>3)h+=signs(172,168,2,mv);
+ h+=moodMap(s,mv);const n=era>2?0:Math.min(5,brokenOf(s).length*2+(s.week===1?3:0));if(n)h+=signs(283,150,n,mv);if(n>3)h+=signs(172,168,2,mv);
  if(era>1)h+=`<g transform="translate(214 160)">${statueG(era>2?.5:.34)}</g>`;
  return h+'</g>'}
 // Landet på närbild, med grannarna runt om
