@@ -4,7 +4,7 @@ const ATMAP={yemen:'Yemen',afghanistan:'Afghanistan',syria:'Syria',saudi:'Saudi 
 const placeXY=k=>k==='ocean'?[395,205]:PT[COUNTRIES[k]?COUNTRIES[k].map:ATMAP[k]];
 const WORLD=[1000,520];
 // Skolkartans färger: grannar får olika färg
-const LANDCOL=['#f1c59b','#f3e196','#c3d9a0','#ecb4ae','#cdbfe0','#f7d3b8'];
+const LANDCOL=['#e8a868','#f0d078','#a8c47c','#dc8878','#b096cc','#f2c094'];
 const COL=(()=>{const o={};MAP.forEach(([n,,c])=>{const near=MAP.filter(m=>o[m[0]]!=null).map(m=>[Math.hypot(m[2][0]-c[0],(m[2][1]-c[1])*1.2),o[m[0]]]).sort((a,b)=>a[0]-b[0]).slice(0,5).map(x=>x[1]);const free=LANDCOL.map((_,i)=>i).filter(i=>!near.includes(i));o[n]=free.length?free[n.length%free.length]:n.length%6});return o})();
 // Tuschpennan
 const wob=(a,i)=>a+Math.sin(i*12.9898)*1.4;
