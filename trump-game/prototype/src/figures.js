@@ -5,9 +5,22 @@ const BODY={sessions:{su:'#2a3350',p:'clasp'},rosenstein:{su:'#33363f',p:'folder
 const MPOSE={angry:'cross',happy:'open',scared:'clasp',still:'clasp'};
 // Armarna: armbåge och hand, räknat från axeln och ut. f är hur handen ser ut
 const ARMS={box:[[-62,-166,-24,-146],[62,-166,24,-146]],side:[[-54,-164,-50,-120],[54,-164,50,-120]],cross:[[-56,-166,22,-176],[56,-164,-24,-160]],hips:[[-80,-176,-40,-142],[80,-176,40,-142]],point:[[-74,-188,-104,-204,'p'],[54,-164,48,-122]],open:[[-64,-168,-88,-196,'o'],[64,-168,88,-196,'o']],clasp:[[-54,-160,-7,-146],[54,-160,7,-144]],wave:[[-54,-164,-50,-122],[72,-194,80,-240,'o']],folder:[[-54,-164,-50,-122],[58,-164,14,-166]],chin:[[-54,-162,30,-156],[50,-160,16,-212]]};
-const dim=(h,k)=>'#'+[1,3,5].map(i=>Math.round(parseInt(h.slice(i,i+2),16)*k).toString(16).padStart(2,'0')).join('');
+const dim=(h,k)=>'#'+[1,3,5].map(i=>Math.min(255,Math.round(parseInt(h.slice(i,i+2),16)*k)).toString(16).padStart(2,'0')).join('');
+// Hur mjuk världen är: 0 är rund och glad, 3 är kantig och hård. Formerna följer guldsteget
+const mildh=()=>typeof S==='undefined'||!S||ui.start?0:era();
+const SHC=['#22409a','#2b2466','#0c0910','#0c0910'],SHO=[.34,.55,.9,1];
+// Rundar hörnen i en bana som bara har raka linjer
+function curve(d,r){if(!r||/[^MLHVzhvl\d.\s,-]/.test(d))return d;const T=d.match(/[MLHVzhvl]|-?[\d.]+/g);if(!T)return d;let out='',p=[],x=0,y=0,c='',i=0;const n=v=>Math.round(v*10)/10;
+ const end=z=>{const L=p.length;if(L<3){if(L)out+='M'+p.map(a=>n(a[0])+' '+n(a[1])).join('L')+(z?'z':'');p=[];return}
+  const cut=(a,b)=>{const q=Math.hypot(b[0]-a[0],b[1]-a[1])||1,k=Math.min(r,q*.46)/q;return[a[0]+(b[0]-a[0])*k,a[1]+(b[1]-a[1])*k]};
+  p.forEach((a,j)=>{if(!z&&(j===0||j===L-1)){out+=(j?'L':'M')+n(a[0])+' '+n(a[1]);return}const s=cut(a,p[(j+L-1)%L]),e=cut(a,p[(j+1)%L]);out+=(j?'L':'M')+n(s[0])+' '+n(s[1])+'Q'+n(a[0])+' '+n(a[1])+' '+n(e[0])+' '+n(e[1])});if(z)out+='z';p=[]};
+ while(i<T.length){const t=T[i];if(/[MLHVzhvl]/.test(t)){c=t;i++;if(c==='z'){if(p.length){[x,y]=p[0];end(1)}continue}if(c==='M'){if(p.length)end(0)}}
+  if(c==='M'||c==='L'){x=+T[i++];y=+T[i++];if(c==='M')c='L'}else if(c==='l'){x+=+T[i++];y+=+T[i++]}else if(c==='H')x=+T[i++];else if(c==='V')y=+T[i++];else if(c==='h')x+=+T[i++];else if(c==='v')y+=+T[i++];else{i++;continue}
+  if(Number.isNaN(x+y))return d;p.push([x,y])}
+ if(p.length)end(0);return out}
+const mjuk=(h,r)=>r?h.replace(/ d="([^"]+)"/g,(_,d)=>` d="${curve(d,r)}"`):h;
 const RIM='style="stroke:var(--rim,#ffe9a3)"';
-function figureG(id,mood,pose){const K='#0c0910',L=COUNTRIES[id]?lf(id):id,f=FACE[L]||FACE.priebus,b=BODY[L]||{},k=b.k||'suit',w=.84+(f.w-15)/9*.38,su=k==='uni'?'#44583f':f.suit||b.su||'#2b3147',tr=k==='blazer'?'#1f2136':k==='skirt'?'#15161d':dim(su,.72),sk=f.sk,X=(n,y)=>`${(n*w).toFixed(1)} ${y}`,I=`stroke="${K}" stroke-width="3.6" stroke-linejoin="miter" stroke-miterlimit="3"`,P=(d,c,x=I)=>`<path d="${d}" fill="${c}" ${x}/>`,ln=(d,c,s,x='')=>`<path d="${d}" fill="none" stroke="${c}" stroke-width="${s}" stroke-linejoin="round" ${x}/>`,sh=(d,o=.72)=>`<path d="${d}" fill="${K}" opacity="${o}"/>`,rim=(d,s=3)=>`<path d="${d}" fill="none" ${RIM} stroke-width="${s}" stroke-linejoin="round"/>`;
+function figureG(id,mood,pose){const K='#0c0910',e0=mildh(),hz=[1.36,1.27,1.18,1.15][e0],L=COUNTRIES[id]?lf(id):id,f=FACE[L]||FACE.priebus,b=BODY[L]||{},k=b.k||'suit',w=.84+(f.w-15)/9*.38,su=dim(k==='uni'?'#44583f':f.suit||b.su||'#2b3147',[1.55,1.28,1,1][e0]>1&&!/^#(c4161c|7a6248|2f7d6f|6b5236)$/.test(f.suit||'')?[1.55,1.28][e0]:1),tr=k==='blazer'?'#1f2136':k==='skirt'?'#15161d':dim(su,.72),sk=f.sk,X=(n,y)=>`${(n*w).toFixed(1)} ${y}`,I=`stroke="${K}" stroke-width="3.6" stroke-linejoin="${e0<2?'round':'miter'}" stroke-miterlimit="3"`,P=(d,c,x=I)=>`<path d="${d}" fill="${c}" ${x}/>`,ln=(d,c,s,x='')=>`<path d="${d}" fill="none" stroke="${c}" stroke-width="${s}" stroke-linejoin="round" ${x}/>`,sh=(d,o=.72)=>`<path d="${d}" fill="${SHC[e0]}" opacity="${(o*SHO[e0]).toFixed(2)}"/>`,rim=(d,s=3)=>`<path d="${d}" fill="none" ${RIM} stroke-width="${s}" stroke-linejoin="round"/>`;
  const A=ARMS[pose||(mood&&MPOSE[mood])||b.p||'side'],robe=k==='robe',R=n=>n.toFixed(1);
  // Armen är två avsmalnande kilar med skarp armbåge
  const arm=([ex,ey,hx,hy,h],s)=>{const S=[s*45*w,-211],E=[ex*w,ey],H=[Math.abs(hx)<32?hx:hx*w,hy],U=(p,q)=>{const d=Math.hypot(q[0]-p[0],q[1]-p[1])||1;return[(q[0]-p[0])/d,(q[1]-p[1])/d]},u=U(S,E),v=U(E,H),g=robe?1.3:1,at=(p,d,a,n)=>`${R(p[0]+d[0]*a-d[1]*n)} ${R(p[1]+d[1]*a+d[0]*n)}`,sd=s<0?1:-1,
@@ -29,6 +42,6 @@ function figureG(id,mood,pose){const K='#0c0910',L=COUNTRIES[id]?lf(id):id,f=FAC
  const fold=b.p==='folder'&&A===ARMS.folder?`<g transform="translate(16 -172) rotate(-9)">${P('M-24 -28h44v58h-44z','#ffd27a')}${P('M-19 -34h34v8h-34z','#fff',`stroke="${K}" stroke-width="2"`)}${sh('M4 -28h16v58H10z',.4)}</g>`:'';
  const crate=A===ARMS.box?`<g>${P('M-46 -196h92v54h-92z','#d9984a')}${sh('M8 -196h38v54H16z',.5)}${P('M-52 -206h104v14h-104z','#f2bd6a')}${ln('M-14 -170h28',K,5)}${P('M-30 -206l-4 -26 12 4 4 22z','#3fb84f')}${P('M6 -206v-20h20v20z','#fff')}</g>`:'';
  const ar=A===ARMS.cross?arm(A[0],-1)+arm(A[1],1):A===ARMS.chin?arm(A[0],-1):arm(A[0],-1)+fold+arm(A[1],1);
- return legs+trunk+rim(robe?`M${X(-47,-219)}L${X(-51,-160)}L${X(-44,-80)}L${X(-52,-4)}`:cut?`M${X(-26,-160)}L${X(-38,-120)}`:`M${X(-35,-150)}L${X(-41,-112)}`)+rim(robe?'':`M${X(-30,-142)}L${X(-26,-86)}L${X(-27,-12)}`,2.400)+ar+`<g class="hdg"><g transform="translate(-37 -300.500) scale(1.150)">${face(id,mood,1)}</g></g>`+(A===ARMS.chin?arm(A[1],1):'')+crate}
+ return mjuk(legs+trunk+rim(robe?`M${X(-47,-219)}L${X(-51,-160)}L${X(-44,-80)}L${X(-52,-4)}`:cut?`M${X(-26,-160)}L${X(-38,-120)}`:`M${X(-35,-150)}L${X(-41,-112)}`)+rim(robe?'':`M${X(-30,-142)}L${X(-26,-86)}L${X(-27,-12)}`,2.400)+ar+`<g class="hdg"><g transform="translate(${-32*hz} ${-224.6-66*hz}) scale(${hz})">${face(id,mood,1)}</g></g>`+(A===ARMS.chin?arm(A[1],1):'')+crate,[11,8,3,0][e0])}
 // h är hur mycket av kroppen som syns, räknat uppifrån: 300 är hela, 190 till höften
 const figure=(id,mood,h=300,pose,w=224)=>`<svg class="fig" viewBox="${-w/2} -314 ${w} ${h+16}" aria-hidden="true"><g class="br">${figureG(id,mood,pose)}</g></svg>`;

@@ -21,8 +21,8 @@
 - `src/desk.js`: skrivbordet, alltså mätarna med nålar, föremålen i nederkanten, affischerna, ansikten som byter min och pilarna på kartan
 - `src/ui.js`, `src/style.css`, `src/shell.html`: kort, telefon och styrning
 - `src/map.json`: världskarta från Natural Earth via world-atlas (fri att använda). `src/us.json`: USA via us-atlas (ISC)
-- `src/figures.js`: helkroppsfigurerna, kantiga med hård skugga och färgat motljus
-- `src/toon.css`: den tecknade stilen. Läggs efter `style.css` och gäller före den
+- `src/figures.js`: helkroppsfigurerna med hård skugga och färgat motljus. `mildh()` och `mjuk()` gör dem runda i början och kantiga mot slutet
+- `src/toon.css`: den tecknade stilen. Läggs efter `style.css` och gäller före den. Färgerna överst är ljusa i steg 0 och 1 och mörka i steg 2 och 3. Använd variablerna (`--tx`, `--hi`, `--ac`, `--wash`) och inte vitt direkt
 - `src/fonts/`: Archivo, Source Serif 4 och Limelight (OFL 1.1, Limelight av Sorkin Type Co) samt Permanent Marker (Apache 2.0)
 - `python3 build.py` bygger `index.html`. Verkliga kort hämtar datum, sammanfattning och källa ur `../research/events.json`.
 - `node sim.js <antal> <första frö> <utfil>` spelar hela världar. `node sim.js slå <filer...>` slår ihop delarna till `src/worlds.json`. `node sim.js prov <antal>` skriver bara ut siffror. En miljon spel tar ungefär en halvtimme på tre kärnor.

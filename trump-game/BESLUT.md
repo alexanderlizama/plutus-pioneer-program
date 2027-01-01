@@ -174,8 +174,10 @@ Senare svar (formulär):
 - **Oförändrat:** allvarliga kort är grå och stilla, utan vind, moln eller guld.
 - **Läsbarhet:** vanlig text ska ha minst 4,5 i kontrast mot det som faktiskt ligger bakom.
 
+- **Ljusare och gladare (byggt):** i steg 0 och 1 är menyerna ljusa med mörk text. Överkanten är himmel, kartan är hav och nederkanten är sandstrand. Valen har klara, glada färger. I steg 2 och 3 slår allt om till mörkt.
+- **Former som hårdnar:** figurer, ansikten och knappar är runda i början och blir kantigare för varje guldsteg. Ögonen blir mindre och skuggorna svartare.
+
 ### Beslutat efter första titten på den tecknade stilen (inte byggt än)
 
-- **Ljusare och gladare:** mer Wind Waker. Ljusare menyer i början, rundare former, mer hav och himmel.
 - **Balans:** förnuftets väg och maktens väg ska kunna ge lika mycket storhet, men på olika sätt. Simuleringarna måste räknas om efter ändringen.
-- **Ordning:** spelet provspelas först. Sedan byggs detta, och därefter 2018.
+- **Spelmekaniken:** jämförd med Slay the Spire, Crusader Kings 3, Civilization och Hades i `SPELMEKANIK.md`. Där finns förslagen på vad som ska byggas.
