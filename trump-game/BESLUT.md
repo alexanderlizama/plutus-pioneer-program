@@ -241,3 +241,10 @@ Sparat till senare, ihop med år 2018: en vändpunkt i mitten av året, långsam
 - Händelserna blir **motståndets drag**. Motståndet är länder som går ihop, rivaler som också tar länder, och hemmafronten.
 - **Olika segrar**, som i Civilization.
 - Gåvor och månadens väg tas bort. Trupper och ICE blir kort. Tornet slås ihop med korten. Byggena är kvar.
+
+### Inläggen och provversionen
+
+- **Inlägg blir kort i handen**, med tre färdiga texter att välja mellan. Det veckovisa inlägget försvinner.
+- **Han skriver ibland själv** klockan tre på natten när egot är sårat. Det syns i förväg.
+- **Stödet kommer i stället** från det du gör på kartan, från massmöten med löften och från presskonferensen.
+- **Provversionen är byggd** som en egen fil, `prototype/kort.html`. Källan ligger i `prototype/kort/` och byggs med `python3 kort/build.py`. Reglerna testas med `node kort/test.js`.

@@ -19,7 +19,7 @@ Jag mätte spelet genom att stänga av ett system i taget i simulerade spel.
 1. **Motståndet visar sitt drag.** Kartan visar vad som händer på fredag, och vem som gör det.
 2. **Du får fem kort på hand (mitt förslag).**
 3. **Du spelar så många du har råd med.** Ett kort används på ett land, på ett hot, eller hemma.
-4. **Du skriver ett inlägg.** Det är gratis och förstärker ett kort **(mitt förslag)**. Hotar du Panama i ett inlägg blir nästa hot mot Panama billigare. Samma sorts inlägg slits fortfarande.
+4. **Väljarna tittar på.** De vill något varje vecka: bråk, lugn, en seger eller en affär. De ser själva på dina kort om de fick det.
 5. **Fredag.** Det du inte har stoppat händer. Länderna du har kostar pengar.
 
 Golf betyder att du hoppar över veckan. Du sparar pengar, men alla andra gör sina drag **(mitt förslag)**.
@@ -49,6 +49,20 @@ Kortleken byggs på tre sätt:
 | Hungary | *How Viktor Did It* | En institution hemma försvagas, utan att det blir en nyhet. |
 | Canada | *Sorry* | Tar bort en fiende ur alliansen. Kan bara spelas en gång. |
 | Sweden | *A Strongly Worded Letter* | Gör ingenting. Alla känner sig bättre. |
+
+## Inläggen
+
+Det veckovisa inlägget försvinner. Det var mest en syssla som fyllde på egot och stödet: utan det klarade bara 14 procent av de simulerade spelen året.
+
+- **Inlägg är kort i handen**, några få och gratis. De är starka, men du vet inte säkert vad de ställer till med.
+- **Du väljer mellan tre färdiga texter** som handlar om det som händer just nu.
+- **Ibland skriver han själv.** När egot är sårat kommer ett inlägg klockan tre på natten, och du får hantera följden. Det syns i förväg på telefonen. Rätt rådgivare kan gömma den.
+
+Stödet från väljarna kommer i stället från tre håll:
+
+- **Det du gör på kartan**, som de reagerar på varje vecka.
+- **Massmöten**, ett dyrare kort. Du lovar något, och löftet kommer tillbaka.
+- **Presskonferensen**, där din talesperson försvarar veckans värsta. Hur det går beror på vem du har anställt.
 
 ## Att ta ett land
 
@@ -91,7 +105,7 @@ Du väljer inte i början. Vägen visar sig av hur du spelar. De ersätter livsm
 |---|---|---|
 | Kartan, stilen och ledarna | Händelser blir motståndets drag | Gåvor |
 | Pengar och Greatness överst | Tornet förstärker kort | Månadens väg |
-| Folkets humör och inlägget | Armén, gardet och ICE blir kort | Skärmen för trupper |
+| Folkets humör | Inläggen blir kort. Armén, gardet och ICE blir kort | Skärmen för trupper |
 | Riksrätten, reglerna och The Files | Rådgivarna ger kort | Ett drag per vecka |
 | Byggena | Livsmålen blir segrar | |
 
@@ -107,7 +121,23 @@ Ett kort som inte ändrar kartan, kortleken eller en fiende får inte vara med. 
 
 ## Så bygger vi
 
-1. **En liten provversion.** Tolv veckor, tio länder och ungefär 25 kort, som en egen fil. Det nuvarande spelet rörs inte.
+1. **En liten provversion. Byggd:** `prototype/kort.html`. Tolv veckor, tio länder och 40 kort, som en egen fil. Det nuvarande spelet rörs inte.
 2. **Du spelar den.** Är det roligt att ta ett land? Gör motståndet ont?
 3. **Mätning.** Tusentals simulerade spel visar om alla fyra vägar går att vinna, och om något kort alltid är bäst.
 4. **Hela 2017 flyttas över**, och det gamla tas bort.
+
+## Provversionen: vad mätningen säger hittills
+
+500 simulerade spel för varje spelstil. En enkel datorspelare följer en enda väg, så en människa bör klara sig bättre.
+
+| Väg | Vinner inom tolv veckor | Länder i snitt |
+|---|---|---|
+| The Empire | 24 % | 3,6 |
+| The Brand | 35 % | 2,5 |
+| The Nobel | 21 % | 3,1 |
+| King for Life | 5 %, och 18 % blir avsatta | 1,8 |
+| Bara skrämma | 1 % | 1,5 |
+
+- **Att bara skrämma räcker inte.** Alliansen växer till nästan fem länder och befriar dem.
+- **King for Life är svårast.** Om den är för svår avgör vi när du har spelat.
+- **Svaga kort:** datorspelaren använder nästan aldrig A Hotel on Top, A Nicer Judge och Split the Map. De kan behöva ändras.
