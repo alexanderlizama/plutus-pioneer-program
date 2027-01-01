@@ -1,12 +1,13 @@
-// node kontroll.js [kort|meny|handelser] : fel, tryckytor, textstorlek, kontrast och spill i tre storlekar
+// node kontroll.js [figurer|kort|meny|handelser] : fel, tryckytor, textstorlek, kontrast och spill i tre storlekar
 const {chromium}=require('playwright'),path=require('path');
-const LAGEN={kort:[[],['.kort[data-k=ships]'],['.kort[data-k=ships]','.kort[data-k=ships]'],['[data-p="1"]'],['[data-p="2"]'],['[data-p="3"]']],
+const LAGEN={figurer:[[],['[data-v="3"]','[data-h=angry]'],['[data-p="1"]']],
+ kort:[[],['.kort[data-k=ships]'],['.kort[data-k=ships]','.kort[data-k=ships]'],['[data-p="1"]'],['[data-p="2"]'],['[data-p="3"]']],
  meny:[[],['[data-v=hur]'],['[data-v=hur]','[data-o=nasta]','[data-o=nasta]','[data-o=nasta]'],['[data-v=mer]'],['[data-p="1"]'],['[data-p="1"]','[data-v=ny]'],['[data-p="2"]'],['[data-p="2"]','[data-v=mer]'],['[data-p="3"]'],['[data-p="3"]','[data-v=hur]']],
  handelser:[0,1,2].flatMap(i=>[[],['[data-v=did]'],['[data-v=did]','[data-o=facit]'],['[data-v=own]'],['[data-v=own]','[data-o=facit]'],['[data-v=skip]']].map(x=>[`[data-p="${i}"]`,...x])).concat([0,1].map(i=>[`[data-p="${i}"]`,'[data-v=did]','[data-o=facit]','[data-o=sen]']))};
-// De här orden har tjock svart kant runt bokstäverna och ligger på bilder. De kollas med ögat
-const KANT='h1,h1 *,header p,#rub *,.sol #rub *,.peng *,#ord,.small *,.min';
-(async()=>{const b=await chromium.launch(),vill=process.argv.slice(2).filter(x=>LAGEN[x]);let summa=0;
- await Promise.all((vill.length?vill:Object.keys(LAGEN)).flatMap(n=>[[390,844],[360,640],[844,390]].map(async([w,h])=>{const c=await b.newContext({viewport:{width:w,height:h},reducedMotion:'reduce',hasTouch:true}),p=await c.newPage(),bad=new Set();p.setDefaultTimeout(5000);p.on('pageerror',e=>bad.add('FEL '+e.message));
+// De här orden har mörk skugga runt bokstäverna och ligger på bilder. De kollas med ögat
+const KANT='h1,h1 *,header p,#rub *,.sol #rub *,.peng *,#ord,.small *,.min,.p-figurer #ned p';
+(async()=>{const b=await chromium.launch({args:['--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist']}),vill=process.argv.slice(2).filter(x=>LAGEN[x]);let summa=0;
+ await Promise.all((vill.length?vill:Object.keys(LAGEN)).flatMap(n=>[[390,844],[360,640],[844,390]].map(async([w,h])=>{const c=await b.newContext({viewport:{width:w,height:h},reducedMotion:'reduce',hasTouch:true}),p=await c.newPage(),bad=new Set();p.setDefaultTimeout(20000);p.on('pageerror',e=>bad.add('FEL '+e.message));
   for(const L of LAGEN[n]){await p.goto('file://'+path.join(__dirname,`prov-${n}.html`));for(const s of L){await p.waitForSelector(s);await p.evaluate(s=>document.querySelector(s).click(),s);await p.waitForTimeout(260)}await p.waitForTimeout(150);
    await p.addStyleTag({content:'#yta *{color:#0000!important;-webkit-text-stroke:0!important;text-shadow:none!important}'.replace('color:','-webkit-text-fill-color:')});const bild=(await p.screenshot()).toString('base64');
    for(const f of await p.evaluate(async([bild,KANT,tag])=>{const I=new Image();I.src='data:image/png;base64,'+bild;await I.decode();const C=document.createElement('canvas');C.width=I.width;C.height=I.height;const X=C.getContext('2d',{willReadFrequently:true});X.drawImage(I,0,0);const ut=[],lum=c=>{const f=c.map(v=>(v/=255)<=.03928?v/12.92:((v+.055)/1.055)**2.4);return .2126*f[0]+.7152*f[1]+.0722*f[2]};

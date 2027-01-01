@@ -1,0 +1,15 @@
+// Prototyp: figurerna. Före och nu bredvid varandra, och alla humör
+{
+const yta=q1('#yta'),VEM=[['trump','Trump'],['mexico','Peña Nieto'],['greenland','Løkke'],['mattis','Mattis'],['panama','Varela'],['priebus','Priebus']],HUM=[['','Lugn'],['happy','Glad'],['angry','Arg'],['scared','Rädd']];
+let vem=0,hum='',före=false,vrid=0,drar=null;
+yta.innerHTML=`<div id="trehall"></div><div id="fore" hidden></div><div id="vilka">${VEM.map((v,i)=>`<button data-v="${i}" aria-pressed="${!i}">${v[1]}</button>`).join('')}</div><div id="ned"><div id="hum">${HUM.map(([k,n],i)=>`<button data-h="${k}" aria-pressed="${!i}">${n}</button>`).join('')}</div><p>Dra för att vrida.</p></div>`;
+const S=T3.scen(q1('#trehall')),{T}=T3;S.lugn=lugnt;S.s.add(T3.himmel('#2b87ee','#c6f0fb'));const hv=T3.hav([[0,0,2.5]]);hv.position.y=-.3;S.s.add(hv);const ön=T3.ö(2.3,.35);ön.position.y=-.35;S.s.add(ön);const pl=T3.palm(2.3);pl.position.set(-1.55,-.06,-.95);S.s.add(pl);for(const[x,y,z,r]of[[-15,7.5,-40,2.4],[9,10,-46,2.8],[22,5.500,-50,2]]){const m=T3.moln(5,r);m.position.set(x,y,z);S.s.add(m)}for(const[x,y,z,f]of[[-1,4.9,-3,.1],[1.5,3.4,-4,.55]])S.s.add(T3.vind(x,y,z,5,f));const skepp=T3.fartyg();skepp.position.set(5.5,-.42,-20);S.s.add(skepp);S.rör.push(t=>{skepp.position.x=7-((t*.25)%18);skepp.rotation.z=.015*Math.sin(t)});
+const F={};function visa(){for(const k in F)F[k].visible=false;const k=VEM[vem][0];if(!F[k]){F[k]=S.figur(MÄN[k])}F[k].visible=true;F[k].userData.sätt(hum,1);F[k].userData.hop=.001;const gm=k==='trump'?`<div class="ft">${trump('color')}</div>`:figure(k,hum,330,'',224);q1('#fore').innerHTML=SKYGAMMAL+gm}
+const SKYGAMMAL=`<svg class="sk" viewBox="0 0 390 600" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path fill="#38a9ec" d="M0 0h390v600H0z"/><path fill="#5cc0f2" d="M0 150h390v450H0z"/><path fill="#8bdcf5" d="M0 300h390v300H0z"/><path fill="#1f9fc9" d="M0 470h390v130H0z"/></svg>`;
+S.passa=(w,h)=>{const lig=w>h,d=lig?9.2:Math.max(9.6,3.5/(.4617*w/h));S.c.position.set(0,2.7,d);S.c.lookAt(0,lig?1.75:1.6,0)};
+S.rör.push((t,dt)=>{const f=F[VEM[vem][0]];if(!f)return;f.rotation.y+=(vrid-f.rotation.y)*Math.min(1,dt*9);const u=f.userData;if(u.hop){u.hop+=dt;const k=u.hop/.5;if(k>=1){u.hop=0;f.scale.set(1,1,1);f.position.y=0}else{const q=Math.sin(k*Math.PI);f.position.y=q*.22*(1-k*.3);f.scale.set(1-.05*Math.cos(k*9)*(1-k),1+.07*Math.cos(k*9)*(1-k),1)}}});
+yta.addEventListener('pointerdown',e=>{if(e.target.closest('button'))return;drar=[e.clientX,vrid]});addEventListener('pointermove',e=>{if(drar)vrid=drar[1]+(e.clientX-drar[0])*.011});addEventListener('pointerup',()=>drar=null);addEventListener('pointercancel',()=>drar=null);
+yta.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.v){vem=+b.dataset.v;vrid=0}else hum=b.dataset.h;for(const x of b.parentNode.children)x.setAttribute('aria-pressed',x===b);visa();ljud('tap')});
+addEventListener('keydown',e=>{if(e.key==='ArrowLeft')vrid-=.35;if(e.key==='ArrowRight')vrid+=.35});
+provrad('figurer',['Nu','Före'],0,i=>{före=!!i;q1('#fore').hidden=!före});visa();S.start();window.__p={S,T3,F}
+}

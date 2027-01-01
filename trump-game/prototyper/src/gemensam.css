@@ -8,7 +8,7 @@ body{font:500 17px/1.45 var(--sans);color:#17344f;background:#25b4dc;-webkit-tex
 #prov{flex:none;display:flex;gap:2px;align-items:center;background:#0c0910;color:#fff;padding:env(safe-area-inset-top) 6px 0 12px;font-size:14px;z-index:50;overflow-x:auto;scrollbar-width:none}#prov b{margin-right:auto;padding-right:10px;white-space:nowrap}#prov button{min-height:44px;min-width:44px;padding:0 9px;color:#d3cedb;font-weight:650;text-align:center;white-space:nowrap}#prov button[aria-pressed=true]{color:#ffd84a;box-shadow:inset 0 -3px 0 #ffd84a}
 #yta{flex:1;min-height:0;position:relative;overflow:hidden;overflow:clip}
 .scn{display:block;width:100%;height:100%}.fig{display:block;overflow:visible}
-.go{display:block;width:100%;min-height:58px;border-radius:18px;background:#d9222e;box-shadow:inset 0 -8px 0 #a80f22;color:#fff;font:400 22px/1.1 var(--disp);text-align:center;padding:10px 22px 16px}.go:active{transform:translateY(2px);box-shadow:inset 0 -5px 0 #a80f22}
+.go{display:block;width:100%;min-height:58px;border-radius:20px;background:#dc2340;box-shadow:inset 0 -7px 0 #a8122c,inset 0 2px 0 #ff6b7c;color:#fff;font:400 22px/1.1 var(--disp);text-align:center;padding:10px 22px 16px}.go:active{transform:translateY(2px);box-shadow:inset 0 -5px 0 #a80f22}
 .ic{width:1.15em;height:1.15em;fill:none;stroke:currentColor;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round;vertical-align:-.2em;flex:none}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}
 .lugn *,.lugn *:before{animation:none!important;transition:none!important}
