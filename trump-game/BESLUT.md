@@ -319,3 +319,45 @@ Sparat till senare, ihop med år 2018: en vändpunkt i mitten av året, långsam
 ## Trumps utseende
 
 Vindhår, kisande ögon och putande mun, rund som en boll, mer orange hud, öppen kavaj med jättelång slips, och mer guld ju mäktigare han blir. Dansen med knytnävarna, dragspelet, tummen upp och armarna i kors. Keps, telefon och tjock svart penna. Läsk och hamburgare valdes bort.
+
+## Omtag av grunden: månaden, åren och kartan (beslutat i formulär, inte byggt)
+
+Ersätter tolvveckorsspelet och "en runda är en vecka hela vägen".
+
+### En runda
+
+- **En runda är en månad.** I kriserna (pandemin, valet 2020, 6 januari, Butler, tullkriget 2025) går det vecka för vecka eller dag för dag.
+- **Ordningen är alltid: händelsen, sedan något hemma, sedan kartan om man vill.**
+- **Händelsen** är verklig och visas som en scen: helskärm, plats och personer, en kort text, en replik och tre val. Man måste välja. Under varje val står det mesta av följden på en kort rad, men inte allt.
+- **Valet** ändrar världen direkt, kan lägga ett bra eller dåligt kort i leken och kan leda till en match hemma direkt.
+- **Hemma** gör man alltid något: bygga, förbereda leken, lugna hemmaplan eller utmana någon där.
+- **King for Life** byggs både av fräcka val som leder till match och av att själv utmana pressen, domstolarna, kongressen och FBI.
+- **Rådgivarna** har åsikter om hela rundan: en om händelsen, den andra om hemma eller kartan. Ibland kan båda bli nöjda.
+
+### Byggen
+
+- Ett bygge i taget, i steg. Man lägger pengar på det några rundor och ser det växa på kartan. Klart ger det en regel för resten av spelet.
+- Muren, flottan (ger ett andra drag), golfklubben i Florida och en egen tv-kanal.
+
+### Kartan
+
+- Ett drag per runda, två om man har byggt för det. Inga trupper.
+- Varje land ger något eget, och ett land blir svagare när man äger grannarna. En hel världsdel ger bonus.
+- Rivalerna tar fortfarande aldrig länder från spelaren.
+- En ny världsdel per kapitel. Asien kommer efter Nordamerika.
+
+### Matchen
+
+- Halvtid finns bara mot stora motståndare: Putin, Xi, Tyskland och årets strid.
+- Nytt: troféer som alltid gäller, skräpkort, samt vanliga och sällsynta kort.
+
+### Åren
+
+- Sju kapitel: 2017, 2018, 2019, 2020, 2021–2024, 2025, 2026. Ett kapitel tar runt 40 minuter och slutar med årets riktiga strid.
+- **Förlorar man årets strid är spelet slut.** Kvar inför nästa försök: nya saker som låses upp, ett kort och boken.
+- **Valet 2020:** förlorar man blir 2021–2024 ett kapitel från Mar-a-Lago. Vinner man sitter man kvar och får påhittade år.
+- **Januari 2025 efter vinst 2020:** man måste bryta regeln för att sitta kvar, annars slutar spelet där med ett betyg.
+- **Till nästa år följer** kartan, byggen, troféer, tio valda kort och vilka som är arga.
+- **The Empire, The Nobel och King for Life** tar hela spelet och kan nås tidigast omkring 2020. Då får man sluta som vinnare eller fortsätta och riskera allt.
+- **Svårighet:** ungefär ett försök av fem når hela vägen för den som spelat några gånger.
+- **Pandemin** spelas på allvar, utan matcher om sjukdomen. Satiren gäller bara det makten säger.
