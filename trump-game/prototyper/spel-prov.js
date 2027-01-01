@@ -1,0 +1,38 @@
+// node spel-prov.js [rike|nobel|kung|allt] [real] [rörelse] [BxH] : spelar spelet.html från menyn till slutet genom att trycka på knapparna.
+// Sidan laddas om gång på gång, mitt i matcher och på lappar. Allt ska finnas kvar. Sedan börjar ett nytt spel med kortet som följde med
+const {chromium}=require('playwright'),fs=require('fs'),path=require('path');(async()=>{const A=process.argv.slice(2),plan=A.find(x=>/^(rike|nobel|kung|allt)$/.test(x))||'rike',real=A.includes('real'),rörelse=A.includes('rörelse'),[w,h]=(A.find(x=>/^\d+x\d+$/.test(x))||'390x844').split('x').map(Number),OM=+(process.env.OM||45),MAX=+(process.env.MAX||100)*1000;
+const src=fs.readFileSync(path.join(__dirname,'match-prov.js'),'utf8'),f=src.slice(src.indexOf('const poäng='),src.indexOf('// En slarvig'));
+const b=await chromium.launch({args:['--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist']}),c=await b.newContext({viewport:{width:w,height:h},hasTouch:true,reducedMotion:rörelse?'no-preference':'reduce'}),p=await c.newPage(),fel=[],log=[],sett={};p.on('pageerror',e=>fel.push(e.stack.slice(0,400)));p.on('console',m=>m.type()==='error'&&fel.push(m.text().slice(0,300)));
+const T0=Date.now(),url='file://'+path.join(__dirname,'spelet.html'),in_=async k=>{await p.waitForSelector(k);await p.evaluate(k=>document.querySelector(k).click(),k)},framme=()=>p.waitForFunction(()=>window.__m&&document.querySelector('#meny').hidden&&!__m.upptagen,null,{timeout:30000});
+const bild=()=>p.evaluate(()=>{const s=__m.s,g=__m.g;return JSON.stringify([s.week,s.money,s.pat,s.great,s.nivå,s.slut,Object.entries(s.land).map(([k,x])=>[k,x.own,x.vän,x.no]),s.leks,s.råd,s.vill,s.real,s.rätt,s.svar,g&&!g.slut&&__m.läge==='match'?[g.who,g.round,g.no,g.pat,g.en,g.skydd,g.temper,g.int,g.hand.map(c=>c.id),g.erbjud]:0])});
+await p.goto(url);await in_('#meny [data-v=ny]');await in_(real?'[data-real]':'#meny [data-o=borja]');await framme();let omstart=0,klar=0;
+while(!klar&&Date.now()-T0<MAX){const res=await p.evaluate(async([f,plan,OM,max])=>{const K=__m.K,bäst=new Function('K','kopia',f+';return bäst')(K,K.kopia),t0=performance.now(),vänta=ms=>new Promise(r=>setTimeout(r,ms)),log=[],sett={};let senast='',lika=0,n=0,match=null;const klicka=s=>{const e=typeof s==='string'?document.querySelector(s):s;if(!e||e.disabled)return 0;e.click();n++;return 1},såg=x=>sett[x]=(sett[x]||0)+1;
+ while(performance.now()-t0<max){await vänta(30);if(!document.querySelector('#meny').hidden)return{log,sett,klar:1};if(__m.upptagen)continue;if(n>=OM)return{log,sett};const s=__m.s,L=__m.läge,ark=document.querySelector('#ark'),nyck=[L,s.week,__m.g&&__m.g.round,__m.g&&__m.g.hand.length,ark&&ark.textContent.slice(0,90),__m.W3.vyn].join();if(nyck===senast){if(++lika>90)return{log:[...log,'FASTNADE '+nyck],sett,klar:1,fast:1}}else{lika=0;senast=nyck}
+  const ty=document.querySelector('#tysta button');if(ty){såg('tyst');klicka(ty);continue}
+  if(document.querySelector('.tips')||/^New\./.test((document.querySelector('#sag')||document.querySelector('#ned p')||{}).textContent||''))såg('tips');
+  if(ark){const q=x=>ark.querySelector(x),h=(q('h2')||{}).textContent||'';
+   if(q('[data-lan]')){såg(__m.g.delar?'näste':'halvtid');klicka([...ark.querySelectorAll('[data-lan]')][n%2]);continue}
+   if(q('[data-fin]')){såg('final');log.push(`FINAL ${s.fin.väg} ${Math.round(s.fin.andel*100)}%, hade ${s.fin.hade.join()||'inget'}: ${[...ark.querySelectorAll('.delar li')].map(x=>x.textContent).join(' / ')}`);klicka([...ark.querySelectorAll('[data-fin]')].sort((a,b)=>s.leks[b.dataset.fin].length-s.leks[a.dataset.fin].length)[0]);continue}
+   if(q('[data-o=arv]')){såg('slut');log.push('SLUT '+h+' | '+ark.textContent.replace(/\s+/g,' ').slice(0,330));klicka(q('[data-o=arv]'));continue}
+   if(q('[data-arv]')||q('[data-o=ingetarv]')){klicka(q('[data-arv]')||q('[data-o=ingetarv]'));continue}
+   if(q('[data-o=facit]')){såg(/That is/.test(h)?'rätt':'fel');klicka(q('[data-o=facit]'));continue}
+   if(q('.segb')){såg('seger');log.push(`   v${s.week} vann `+h);klicka(q('.s-threat')||q('.go'));continue}
+   if(q('[data-ja]')){såg('samtal');klicka(q(`[data-ja="${s.week%2}"]`));continue}
+   if(q('[data-kv]')){const v=plan==='nobel'||plan==='allt'&&s.week%2||s.money<14;klicka(q(`[data-kv="${v?1:0}"]`))||klicka(q('[data-kv="1"]'));såg(v?'vän':'köpt');continue}
+   if(q('[data-f]')){såg('våning');klicka(q('[data-f]'));continue}
+   if(q('[data-o=makt]')&&plan==='kung'&&!q('[data-o=makt]').disabled){såg('makt');klicka(q('[data-o=makt]'));continue}
+   if(q('[data-hm]')){klicka([...ark.querySelectorAll('[data-hm]')].find(x=>s.makt[x.dataset.hm]<2)||q('[data-hm]'));continue}
+   if(q('[data-o=annan]')&&plan==='kung'){klicka(q('[data-o=annan]'));continue}
+   if(q('[data-s]')){const d=q('[data-s=deal]');klicka(plan==='rike'&&s.money<16?q('[data-s=threat]'):d.disabled?q('[data-s=threat]'):d);continue}
+   if(q('[data-h]')){såg('val');const e=s.real&&n%3?ark.querySelectorAll('[data-h]'):[];klicka(e[n%e.length]||q(`[data-h="${n%3}"]`));continue}
+   if(q('.fx .a')&&/had enough/.test(ark.textContent))såg('rådgivare gick');
+   const B=q('[data-o=bort]'),vn=[...ark.querySelectorAll('[data-v]')];if(vn.length)klicka(vn[s.week%2]);else if(q('[data-t]')){såg('bort');klicka(q('[data-t]'))}else if(B&&s.week%5===0)klicka(B);else if(!klicka(q('[data-n],[data-b],.go')))klicka(q('.lat'));continue}
+  if(L==='karta'){const fria=K.LÄNDER.filter(k=>K.kan(s,k)).sort((a,b)=>K.nejet(s,a)-K.nejet(s,b)),hot=K.RIV.find(k=>s.rival[k].mål&&s.rival[k].kvar<2);const vart=s.pat<22?'golf':plan==='kung'||s.pat<32||!fria.length?'hem':hot&&s.week%3===0?hot:plan==='allt'&&s.week%4===3?'hem':fria[0];if(vart==='golf'){klicka('#golf');continue}
+   if(vart==='hem'){if(__m.W3.vyn!=='am')klicka('#vy');else klicka('.ort.hem');continue}if(!document.querySelector(`.ort[data-l=${vart}]`))klicka('#vy');else klicka(`.ort[data-l=${vart}]`);continue}
+  if(L==='match'){if(match!==__m.g){match=__m.g;if(match.med&&match.med.c.råd)såg('rådgivare hjälper');if(match.pl)såg('plats')}const c=bäst(__m.g).c;if(c){const e=()=>document.querySelector(`#hand .k[data-u="${c.u}"]`);klicka(e());await vänta(20);klicka(e())}else klicka('#klar');continue}
+  if(L==='slut'){const m=__m.g;log.push(`   v${s.week} ${m.who} ${m.sort}: ${m.slut>0?'vann':'förlorade'} på ${m.round} rundor`);klicka('#klar')}}return{log,sett}},[f,plan,OM,Math.max(4000,MAX-(Date.now()-T0))]);
+ log.push(...res.log);for(const k in res.sett)sett[k]=(sett[k]||0)+res.sett[k];if(res.fast)fel.push('fastnade');klar=res.klar;if(klar)break;
+ // Ladda om, tryck på Go on, och jämför
+ await p.waitForFunction(()=>!__m.upptagen);const före=await bild();await p.goto(url);if(!await p.$('[data-v=fort]')){fel.push('inget sparat spel efter omladdning');break}await in_('#meny [data-v=fort]');await framme();const efter=await bild();omstart++;if(före!==efter)fel.push(`olika efter omladdning nr ${omstart}: ${före.slice(0,700)} / ${efter.slice(0,700)}`)}
+if(klar&&!fel.length){/* ett nytt spel: kortet följer med */const arv=await p.evaluate(()=>__s.arv);await in_('#meny [data-v=ny]');await in_('#meny [data-o=borja]');await framme();const med=await p.evaluate(a=>!a||Object.values(__m.s.leks).some(l=>l.includes(a)),arv.kort);log.push(`nytt spel: kortet ${arv.namn||'inget'} ${med?'följde med':'SAKNAS'}`);if(!med)fel.push('kortet följde inte med')}
+if(!klar)fel.push('hann inte till slutet');console.log(`${plan}${real?' real':''}${rörelse?' rörelse':''} ${w}x${h}, ${((Date.now()-T0)/1000).toFixed(0)} s, laddade om ${omstart} gånger\n  ${log.join('\n  ')}\n  ${JSON.stringify(sett)}\n  ${fel.length?'FEL '+[...new Set(fel)].join('\n  '):'ok: inga fel'}`);await b.close();process.exitCode=fel.length?1:0})()

@@ -304,6 +304,18 @@ Sparat till senare, ihop med år 2018: en vändpunkt i mitten av året, långsam
 - **Tre sätt att vinna:** The Empire, The Nobel och King for Life. The Brand valdes bort nu. Man ser hela tiden hur långt man har kommit.
 - King for Life skulle enligt ett tidigare beslut lyckas ungefär vart femte försök. I simuleringen lyckas datorn vartannat när den bara satsar på det.
 
+## Första versionen av hela spelet (byggd)
+
+- **En final i vecka tolv** som beror på vägen man är närmast. Förlorar man den är allt borta.
+- **Når man en seger tidigare** kan man sluta som vinnare, eller våga spela vidare till finalen för en större seger.
+- **Två rådgivare som är oense.** De vill olika saker varje vecka. Den man lyssnar på hjälper till i matchen, den andra tröttnar och kan gå.
+- **The Real One:** svaret kommer direkt efter valet, med länken till källan. I det vanliga spelet står det bara i boken.
+- **Tips första gången något är nytt,** en mening. Ingen särskild första vecka.
+- **Till nästa spel följer ett kort man väljer,** och boken. Inget annat låses upp.
+- **En svårighet för alla:** lätt att klara sig, svårt att bli störst. Matcherna var för lätta eller för lika, därför halvtid, platser och hårdare drag.
+- **Ljudet är som förut.**
+- **Spelet skickas som en fil tills vidare,** och publiceras inte.
+
 ## Trumps utseende
 
 Vindhår, kisande ögon och putande mun, rund som en boll, mer orange hud, öppen kavaj med jättelång slips, och mer guld ju mäktigare han blir. Dansen med knytnävarna, dragspelet, tummen upp och armarna i kors. Keps, telefon och tjock svart penna. Läsk och hamburgare valdes bort.

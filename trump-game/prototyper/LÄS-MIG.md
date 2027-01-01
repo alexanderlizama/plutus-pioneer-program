@@ -1,6 +1,8 @@
-# Prototyperna
+# Spelet och prototyperna
 
-Fem små filer som uppdateras var för sig. Spelet rörs inte förrän du säger till.
+**`spelet.html` är hela spelet:** menyn och matcherna i en fil, med sparat spel. Det byggs av samma delar som proven, så det man ändrar i ett prov kommer med.
+
+De fem proven visar en del i taget och uppdateras var för sig.
 
 | Fil | Vad den ska svara på | Behåll om | Släng om |
 |---|---|---|---|
@@ -16,9 +18,11 @@ Den svarta raden överst hör inte till spelet. Där byter man läge.
 
 ## Uppdatera en av dem
 
-    python3 bygg.py kort          # eller figurer, meny, handelser, match. Utan namn byggs alla
+    python3 bygg.py kort          # eller figurer, meny, handelser, match, spel. Utan namn byggs allt
     node kontroll.js kort         # fel, tryckytor, textstorlek, kontrast
     DEL=1/4 node kontroll.js match # en fjärdedel, ungefär en minut. Kör två samtidigt, sedan 3/4 och 4/4
+
+    node spel-prov.js rike        # spelar spelet.html från menyn till slutet och laddar om sidan hela tiden. Också nobel, kung, allt, real, rörelse, 360x640
 
 - Utseendet ligger i `src/<namn>.css`, det som händer i `src/<namn>.js`. Det som delas ligger i `src/gemensam.*`.
 - Regler och texter lånas från `../prototype`. Ändras en text där ändras den här också.
@@ -32,6 +36,10 @@ Den svarta raden överst hör inte till spelet. Där byter man läge.
 - **Tidningen** ligger i `src/match-tidning.js`: en rubrik och en underrad för varje val. **Boken** ligger i `src/bok.js` och hämtar allt från `src/match-data.js`.
 - **Ny händelse i matchen:** en rad i `HEMMA` eller `LAND` i `src/match-data.js`, med tre val i ordningen klokt, fräckt, galet, vilket han gjorde (`han`) och källan. Lägg tre rubriker i `src/match-tidning.js` också. Något där människor dog läggs i `TYST`.
 - **Nytt kort från en händelse:** en rad i `KORT` med `ev:1`, en bild i `src/kortbilder.js`, och kortets namn som `kort` på händelsen.
+- **Halvtid, plats och rådgivare:** `VÄND`, `PLATS` och `RÅD` i `src/match-regler.js`. En ny plats är en rad. Vad siffrorna gör står i kommentaren ovanför.
+- **Finalen:** vem man möter står i `finalen` och `uppställ`, kommittén i `OSLO`, texterna i `FINT`, `SEGT` och `FÖRL` i `src/match.js`.
+- **Sparat spel:** `packa` och `packaupp` i `src/match-regler.js` gör om spelet till text och tillbaka. `src/spel.js` lägger det i webbläsaren. Nytt som ska sparas läggs i `s` eller `g`, då kommer det med av sig själv.
+- **Nytt tips:** en rad i `TIPS` i `src/match.js`.
 - **Nytt menyläge:** en rad i `LAGE` i `src/meny.js`.
 
 ## Det nya utseendet

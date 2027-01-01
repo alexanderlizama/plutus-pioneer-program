@@ -212,9 +212,55 @@ const MOT={
   m:[{h:8,t:'“A source close to the president”'},{g:8,tm:1,t:'They look at their shoes'},{h:6,x:2,t:'Two of them resign'}]},
  kim:{typ:'hem',en:1,ute:1,n:'North Korea',vem:'kim',no:[72],rule:'eko',r:'Shouts as loud as you do',rt:'For every 6 you take off his No in a round, his next move is 1 harder.',hot:{pat:10,t:'North Korea tests a missile. You lose 10 patience'},
   m:[{h:6,t:'He tests something over the sea'},{h:3,g:8,t:'A very long parade'},{h:8,t:'He has looked up a word for you'}]}};
+// Halvtid: när halva deras Nej är borta byter de läge. g ursäkter, tm ilska, q frågor i leken, d färre kort nästa runda, int: de glömmer ditt Interest. m: dragen från nästa runda
+const VÄND={
+ panama:{t:'He stops smiling',g:8,m:[{h:10,t:'He asks you to pay the fee'},{h:4,x:3,t:'Three ships blow their horns'},{h:7,g:7,t:'He tells you about 1999'}]},
+ greenland:{t:'He puts on a warmer jacket',g:10,m:[{h:13,t:'“It is still not for sale”'},{h:7,g:8,t:'The ice cracks a little'},{h:9,q:1,t:'He reads you a letter from Denmark'}]},
+ mexico:{t:'He has heard about the wall',tm:2,m:[{h:11,t:'He sends you the bill'},{h:6,x:2,t:'“No,” in both languages'},{h:9,g:8,t:'He calls Canada'}]},
+ canada:{t:'He rolls up his sleeves',g:9,m:[{h:9,g:6,t:'“I am really very sorry”'},{h:5,x:3,t:'A tariff on ketchup'},{h:14,t:'He isn’t sorry any more'}]},
+ uk:{t:'She starts again from the beginning',g:12,m:[{h:10,g:6,t:'“Let me be very clear”'},{h:13,t:'She isn’t very clear'},{h:6,x:2,t:'Two of her ministers leave the room'}]},
+ france:{t:'He loosens his tie',tm:1,q:1,m:[{h:5,x:3,t:'He takes your hand again'},{h:12,t:'He explains it, in better English than yours'},{g:12,h:5,t:'He looks at himself in the window'}]},
+ germany:{t:'She takes out a second folder',d:1,g:5,m:[{h:14,t:'She reads page one'},{h:7,x:2,t:'She reads page two'},{h:9,d:1,t:'She asks if you have read it'}]},
+ sweden:{t:'They vote about it',g:10,m:[{h:10,t:'Everybody votes for a longer meeting'},{h:5,x:2,g:5,t:'It is time for coffee'},{h:12,t:'They have written it down. All of it'}]},
+ putin:{t:'He takes off his watch',tm:2,m:[{h:15,t:'He tells you what you had for breakfast'},{h:6,x:3,t:'Your phone starts to talk'},{h:10,g:9,t:'“What email?”'}]},
+ xi:{t:'He orders more tea',int:1,g:8,m:[{h:14,t:'He shows you who owns the chair'},{g:12,h:5,t:'He has a plan for the next hundred years'},{h:6,x:3,t:'Three more ships come in'}]},
+ press:{t:'They have got hold of a paper',q:2,m:[{h:4,x:3,t:'Everybody shouts at once'},{h:12,t:'They read the paper out loud'},{h:8,q:1,t:'“Is this your handwriting?”'}]},
+ courts:{t:'She takes off her glasses',d:1,g:6,m:[{h:13,t:'She reads the small print to you'},{h:7,g:8,t:'Another judge agrees with her'},{h:7,d:1,t:'She asks for the original'}]},
+ congress:{t:'Somebody starts a clock',g:10,m:[{h:14,t:'He talks for eleven hours'},{h:9,g:6,t:'They send it to a committee'},{h:7,x:2,t:'Two of them want a bridge'}]},
+ fbi:{t:'They open another folder',tm:1,q:1,m:[{h:12,t:'It is a photo of you'},{h:7,x:2,t:'They ask the same thing again, slower'},{h:9,g:6,t:'They ask for a glass of water, and your fingerprints'}]},
+ staff:{t:'Somebody has recorded it',tm:2,m:[{h:11,t:'You hear your own voice in a phone'},{h:7,x:2,t:'Two more resign, in the same letter'},{h:8,g:8,t:'They all go to lunch at the same time'}]},
+ kim:{t:'He puts on his glasses',tm:2,m:[{h:10,t:'He shows you a button'},{h:4,x:3,t:'He tests three more'},{h:7,g:9,t:'He has made a film about you'}]}};
+for(const k in VÄND)Object.assign(MOT[k],{vänd:VÄND[k],m2:VÄND[k].m});
+// Platsen: var mötet blir den här veckan. Ändrar reglerna för båda. hem/ute: bara hemma eller bara borta
+const PLATS={
+ tv:{n:'On live television',t:'From your fourth card each round, every card takes 4 more. Their moves are 2 harder.',sen:4,h:2},
+ plan:{n:'On your plane',t:'You get 1 more energy every round, but one card less.',en:1,kort:-1,ute:1},
+ lunch:{n:'Over a very long lunch',t:'Their No starts 16 lower, but you lose 3 patience every round.',no:-16,pat:3},
+ lur:{n:'On the phone',t:'You get one card more every round, but your blocks block 2 less.',kort:1,skin:-2,ute:1},
+ park:{n:'In a rose garden',t:'Nobody gets angrier here, but they start with 14 excuses.',lugn:1,g:14},
+ natt:{n:'At three in the morning',t:'Everybody is tired. It is late from round four, not from round six.',sent:-2},
+ scen:{n:'In front of ten thousand people',t:'You are angry from the start, and you stay angry.',hum:'arg'},
+ golf:{n:'On your own golf course',t:'You are happy from the start, and you stay happy. Their No starts 12 higher.',hum:'glad',no:12,ute:1},
+ jurist:{n:'With eleven lawyers in the room',t:'Everything they do is 3 softer. Everything you do takes 2 less.',h:-3,mer:-2},
+ regn:{n:'Outside, in the rain',t:'Your cards take 3 more. Their moves are 3 harder.',h:3,mer:3}};
+// Rådgivarna. De är samma personer som korten. vill: vad de kan önska sig, med egna ord. går: vad som händer när de har fått nog
+const RÅD={
+ bannon:{vill:{hota:'Scare somebody. I don’t care who.',hem:'Stay at home. Fight somebody you know.',rival:'Look one of the big ones in the eye.',golf:'Do nothing. They hate that.'},går:'He takes his shirts, and talks to a man who writes books'},
+ jared:{vill:{deal:'Somebody wants to make a deal. I have a folder.',ute:'You should travel. I have a friend there.',golf:'Take a week off. I can do all of it.'},går:'He leaves the folder. It is empty'},
+ ivanka:{vill:{deal:'Be nice to somebody. They take better photos.',golf:'You look tired. Go and play golf.',eu:'Europe is so pretty this time of year.'},går:'She says that she was never in the room'},
+ mattis:{vill:{deal:'Talk to somebody. Please use your inside voice.',rival:'Worry about the big ones first.',ute:'We have friends out there. Go and say hello.'},går:'He leaves a letter. You ask somebody to read it to you'},
+ kellyanne:{vill:{hem:'Stay at home. Say it on television.',hota:'Be tough with somebody. I’ll explain it later.',golf:'Say nothing for a week. I have enough to explain.'},går:'She calls it something else'},
+ sean:{vill:{golf:'Please play golf. I need one normal week.',deal:'Could we do something that I can explain?',hem:'They are all out there. Somebody has to talk to them.'},går:'You can see him behind a bush, and then you can’t'},
+ pence:{vill:{hem:'Somebody at home needs to hear from you.',ute:'The rest of the world is waiting, sir.',golf:'Rest, sir. I will stand here.'},går:'He looks at you one last time. It takes eleven minutes'}};
+// Finalen. Kommittén i Oslo är påhittad. Länderna och makten hemma lånas från kartan
+const OSLO=[{n:'The one with the list',vem:'oslo1',hon:1,no:88,rule:'arkiv',r:'Has read everything you have written',rt:'The second time you play the same card, it only takes half off her No.',m:[{h:8,t:'She reads you something from 1987'},{h:4,x:3,t:'She has underlined three words'},{h:11,t:'She turns the page'}]},
+ {n:'The one who waits',vem:'oslo2',en:1,no:100,rule:'tyst',r:'Likes silence',rt:'Every energy you don’t use takes 8 off his No when the round is over.',m:[{h:9,t:'He looks at the clock'},{h:12,t:'He says nothing'},{h:6,g:8,t:'He pours water, very slowly'}]},
+ {n:'The one in the middle',vem:'oslo3',hon:1,no:104,rule:'lagom',r:'Doesn’t like it when people push',rt:'Your cards can’t take more than 20 off her No in one round.',m:[{h:10,t:'“And what about the peace?”'},{h:7,g:7,t:'She writes something, and covers it with her hand'},{h:14,t:'She closes the envelope'}]}];
+Object.assign(MOT,{empire:{typ:'final',ute:1,n:'The world',vem:'merkel',no:[102,118,134],m:[]},nobel:{typ:'final',n:'The committee',vem:'oslo1',no:[0],m:[]},kung:{typ:'final',n:'All three',vem:'domare',no:[205],m:[]}});
+const FINAL={empire:['deal','threat','show'],nobel:['deal','show'],kung:['show']},MAKTEN=['press','courts','congress'];
 const SORT={deal:{n:'The Deal',k:'Slow. It builds up.'},threat:{n:'The Threat',k:'Hard. They get angrier.'},show:{n:'The Show',k:'Many cards at once.'}};
 // Kartans tal. växer: så mycket svårare blir alla för varje vecka. rike: och för varje land man redan äger. ally: och varje gång man har hotat eller förlorat
-const MAX=45,HAND=5,EN=3,VECKOR=12,TAL={sent:6,sentNo:12,sentPat:4,/* efter runda sex är det sent och alla vill hem: så mycket av deras Nej och av ditt tålamod varje runda */växer:.085,rike:.2,ally:2,lön:8,drift:{deal:3,threat:4},vän:1,/* varje vän handlar för så många miljarder i veckan */vänner:.2,/* och alla andra vill ha mer än den förra fick */makt:3,/* så mycket svårare blir alla hemma för varje bit makt man har tagit */riv:10};
+const MAX=45,HAND=5,EN=3,VECKOR=12,TAL={sent:6,sentNo:12,sentPat:4,/* efter runda sex är det sent och alla vill hem: så mycket av deras Nej och av ditt tålamod varje runda */växer:.085,rike:.2,ally:2,lön:8,drift:{deal:3,threat:4},vän:1,/* varje vän handlar för så många miljarder i veckan */vänner:.2,/* och alla andra vill ha mer än den förra fick */makt:2,/* så mycket svårare blir alla hemma för varje bit makt man har tagit */riv:10,mod:.32,/* från vecka två slår alla så mycket hårdare, */hårt:.055,/* och så mycket till för varje vecka */trött:3,/* så många gånger tål en rådgivare att inte bli hörd */bok:6,golfråd:8,långt:.7/* så mycket svårare är finalen om man inte alls är framme */};
 const rnd=s=>{s.r=(s.r+0x6D2B79F5)|0;let t=Math.imul(s.r^s.r>>>15,1|s.r);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296};
 const blanda=(s,a)=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(rnd(s)*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
 // Ett starkare kort: offer+a tar mer, offer+b gör något annat
@@ -224,12 +270,12 @@ function mera(q){const o={...q,plus:1};if(o.hit)o.hit=o.x?o.hit+1:Math.ceil(o.hi
 const andra=(k,q)=>({...q,plus:1,...(ANDRA[k]||(q.c>1?{skin:(q.skin||0)+7}:q.c?{draw:(q.draw||0)+1}:{skin:(q.skin||0)+4}))});
 const kort=id=>{const k=bas(id);return id===k?KORT[k]:SPAR[id]||(SPAR[id]=id.endsWith('b')?andra(k,KORT[k]):mera(KORT[k]))};
 // Nytt kommer lite i taget: veckan då varje sorts kort först kan dyka upp, och då Trump börjar få känslor
-const typ=q=>q.vem?'med':q.stay?'stay':q.om||q.lik?'kedja':'',FRÅN={kedja:1,stay:3,med:4,humör:3};
+const typ=q=>q.vem?'med':q.stay?'stay':q.om||q.lik?'kedja':'',FRÅN={kedja:1,stay:3,med:4,humör:3,halv:2,plats:2,råd:2};
 // --- Kartan: vilka som är grannar. Man når ett land när man har tagit en granne, eller blivit vän med den. De i ÖPPNA når man från början
 const ÖPPNA=['canada','mexico','panama'],GRANNAR={canada:['greenland','uk'],mexico:['panama','france'],panama:['mexico','france'],greenland:['canada','uk','sweden'],uk:['canada','greenland','france'],france:['mexico','panama','uk','germany'],germany:['france','sweden'],sweden:['germany','greenland']};
 const LÄNDER=Object.keys(MOT).filter(k=>MOT[k].typ==='land'),RIV=['xi','putin'];
 // Greatness: varje nivå ger en våning i tornet, och ett kort eller en regel att välja
-const NIVÅ=[8,20,36,54,75,100],GR={vann:3,tog:8,vän:6,stor:3,rival:6,förlust:-3};
+const NIVÅ=[8,20,36,54,75,100],GR={vann:3,tog:8,vän:6,stor:3,rival:6,rätt:2,förlust:-3};
 // De tre sätten att vinna. fred: så många veckor sedan man senast hotade någon
 // empire: länder utom Amerika. Med Amerika är det fem av nio, alltså mer än halva kartan. pris: vad en bit makt kostar
 const VINST={empire:4,vänner:5,fred:6,makt:2,pris:20},KUNG=['press','courts','congress','fbi'];
@@ -237,8 +283,8 @@ const RIVAL={från:{xi:3,putin:4},tid:4};
 // --- Kampanjen: tolv veckor på kartan. Varje spel drar sina egna händelser ur högen, och lägger dem i datumordning
 // D: {HEMMA, LAND, NYTT, TYST} ur match-data.js. Varje motståndare hemma kommer minst en gång och högst tre
 const HEMMA=()=>Object.keys(MOT).filter(k=>MOT[k].typ==='hem');
-function planera(s,D){const tre=()=>blanda(s,[0,1,2]);if(!D)return Array.from({length:VECKOR},(_,i)=>({lands:[],hem:{who:HEMMA()[i%HEMMA().length]}}));
- const H=blanda(s,D.HEMMA),val=[],n={},ta=e=>{val.push(e);n[e.who]=(n[e.who]||0)+1};for(const k of HEMMA()){const e=H.find(x=>x.who===k);if(e)ta(e)}for(const e of H)if(val.length<VECKOR&&!val.includes(e)&&n[e.who]<3)ta(e);
+function planera(s,D){const tre=()=>blanda(s,[0,1,2]);if(!D)return Array.from({length:VECKOR-1},(_,i)=>({lands:[],hem:{who:HEMMA()[i%HEMMA().length]}}));
+ const H=blanda(s,D.HEMMA),val=[],n={},ta=e=>{val.push(e);n[e.who]=(n[e.who]||0)+1};for(const k of HEMMA()){const e=H.find(x=>x.who===k);if(e)ta(e)}for(const e of H)if(val.length<VECKOR-1&&!val.includes(e)&&n[e.who]<3)ta(e);
  const P=val.sort((a,b)=>a.d<b.d?-1:1).map(hem=>({hem,ordn:tre()})),när=d=>P.findIndex(x=>x.hem.d>=d);
  // Det som händer i ett land, och nyheterna, hamnar i den vecka där datumet passar. Högst två länder och en nyhet i veckan
  for(const x of P)x.lands=[];for(const e of blanda(s,D.LAND)){const i=när(e.d);if(i>=0&&P[i].lands.length<2&&!P[i].lands.some(x=>x.e.who===e.who))P[i].lands.push({e,ordn:tre()})}
@@ -250,11 +296,29 @@ const vänner=s=>LÄNDER.filter(k=>s.land[k].vän),pipar=s=>KUNG.reduce((a,k)=>a
 // Når man landet, och är det ledigt för en rival
 const öppen=(s,k)=>ÖPPNA.includes(k)||LÄNDER.some(x=>GRANNAR[x].includes(k)&&(s.land[x].own||s.land[x].vän)),fri=(s,k)=>!s.land[k].own&&!s.land[k].vän&&!s.land[k].riv,kan=(s,k)=>!s.land[k].own&&!s.land[k].riv&&öppen(s,k),aktiv=(s,k)=>s.week>=RIVAL.från[k];
 // Det som händer i ett land: veckan då det hände och veckan efter
+// The Real One: ett svar räknas en gång, när man ger det. Sedan ligger det fast
+const svara1=(s,ev,i)=>{const S=s.svarat=s.svarat||{};if(S[ev.id]!==undefined)return;S[ev.id]=i;s.svar++;if(i===ev.han)s.rätt++};
+// Varje match har en fråga i The Real One. Har landet ingen egen händelse gäller frågan det som händer hemma den veckan (bara: den ändrar inget i matchen)
+const frågan=(s,k)=>{const x=händelse(s,k);if(x||!s.real)return x;const W=veckan(s);return s.använt[W.hem.id]?null:{e:W.hem,ordn:W.ordn,bara:1}};
 const händelse=(s,k)=>{for(const i of[s.week-1,s.week-2]){const x=s.plan[i]&&s.plan[i].lands.find(x=>x.e.who===k&&!s.använt[x.e.id]);if(x)return x}return null};
-const nytt=(seed,D)=>{const s={r:seed|0||1,week:1,money:24,pat:MAX,leks:{deal:START.deal.slice(),threat:START.threat.slice(),show:START.show.slice()},land:Object.fromEntries(Object.keys(MOT).filter(k=>MOT[k].typ==='land').map(k=>[k,{own:0,steg:0,arg:0,mad:0}])),ally:0,slut:0,vunna:0,förl:0,val:null,lika:0,mött:{}};s.plan=planera(s,D);Object.assign(s,{great:0,nivå:0,tagna:[],regler:[],använt:{},fred:0,hotat:0,lugn:0,makt:Object.fromEntries(KUNG.map(k=>[k,0])),seger:{},rival:Object.fromEntries(RIV.map(k=>[k,{mål:null,kvar:0,har:[]}]))});
+const nytt=(seed,D,O={})=>{const s={r:seed|0||1,week:1,money:24,pat:MAX,leks:{deal:START.deal.slice(),threat:START.threat.slice(),show:START.show.slice()},land:Object.fromEntries(Object.keys(MOT).filter(k=>MOT[k].typ==='land').map(k=>[k,{own:0,steg:0,arg:0,mad:0}])),ally:0,slut:0,vunna:0,förl:0,val:null,lika:0,mött:{}};s.plan=planera(s,D);Object.assign(s,{great:0,nivå:0,tagna:[],regler:[],använt:{},fred:0,hotat:0,lugn:0,makt:Object.fromEntries(KUNG.map(k=>[k,0])),seger:{},rival:Object.fromEntries(RIV.map(k=>[k,{mål:null,kvar:0,har:[]}]))});
  // Tre samtal per spel, från den ena eller den andra. Varje gång lovar de något nytt
- const G=blanda(s,['pengar','tålamod','lugn','hjälp']),V=[4,7,10].map(v=>v+Math.floor(rnd(s)*2));s.samtal=Object.fromEntries(V.map((v,i)=>[v,{who:RIV[(i+V[0])%2],ger:G[i]}]));return s};
-const veckan=s=>s.plan[Math.min(s.week,VECKOR)-1],hemma=s=>veckan(s).hem.who,ägda=s=>Object.keys(s.land).filter(k=>s.land[k].own);
+ const G=blanda(s,['pengar','tålamod','lugn','hjälp']),V=[4,7,10].map(v=>v+Math.floor(rnd(s)*2));s.samtal=Object.fromEntries(V.map((v,i)=>[v,{who:RIV[(i+V[0])%2],ger:G[i]}]));
+ // Varje spel börjar med ett eget kort i varje lek, och kortet man tog med sig från förra spelet
+ for(const l in s.leks)s.leks[l].push(blanda(s,Object.keys(KORT).filter(k=>KORT[k].s===l&&KORT[k].r===1&&!typ(KORT[k])))[0]);if(O.arv&&KORT[bas(O.arv)]){s.arv=O.arv;for(const l in s.leks)if([l,'all'].includes(KORT[bas(O.arv)].s))s.leks[l].push(O.arv)}
+ Object.assign(s,{real:O.real?1:0,rätt:0,svar:0,gått:[],råd:blanda(s,Object.keys(RÅD)).slice(0,2).map(k=>({k,sur:0})),vill:[],plats:{},gjort:null,fin:null});ordna(s);return s};
+// Det som dras på nytt varje vecka: var mötena blir, och vad rådgivarna vill
+function ordna(s){s.plats={};if(s.week>=FRÅN.plats)for(const k in MOT)if(MOT[k].typ!=='final'&&rnd(s)<.6)s.plats[k]=blanda(s,Object.keys(PLATS).filter(x=>!PLATS[x].ute||MOT[k].typ!=='hem'))[0];s.vill=s.week>=FRÅN.råd?önska(s):[]}
+const EU=['uk','france','germany','sweden'],VILL={hota:a=>a.sort==='threat',deal:a=>a.sort==='deal',hem:a=>a.typ==='hem',golf:a=>a.typ==='golf',rival:a=>a.typ==='rival',ute:a=>a.typ==='land',eu:a=>EU.includes(a.who)};
+// Allt man kan göra den här veckan. Två önskningar går ihop bara om det inte finns något som gör båda nöjda
+const allt=s=>[{typ:'golf'},...(KUNG.every(k=>fulla(s,k))?[]:[{typ:'hem',who:hemma(s),sort:'show'}]),...LÄNDER.filter(k=>kan(s,k)).flatMap(who=>['deal','threat'].map(sort=>({typ:'land',who,sort}))),...RIV.filter(k=>aktiv(s,k)).flatMap(who=>['deal','threat','show'].map(sort=>({typ:'rival',who,sort})))];
+function önska(s){const A=allt(s),L=s.råd.map(r=>blanda(s,Object.keys(RÅD[r.k].vill)).filter(v=>A.some(VILL[v])));if(L.length<2)return L.map(x=>x[0]);for(const a of L[0])for(const b of L[1])if(!A.some(x=>VILL[a](x)&&VILL[b](x)))return[a,b];return[L[0][0],null]}
+// Vem blir nöjd av det man gör? -1: ingen
+const följer=(s,a)=>s.vill.findIndex(v=>v&&a&&VILL[v](a));
+// Veckan är slut: den som fick som den ville lugnar sig, den andra blir surare. Har någon fått nog går den, och det kostar
+function rådslag(s,ut){ut.gick=[];if(!s.vill.length)return;const i=följer(s,s.gjort);s.råd.forEach((r,j)=>{r.sur=j===i?Math.max(0,r.sur-1):r.sur+1});ut.nöjd=i>=0?s.råd[i].k:null;for(const r of s.råd.slice())if(r.sur>=TAL.trött){s.råd.splice(s.råd.indexOf(r),1);s.gått.push(r.k);s.money=Math.max(0,s.money-TAL.bok);for(const l in s.leks)s.leks[l]=s.leks[l].filter(x=>bas(x)!==r.k);ut.gick.push(r.k)}
+ while(s.råd.length<2){const k=blanda(s,Object.keys(RÅD).filter(k=>!s.gått.includes(k)&&!s.råd.some(r=>r.k===k)))[0];if(!k)break;s.råd.push({k,sur:0});(ut.kom=ut.kom||[]).push(k)}}
+const veckan=s=>s.plan[Math.min(s.week,s.plan.length)-1],hemma=s=>veckan(s).hem.who,ägda=s=>Object.keys(s.land).filter(k=>s.land[k].own);
 // Köpta länder är billiga att behålla. Skrämda är dyra
 const drift=s=>ägda(s).reduce((a,k)=>a+(s.land[k].hot?TAL.drift.threat:TAL.drift.deal),0);
 const nyhet=(s,k)=>{const n=veckan(s).nytt;return n&&n.who===k?n.no:0};
@@ -263,20 +327,37 @@ const pris=(s,k,sort)=>sort==='deal'?MOT[k].pris||0:0;
 // Pengar i förväg: varje påse gör deras nej lägre innan matchen börjar
 const PÅSE={m:8,no:12,max:3};
 // --- Matchen
-function start(s,who,sort,val){const M=MOT[who],L=s.land[who],no=nejet(s,who);const g={who,sort,M,no,noMax:no,pat:s.pat,skydd:0,temper:(L?L.arg+Math.floor(s.ally/2):0),int:0,fear:0,skin:0,en:0,round:0,hand:[],drag:[],disc:[],borta:[],spelat:[],träff:0,dbl:0,dblDrag:0,färre:0,m:0,nr:0,slut:0,s,steg:Math.floor((s.week-1)/4),arkiv:[],tagit:0,läckt:null,bord:[],med:null,lagda:[],känslor:s.week>=FRÅN.humör?1:0,hum:'',gratis:ger(s,'gratis')};if(sort==='threat'&&M.typ!=='hem')s.hotat=1;
+function start(s,who,sort,val){const F=MOT[who].typ==='final'?uppställ(s,who):null,M=F?F[0]:MOT[who],L=s.land[who],no=F?F[0].no:nejet(s,who),pl=s.plats[who]||null,p=pl?PLATS[pl]:{};const g={who,sort,M,no,noMax:no,pat:s.pat,skydd:0,temper:(L?L.arg+Math.floor(s.ally/2):0),int:0,fear:0,skin:0,en:0,round:0,hand:[],drag:[],disc:[],borta:[],spelat:[],träff:0,dbl:0,dblDrag:0,färre:0,m:0,nr:0,slut:0,s,steg:Math.floor((s.week-1)/4),arkiv:[],tagit:0,läckt:null,bord:[],med:null,lagda:[],känslor:s.week>=FRÅN.humör?1:0,hum:'',gratis:ger(s,'gratis'),pl,p,vänt:0,erbjud:null,del:0,delar:F,snurr:who==='kung'?1:0};s.gjort={typ:MOT[who].typ,who,sort};if(p.no){g.no+=p.no;g.noMax=g.no}if(p.g)g.skydd+=p.g;if(p.hum){g.hum=p.hum;g.fast=g.känslor=1}if(F)s.pat=g.pat=MAX;if(sort==='threat'&&M.typ!=='hem')s.hotat=1;if(s.week>1&&!F)g.nr=Math.floor(rnd(s)*M.m.length);
  if(val&&val.påsar){s.money-=val.påsar*PÅSE.m;g.no-=val.påsar*PÅSE.no}
- const e=val&&val.ev?val.ev.v[val.i].e:null;s.val=e?{ev:val.ev,i:val.i}:null;if(e)s.använt[val.ev.id]=1;g.drag=blanda(s,s.leks[sort].map((id,i)=>({id,u:i})));
+ const e=val&&val.ev?val.bara?{}:val.ev.v[val.i].e:null;s.val=e?{ev:val.ev,i:val.i}:null;if(e)s.använt[val.ev.id]=1;g.drag=blanda(s,s.leks[sort].map((id,i)=>({id,u:i})));
  // Valet före matchen ändrar hur den börjar
- if(e){if(e.no){g.no+=e.no;g.noMax=Math.max(g.noMax,g.no)}if(e.temper)g.temper+=e.temper;if(e.en)g.extra=e.en;if(e.kort)g.färre=-e.kort;if(e.int)g.int=e.int;if(e.fear)g.fear=e.fear;if(e.m)s.money=Math.max(0,s.money+e.m)}
+ if(e){if(e.no){g.no+=e.no;g.noMax=Math.max(g.noMax,g.no)}if(e.temper)g.temper+=e.temper;if(e.en)g.extra=e.en;if(e.kort)g.färre=-e.kort;if(e.int)g.int=e.int;if(e.fear)g.fear=e.fear;if(e.m)s.money=Math.max(0,s.money+e.m);if(s.real){svara1(s,val.ev,val.i);if(val.i===val.ev.han){g.rätt=1;g.extra=(g.extra||0)+RÄTT.en}}}
+ g.halva=g.no/2;
  // Våningarna i tornet som gäller från första rundan
- g.extra=(g.extra||0)+ger(s,'en');runda(g);g.skin+=(e&&e.skin||0)+ger(s,'skin');return g}
+ g.extra=(g.extra||0)+ger(s,'en');
+ // Den rådgivare som fick som den ville står bredvid från början. I finalen kommer båda: en i taget
+ const rådg=(k,i)=>({c:{id:k,u:'råd'+i,råd:1},hp:KORT[k].hp,max:KORT[k].hp});if(F){const R=s.råd.map((r,i)=>rådg(r.k,i));g.med=R[0]||null;g.reserv=R[1]||null}else{const i=följer(s,s.gjort);if(i>=0&&s.råd[i])g.med=rådg(s.råd[i].k,i)}
+ runda(g);g.skin+=(e&&e.skin||0)+ger(s,'skin')+(g.rätt?RÄTT.skin:0);return g}
+// The Real One: har man gissat rätt börjar man starkare
+const RÄTT={en:2,skin:10};
+// Finalen. The Empire och The Nobel: tre i tur och ordning, var och en med sitt Nej. King for Life: alla tre samtidigt om ett Nej, och de turas om
+const andel=s=>{const m=mål(s);return{empire:Math.min(1,m.empire[0]/m.empire[1]),nobel:Math.min(1,m.nobel[0]/m.nobel[1])*(.5+.5*m.nobel[2]/m.nobel[3]),kung:m.kung[0]/m.kung[1]}};
+const finalen=s=>{const a=andel(s),väg=Object.keys(a).sort((x,y)=>a[y]-a[x]||(s.seger[y]||0)-(s.seger[x]||0))[0],arg=k=>(s.land[k].mad?2:0)+(s.land[k].riv?-1:0)+s.land[k].steg,L=LÄNDER.filter(k=>!s.land[k].own&&!s.land[k].vän).sort((x,y)=>arg(y)-arg(x)),R=RIV.filter(k=>aktiv(s,k)).sort((x,y)=>s.rival[y].har.length-s.rival[x].har.length);return{väg,andel:a[väg],hade:Object.keys(s.seger),vem:väg==='empire'?[...L.slice(0,2),...R,...L.slice(2)].slice(0,3):väg==='kung'?MAKTEN:[0,1,2]}};
+const uppställ=(s,väg)=>{const f=s.fin||finalen(s),x=1+TAL.långt*(1-f.andel);return f.vem.map((k,i)=>({...(väg==='nobel'?OSLO[k]:MOT[k]),typ:'final',who:k,no:Math.round((väg==='kung'?MOT.kung.no[0]:väg==='empire'?MOT.empire.no[i]:OSLO[k].no)*x)}))};
+const avgör=(s,g)=>{const vann=g.slut>0,f=s.fin,v=f.väg;s.slut=1;s.pat=g.pat;f.vann=vann;f.störst=vann&&f.hade.length>0;if(vann){s.seger[v]=s.seger[v]||s.week;s.vunna++;/* de som kom för att säga nej åker hem som dina */if(v==='empire')for(const k of f.vem)if(s.land[k]&&!s.land[k].vän)s.land[k].own=1;s.great=Math.min(100,s.great+15)}else{s.seger={};s.förl++}return f};
+// Halvtid, och när en i finalen är klar: man får välja ett av två kort som bara gäller den här matchen. Ett från leken, ett från en annan
+function låna(g){const s=g.s,har=new Set([...g.hand,...g.drag,...g.disc,...g.lagda,...g.borta,...g.bord,...(g.med?[g.med.c]:[])].map(c=>bas(c.id))),f=egen=>Object.keys(KORT).filter(x=>{const q=KORT[x],y=typ(q);return q.r&&(egen?q.s===g.sort||q.s==='all':q.s!==g.sort&&q.s!=='all')&&(!y||s.week>=FRÅN[y])&&!har.has(x)&&!(q.vem&&(s.gått.includes(x)||s.råd.some(r=>r.k===x)))});g.erbjud=[blanda(s,f(1))[0],blanda(s,f(0))[0]].filter(Boolean)}
+const lånar=(g,id)=>{if(!g.erbjud||!g.erbjud.includes(id))return 0;g.hand.push({id,u:'lån'+g.round+'-'+g.del});g.erbjud=null;return 1};
+function halvtid(g){if(g.vänt||g.slut||g.no>g.halva||g.s.week<FRÅN.halv||g.delar&&!g.snurr)return 0;g.vänt=1;if(!g.snurr){const v=g.M.vänd;if(v.g)g.skydd+=v.g;if(v.tm&&!g.p.lugn)g.temper+=v.tm;if(v.int)g.int=0;for(let i=0;i<(v.q||0);i++)g.disc.push({id:'question',u:'v'+i});if(v.d)g.färre=Math.max(g.färre,v.d)}låna(g);return 1}
+// Deras Nej är noll: matchen är slut, eller nästa i finalen reser sig
+function noll(g){if(g.no>0||g.slut)return halvtid(g);if(g.delar&&!g.snurr&&g.del<g.delar.length-1){g.M=g.delar[++g.del];g.no=g.noMax=g.M.no;g.skydd=0;g.temper=Math.floor(g.temper/2);g.int=Math.floor(g.int/2);g.fear=0;g.nr=0;g.arkiv=[];g.bytt=1;låna(g)}else g.slut=1;return 1}
 const ta=(g,n)=>{const ut=[];for(let i=0;i<n;i++){if(!g.drag.length){if(!g.disc.length)break;g.drag=blanda(g.s,g.disc);g.disc=[]}if(g.hand.length>=9)break;const c=g.drag.pop();g.hand.push(c);ut.push(c)}return ut};
 // Det som ligger på bordet, och den som står bredvid, gör sitt varje runda. Det är inga kort, så motståndarens regel gäller inte
-function jobb(g,id){const j=kort(id).jämt||{},u={id,hit:0,stopp:0,...j,nya:0};u.hit=0;if(j.hit&&g.no>0){const a=Math.min(g.skydd,j.hit);g.skydd-=a;u.stopp=a;u.hit=Math.min(g.no,j.hit-a);g.no-=u.hit;g.tagit+=u.hit;g.rört=1}if(j.skin)g.skin+=j.skin;if(j.int)g.int+=j.int;if(j.temper){const f=g.temper;g.temper=Math.max(0,f+j.temper);u.temper=g.temper-f}if(j.draw)u.nya=ta(g,j.draw).length;if(g.no<=0)g.slut=1;return u}
-function runda(g){g.round++;g.skin=0;g.en=EN+(g.extra||0);g.extra=0;g.spelat=[];g.sist=null;g.träff=0;g.rört=0;g.tagit=0;g.kortat=0;ta(g,HAND-g.färre+(g.hum==='sårad'?1:0)+ger(g.s,'kort'));g.färre=0;const V=[];for(const id of[...g.bord.map(c=>c.id),...(g.med?[g.med.c.id]:[])])if(kort(id).jämt&&!g.slut)V.push(jobb(g,id));g.läckt=(g.M.rule==='leak'||g.M.rule==='håller')&&g.hand.length?g.hand[Math.floor(rnd(g.s)*g.hand.length)].u:null;if(g.M.rule==='ordning')g.skydd=Math.max(g.skydd,ORDNING);return V}
+function jobb(g,id){const j=kort(id).jämt||{},u={id,hit:0,stopp:0,...j,nya:0};u.hit=0;if(j.hit&&g.no>0){const a=Math.min(g.skydd,j.hit);g.skydd-=a;u.stopp=a;u.hit=Math.min(g.no,j.hit-a);g.no-=u.hit;g.tagit+=u.hit;g.rört=1}if(j.skin)g.skin+=j.skin;if(j.int)g.int+=j.int;if(j.temper&&!(j.temper>0&&g.p.lugn)){const f=g.temper;g.temper=Math.max(0,f+j.temper);u.temper=g.temper-f}if(j.draw)u.nya=ta(g,j.draw).length;noll(g);return u}
+function runda(g){g.round++;g.bytt=0;if(g.snurr){g.del=(g.round-1)%g.delar.length;g.M=g.delar[g.del]}if(g.round>1&&g.p.pat)g.pat=Math.max(1,g.pat-g.p.pat);g.skin=0;g.en=EN+(g.extra||0)+(g.p.en||0);g.extra=0;g.spelat=[];g.sist=null;g.träff=0;g.rört=0;g.tagit=0;g.kortat=0;ta(g,HAND-g.färre+(g.hum==='sårad'?1:0)+ger(g.s,'kort')+(g.p.kort||0));g.färre=0;const V=[];for(const id of[...g.bord.map(c=>c.id),...(g.med?[g.med.c.id]:[])])if(kort(id).jämt&&!g.slut)V.push(jobb(g,id));g.läckt=(g.M.rule==='leak'||g.M.rule==='håller')&&g.hand.length?g.hand[Math.floor(rnd(g.s)*g.hand.length)].u:null;if(g.M.rule==='ordning')g.skydd=Math.max(g.skydd,ORDNING);return V}
 const ORDNING=6,STABIL=12,LAGOM=20;
 const kost=(g,c)=>g.gratis?0:kort(c.id).c+(g.M.rule==='vote'&&!g.spelat.length?1:0)+(g.M.rule==='leak'&&g.läckt!=null&&c.u===g.läckt?1:0);
-const varför=(g,c)=>g.slut?'over':kost(g,c)>g.en?'energy':g.M.rule==='legal'&&g.spelat.some(x=>bas(x)===bas(c.id))?'legal':g.M.rule==='håller'&&c.u===g.läckt&&g.spelat.length<2?'held':c.id.startsWith('again')&&!g.sist?'again':'';
+const varför=(g,c)=>g.slut?'over':g.erbjud?'choose':kost(g,c)>g.en?'energy':g.M.rule==='legal'&&g.spelat.some(x=>bas(x)===bas(c.id))?'legal':g.M.rule==='håller'&&c.u===g.läckt&&g.spelat.length<2?'held':c.id.startsWith('again')&&!g.sist?'again':'';
 // Vad ett träffande kort faktiskt gör, med motståndarens regel inräknad
 function slag(g,v,id){if(v<=0)return 0;if(g.M.rule==='arkiv'&&g.arkiv.includes(bas(id)))v=Math.ceil(v/2);if(g.M.rule==='slow'&&g.träff>=2)return 0;if(g.M.rule==='first'&&g.träff===0)v=Math.ceil(v/2);if(g.M.rule==='stabil')v=Math.min(v,STABIL);if(g.M.rule==='lagom')v=Math.min(v,Math.max(0,LAGOM-g.kortat)+g.skydd);return v}
 // Vad ett kort är för slags: tar det av deras nej, eller skyddar det
@@ -286,39 +367,40 @@ const gäller=(g,q)=>q.lik?lika(g)>0:typeof q.om==='number'?g.spelat.length>=q.o
 const form=(g,q)=>{if(!q.om||!gäller(g,q))return q;const o={...q};for(const k in q.mer)o[k]=(o[k]||0)+q.mer[k];return o};
 // Humöret: arg tar mer men tål mindre, glad skyddar bättre, sårad tar mindre men får ett kort till
 const ARG=3,GLAD=2,SÅRAD=2,ONT=10;
-const värde=(g,q)=>{let v=(q.hit||0)*(q.x||1);if(q.lik)v+=q.lik*lika(g);if(q.per)v+=q.per*(g.spelat.length+1);if(q.cash)v+=q.cash*g.int;if(q.mad)v+=q.mad*g.temper;if(q.del)v+=Math.ceil(g.no/q.del)+g.skydd;if(v>0)v=Math.max(1,v+(g.hum==='arg'?ARG:g.hum==='sårad'?-SÅRAD:0));return v};
-const skyddar=(g,q)=>{const v=(q.skin||0)+(q.sper||0)*(g.spelat.length+1);return v&&g.hum==='glad'?v+GLAD:v},intr=(g,q)=>q.int?q.int+(g.hum==='glad'?1:0):0;
+const värde=(g,q)=>{let v=(q.hit||0)*(q.x||1);if(q.lik)v+=q.lik*lika(g);if(q.per)v+=q.per*(g.spelat.length+1);if(q.cash)v+=q.cash*g.int;if(q.mad)v+=q.mad*g.temper;if(q.del)v+=Math.ceil(g.no/q.del)+g.skydd;if(v>0)v=Math.max(1,v+(g.hum==='arg'?ARG:g.hum==='sårad'?-SÅRAD:0)+(g.p.mer||0)+(g.p.sen&&g.spelat.length>=3?g.p.sen:0));return v};
+const skyddar=(g,q)=>{const v=(q.skin||0)+(q.sper||0)*(g.spelat.length+1);return v?Math.max(1,v+(g.hum==='glad'?GLAD:0)+(g.p.skin||0)):0},intr=(g,q)=>q.int?q.int+(g.hum==='glad'?1:0):0;
 function verka(g,q,ut,id){let v=värde(g,q);if(v){const f=slag(g,v,id);g.träff++;g.rört=1;const a=Math.min(g.skydd,f);g.skydd-=a;g.no=Math.max(0,g.no-(f-a));g.tagit+=f-a;g.kortat+=f-a;ut.hit+=f-a;ut.stopp+=a;ut.halv=f<v}
- if(q.cash&&!q.spar)g.int=0;const sk=skyddar(g,q);g.skin+=sk;ut.skin+=sk;g.int+=intr(g,q);if(q.intx)g.int*=q.intx;if(q.temper){const t=q.temper>0&&g.M.rule==='grudge'?q.temper*2:q.temper;g.temper=Math.max(0,g.temper+t);ut.temper+=t}if(q.fear)g.fear+=q.fear;if(q.en)g.en+=q.en;if(q.m)g.m+=q.m;if(q.ouch){g.pat=Math.max(1,g.pat-q.ouch)}if(q.läk){const f=g.pat;g.pat=Math.min(MAX,f+q.läk);ut.läkt=g.pat-f}if(q.stopp)g.stopp=1;if(q.ny){g.lagda.push(...g.hand);g.hand=[];ut.om=1;ut.nya.push(...ta(g,q.ny))}if(q.draw)ut.nya.push(...ta(g,q.draw))}
+ if(q.cash&&!q.spar)g.int=0;const sk=skyddar(g,q);g.skin+=sk;ut.skin+=sk;g.int+=intr(g,q);if(q.intx)g.int*=q.intx;if(q.temper){const t=q.temper>0?g.p.lugn?0:g.M.rule==='grudge'?q.temper*2:q.temper:q.temper;g.temper=Math.max(0,g.temper+t);ut.temper+=t}if(q.fear)g.fear+=q.fear;if(q.en)g.en+=q.en;if(q.m)g.m+=q.m;if(q.ouch){g.pat=Math.max(1,g.pat-q.ouch)}if(q.läk){const f=g.pat;g.pat=Math.min(MAX,f+q.läk);ut.läkt=g.pat-f}if(q.stopp)g.stopp=1;if(q.ny){g.lagda.push(...g.hand);g.hand=[];ut.om=1;ut.nya.push(...ta(g,q.ny))}if(q.draw)ut.nya.push(...ta(g,q.draw))}
 function spela(g,c){if(varför(g,c))return null;const q=kort(c.id),ut={hit:0,stopp:0,skin:0,temper:0,nya:[],q},först=!g.spelat.length;g.en-=kost(g,c);g.gratis=0;g.hand=g.hand.filter(x=>x!==c);if(g.M.rule==='notes'&&g.spelat.length>=3){g.pat=Math.max(1,g.pat-1);ut.not=1}
  if(q.dbl){g.dbl=1;g.dblDrag=q.snäll?0:1;if(q.draw)ut.nya.push(...ta(g,q.draw))}else{if(q.again)verka(g,{...q,again:0},ut,c.id);const p=form(g,q.again?kort(g.sist):q),n=g.dbl?2:1;if(n===2){g.dbl=0;ut.dubbel=1}for(let i=0;i<n&&g.no>0;i++)verka(g,p,ut,q.again?g.sist:c.id);if(!q.again)g.sist=c.id}
  // Vart kortet tar vägen: kvar på bordet, bredvid dig, bort för den här matchen, eller i högen när rundan är slut
- if(q.vem){if(g.med)g.lagda.push(g.med.c);g.med={c,hp:q.hp,max:q.hp}}else if(q.stay)g.bord.push(c);else if(g.M.rule==='köper'&&först){g.borta.push(c);ut.köpt=1}else(q.gone?g.borta:g.lagda).push(c);
- if((q.vem||q.stay)&&q.jämt&&g.no>0){ut.jobb=jobb(g,c.id);ut.nya.push(...g.hand.slice(g.hand.length-ut.jobb.nya))}
- if(q.hum&&g.känslor&&g.hum!==q.hum)g.hum=ut.hum=q.hum;
- g.spelat.push(c.id);if(!g.arkiv.includes(bas(c.id)))g.arkiv.push(bas(c.id));if(g.no<=0)g.slut=1;return ut}
-const kopia=g=>({...g,hand:g.hand.slice(),drag:g.drag.slice(),disc:g.disc.slice(),borta:g.borta.slice(),bord:g.bord.slice(),med:g.med&&{...g.med},lagda:g.lagda.slice(),spelat:g.spelat.slice(),arkiv:g.arkiv.slice(),s:{...g.s}});
+ if(q.vem){if(g.med)(g.med.c.råd?g.borta:g.lagda).push(g.med.c);g.med={c,hp:q.hp,max:q.hp}}else if(q.stay)g.bord.push(c);else if(g.M.rule==='köper'&&först){g.borta.push(c);ut.köpt=1}else(q.gone?g.borta:g.lagda).push(c);
+ noll(g);if((q.vem||q.stay)&&q.jämt&&g.no>0&&!g.slut){ut.jobb=jobb(g,c.id);ut.nya.push(...g.hand.slice(g.hand.length-ut.jobb.nya))}
+ if(q.hum&&g.känslor&&!g.fast&&g.hum!==q.hum)g.hum=ut.hum=q.hum;
+ g.spelat.push(c.id);if(!g.arkiv.includes(bas(c.id)))g.arkiv.push(bas(c.id));return ut}
+const kopia=g=>({...g,hand:g.hand.slice(),drag:g.drag.slice(),disc:g.disc.slice(),borta:g.borta.slice(),bord:g.bord.slice(),med:g.med&&{...g.med},lagda:g.lagda.slice(),spelat:g.spelat.slice(),arkiv:g.arkiv.slice(),s:{...g.s},erbjud:g.erbjud&&g.erbjud.slice()});
 const prova=(g,c)=>{const h=kopia(g),ut=spela(h,h.hand.find(x=>x===c));return ut&&{g:h,ut}};
 // Motståndarens nästa drag syns alltid
-function avsikt(g){const d=g.M.m[g.nr%g.M.m.length];if(g.stopp)return{x:1,stopp:1,t:`${g.M.hon?'She says':g.M.en?'He says':'They say'} something, but you can’t hear it`};const ut={...d,x:d.x||1};if(d.h){let h=d.h+g.temper+g.steg+(g.hum==='arg'?Math.ceil(ARG/ut.x):0)+(g.M.rule==='eko'?Math.floor(g.tagit/6):0);if(g.fear)h=Math.ceil(h/2);if(g.dblDrag)h*=2;ut.h=h;ut.tot=h*ut.x}return ut}
+const draget=g=>{const L=g.vänt>1&&g.M.m2||g.M.m;return L[(g.snurr?Math.floor((g.round-1)/g.delar.length):g.nr)%L.length]};
+function avsikt(g){const d=draget(g);if(g.stopp)return{x:1,stopp:1,t:`${g.M.hon?'She says':g.M.en?'He says':'They say'} something, but you can’t hear it`};const ut={...d,x:d.x||1};if(d.h){let h=Math.max(1,Math.round(d.h*(1+(g.s.week>1?TAL.mod:0)+TAL.hårt*(g.s.week-1)))+(g.p.h||0))+g.temper+(g.hum==='arg'?Math.ceil(ARG/ut.x):0)+(g.M.rule==='eko'?Math.floor(g.tagit/6):0);if(g.fear)h=Math.ceil(h/2);if(g.dblDrag)h*=2;ut.h=h;ut.tot=h*ut.x}return ut}
 // Vad nästa drag kostar dig, när skyddet och den som står bredvid har tagit sitt
 const förlust=g=>Math.max(0,(avsikt(g).tot||0)-g.skin-(g.med?g.med.hp:0));
 function klar(g){const ut={int:0,nära:0,drag:null,tog:0,varje:[]};if(g.slut)return ut;
- if(g.M.rule==='ignore'&&!g.rört){ut.nära=Math.min(8,g.no);g.no-=ut.nära}if(g.int>0&&g.no>0){ut.int=Math.min(g.int,g.no);g.no-=ut.int;if(!g.bord.some(c=>kort(c.id).keep))g.int--}if(g.M.rule==='neka'&&g.no>0&&g.tagit>0){ut.åter=Math.floor(g.tagit/4);g.no+=ut.åter}
- g.disc.push(...g.lagda,...g.hand);g.hand=[];g.lagda=[];if(g.no<=0){g.slut=1;return ut}
- const d=ut.drag=avsikt(g);g.skydd=0;if(d.tot){let t=Math.max(0,d.tot-g.skin);if(t&&g.med){const a=Math.min(t,g.med.hp);ut.medtog=a;t-=a;g.med.hp-=a;if(!g.med.hp){ut.hem=g.med.c.id;g.borta.push(g.med.c);g.med=null}}ut.tog=t;g.pat=Math.max(0,g.pat-t);if(t>=ONT&&g.känslor&&g.hum!=='sårad')g.hum=ut.hum='sårad'}if(d.g)g.skydd=d.g;if(d.tm)g.temper+=d.tm;if(d.q)g.disc.push({id:'question',u:'q'+g.round});if(d.d)g.färre=d.d;
- if(g.fear)g.fear--;g.dblDrag=0;g.stopp=0;g.nr++;if(g.pat<=0){g.slut=-1;return ut}if(g.round>=TAL.sent){ut.sent=g.round===TAL.sent?1:2;ut.sentNo=Math.min(g.no-1,TAL.sentNo);g.no-=ut.sentNo;g.pat=Math.max(1,g.pat-TAL.sentPat)}ut.varje=runda(g);return ut}
+ if(g.M.rule==='ignore'&&!g.rört){ut.nära=Math.min(8,g.no);g.no-=ut.nära}if(g.int>0&&g.no>0){ut.int=Math.min(g.int,g.no);g.no-=ut.int;if(!g.bord.some(c=>kort(c.id).keep))g.int--}if(g.M.rule==='tyst'&&g.en>0&&g.no>0){ut.tyst=Math.min(TYST*g.en,g.no);g.no-=ut.tyst}if(g.M.rule==='neka'&&g.no>0&&g.tagit>0){ut.åter=Math.floor(g.tagit/4);g.no+=ut.åter}
+ g.disc.push(...g.lagda,...g.hand);g.hand=[];g.lagda=[];if(noll(g)&&(g.slut||g.bytt)){if(!g.slut){ut.ny=1;ut.varje=runda(g)}return ut}
+ const d=ut.drag=avsikt(g);g.skydd=0;if(d.tot){let t=Math.max(0,d.tot-g.skin);if(t&&g.med){const a=Math.min(t,g.med.hp);ut.medtog=a;t-=a;g.med.hp-=a;if(!g.med.hp){ut.hem=g.med.c.id;g.borta.push(g.med.c);g.med=g.reserv||null;g.reserv=null}}ut.tog=t;g.pat=Math.max(0,g.pat-t);if(t>=ONT&&g.känslor&&!g.fast&&g.hum!=='sårad')g.hum=ut.hum='sårad'}if(d.g)g.skydd=d.g;if(d.tm&&!g.p.lugn)g.temper+=d.tm;if(d.q)g.disc.push({id:'question',u:'q'+g.round});if(d.d)g.färre=d.d;
+ if(g.fear)g.fear--;g.dblDrag=0;g.stopp=0;g.nr++;if(g.vänt===1){g.vänt=2;g.nr=0}if(g.pat<=0){g.slut=-1;return ut}const sent=TAL.sent+(g.p.sent||0)+(g.delar?6:0);if(g.round>=sent){ut.sent=g.round===sent?1:2;ut.sentNo=Math.min(g.no-1,TAL.sentNo);g.no-=ut.sentNo;halvtid(g);g.pat=Math.max(1,g.pat-TAL.sentPat)}ut.varje=runda(g);return ut}
 // --- Efter matchen
-const PRYL=26;
+const PRYL=26,TYST=8;
 const STORT={rundor:3,pat:32},stort=g=>g.slut>0&&(g.round<=STORT.rundor||g.pat>=STORT.pat);
 // vän: 1 om man hellre blir vän än köper, när man har vunnit sista matchen med The Deal
 const sista=(s,k)=>s.land[k].steg+1>=MOT[k].no.length;
 function efter(s,g,vän){const k=g.who,L=s.land[k],M=g.M,ut={vann:g.slut>0,gr:[]},gr=x=>ut.gr.push([x,GR[x]]),valj=()=>{
   // Nya kort att välja på. Har en ny sort öppnat ligger den överst första gången. Från en rival får man bara ovanliga kort
-  const P=Object.keys(KORT).filter(x=>{const q=KORT[x],y=typ(q);return q.r&&(q.s===g.sort||q.s==='all')&&(!y||s.week>=FRÅN[y])}),val=[],ny=['kedja','stay','med'].find(y=>!s.mött[y]&&P.some(x=>typ(KORT[x])===y));if(ny){s.mött[ny]=1;ut.ny=ny;val.push(blanda(s,P.filter(x=>typ(KORT[x])===ny))[0])}
+  const P=Object.keys(KORT).filter(x=>{const q=KORT[x],y=typ(q);return q.r&&(q.s===g.sort||q.s==='all')&&(!y||s.week>=FRÅN[y])&&!(q.vem&&s.gått.includes(x))}),val=[],ny=['kedja','stay','med'].find(y=>!s.mött[y]&&P.some(x=>typ(KORT[x])===y));if(ny){s.mött[ny]=1;ut.ny=ny;val.push(blanda(s,P.filter(x=>typ(KORT[x])===ny))[0])}
   let vakt=0;while(val.length<3+ger(s,'val')&&vakt++<60){const z=M.typ==='rival'||rnd(s)<.24+s.week*.02?2:1,q=blanda(s,P.filter(x=>KORT[x].r===z&&!val.includes(x)&&!((KORT[x].stay||KORT[x].vem)&&s.leks[g.sort].some(y=>bas(y)===x))))[0];if(q)val.push(q)}if(ut.hans)val.splice(1,1,ut.hans);ut.val=val};s.money+=g.m;
  // Valde man som han gjorde kommer hans kort bland belöningarna, utan förklaring
- if(s.val){const{ev,i}=s.val;if(i===ev.han){s.lika++;if(g.slut>0&&ev.kort)ut.hans=ev.kort}s.val=null}
+ if(s.val){const{ev,i}=s.val;if(i===ev.han){s.lika++;if(s.real)gr('rätt');if(g.slut>0&&ev.kort)ut.hans=ev.kort}s.val=null}
  if(g.slut>0){s.pat=g.pat;s.vunna++;gr('vann');if(stort(g))gr('stor');
   if(L){L.arg=M.rule==='grudge'?Math.min(4,Math.floor(g.temper/2)):0;if(g.sort==='threat'){L.hot=1;s.ally+=L.vän?2:1;if(L.vän)ut.svek=1;L.vän=0;ut.ally=1}
    if(vän&&sista(s,k)){L.vän=1;L.steg=0;ut.vän=k;gr('vän')}else{L.steg++;if(g.sort==='deal'){s.money-=M.pris;ut.pris=M.pris}if(L.steg>=M.no.length){L.own=1;L.vän=0;ut.land=k;gr('tog');for(const l in s.leks)s.leks[l].push(M.card);ut.kort=M.card}else ut.halv=1}
@@ -347,7 +429,7 @@ function svara(s,ja){const C=samtalet(s);delete s.samtal[s.week];if(!C||!ja)retu
 // Hur långt man har kommit på de tre vägarna
 const mål=s=>({empire:[ägda(s).length,VINST.empire],nobel:[vänner(s).length,VINST.vänner,Math.min(s.fred,VINST.fred),VINST.fred],kung:[pipar(s),KUNG.length*VINST.makt]}),nått=s=>{const m=mål(s);return{empire:m.empire[0]>=m.empire[1],nobel:m.nobel[0]>=m.nobel[1]&&m.nobel[2]>=m.nobel[3],kung:m.kung[0]>=m.kung[1]}};
 // Ett nytt kort hamnar i leken man just använde. Hans kort hamnar där det hör hemma
-const fåKort=(s,sort,id)=>{if(!id)return;if(KORT[id].ev)hanskort(s,id);else s.leks[sort].push(id)},MINST=6,taBort=(s,sort,id)=>{const L=s.leks[sort],i=L.indexOf(id);if(i>=0&&L.length>MINST)L.splice(i,1)},GOLF=24,golf=s=>{const f=s.pat;s.pat=Math.min(MAX,s.pat+GOLF+ger(s,'golf'));return s.pat-f},starkare=(s,sort,i,v='a')=>{const L=s.leks[sort];if(!L[i].includes('+'))L[i]+='+'+v},vila=s=>{s.pat=Math.min(MAX,s.pat+PRYL)};
+const fåKort=(s,sort,id)=>{if(!id)return;if(KORT[id].ev)hanskort(s,id);else s.leks[sort].push(id)},MINST=6,taBort=(s,sort,id)=>{const L=s.leks[sort],i=L.indexOf(id);if(i>=0&&L.length>MINST)L.splice(i,1)},GOLF=24,golf=s=>{const f=s.pat;s.gjort={typ:'golf'};s.pat=Math.min(MAX,s.pat+GOLF+ger(s,'golf')+(följer(s,s.gjort)>=0?TAL.golfråd:0));return s.pat-f},starkare=(s,sort,i,v='a')=>{const L=s.leks[sort];if(!L[i].includes('+'))L[i]+='+'+v},vila=s=>{s.pat=Math.min(MAX,s.pat+PRYL)};
 // Hans kort läggs i den lek det hör till. De som hör till alla lekar läggs i alla
 const hanskort=(s,id)=>{for(const l in s.leks)if(KORT[id].s===l||KORT[id].s==='all')s.leks[l].push(id)};
 function fredag(s){const ut={},h=hemma(s),H=MOT[h].hot,W=veckan(s);ut.hem=W.hem;ut.tyst=W.tyst;
@@ -355,8 +437,13 @@ function fredag(s){const ut={},h=hemma(s),H=MOT[h].hot,W=veckan(s);ut.hem=W.hem;
  if(s.stopp!==h&&!fulla(s,h)){if(s.lugn>0)ut.lugnt=h;else{if(H.pat)s.pat=Math.max(5,s.pat-H.pat);if(H.m)s.money-=H.m;ut.hot=h}}s.stopp=null;if(s.lugn>0)s.lugn--;
  ut.drift=drift(s);ut.vän=vänner(s).length*TAL.vän;ut.shop=ger(s,'m');s.money+=TAL.lön+ut.vän+ut.shop-ut.drift;if(ger(s,'pat')){const f=s.pat;s.pat=Math.min(MAX,f+ger(s,'pat'));ut.grill=s.pat-f}
  if(s.money<0){const a=ägda(s);if(a.length){const k=a[a.length-1];s.land[k].own=0;s.land[k].steg=MOT[k].no.length-1;for(const l in s.leks){const i=s.leks[l].indexOf(MOT[k].card);if(i>=0)s.leks[l].splice(i,1)}ut.fri=k}s.money=0}
- s.fred=s.hotat?0:s.fred+1;s.hotat=0;s.week++;ut.riv=rivaler(s);
+ rådslag(s,ut);s.gjort=null;s.fred=s.hotat?0:s.fred+1;s.hotat=0;s.week++;ut.riv=rivaler(s);
  // Har man kommit fram till ett av målen? Då kan man sluta där, eller spela vidare
- const N=nått(s);ut.seger=Object.keys(N).filter(x=>N[x]&&!s.seger[x]);for(const x of ut.seger)s.seger[x]=s.week-1;if(s.week>VECKOR)s.slut=1;return ut}
-const API={sista,GOLF,stort,STORT,ÖPPNA,GRANNAR,LÄNDER,RIV,NIVÅ,GR,VINST,KUNG,RIVAL,SAMTAL,fulla,har,ger,vänner,pipar,öppen,fri,kan,aktiv,händelse,klättra,nivåval,taNivå,makt,samtalet,svara,mål,nått,typ,FRÅN,är,gäller,form,skyddar,intr,förlust,taBort,MINST,ARG,GLAD,SÅRAD,ONT,ANDRA,jobb,TAL,planera,veckan,hanskort,HEMMA,bas,PÅSE,KORT,START,MOT,SORT,MAX,VECKOR,PRYL,kort,nytt,hemma,ägda,drift,nejet,pris,start,spela,varför,kost,värde,slag,avsikt,klar,efter,fåKort,starkare,vila,golf,fredag,rnd,kopia,prova,nyhet};
+ const N=nått(s);ut.seger=Object.keys(N).filter(x=>N[x]&&!s.seger[x]);for(const x of ut.seger)s.seger[x]=s.week-1;ordna(s);if(s.week===VECKOR)s.fin=finalen(s);if(s.week>VECKOR)s.slut=1;return ut}
+// --- Spara: allt är vanliga tal och ord, utom händelserna och motståndarna. De sparas som namn och letas upp igen
+function packa(s,g,D){const S={...s,plan:s.plan.map(p=>({hem:p.hem.id,ordn:p.ordn,lands:p.lands.map(x=>[x.e.id,x.ordn]),nytt:p.nytt?D.NYTT.indexOf(p.nytt):-1,tyst:p.tyst?p.tyst.id:null})),val:s.val?[s.val.ev.id,s.val.i]:null};
+ return JSON.parse(JSON.stringify({s:S,g:g?{...g,s:0,M:0,p:0,delar:g.delar?1:0}:null}))}
+function packaupp(o,D){const e=id=>D.HEMMA.find(x=>x.id===id)||D.LAND.find(x=>x.id===id),s={...o.s};s.plan=s.plan.map(p=>({hem:e(p.hem),ordn:p.ordn,lands:p.lands.map(([id,ordn])=>({e:e(id),ordn})),...(p.nytt>=0?{nytt:D.NYTT[p.nytt]}:{}),...(p.tyst?{tyst:D.TYST.find(x=>x.id===p.tyst)}:{})}));s.val=s.val?{ev:e(s.val[0]),i:s.val[1]}:null;let g=null;
+ if(o.g){g={...o.g,s,p:o.g.pl?PLATS[o.g.pl]:{}};g.delar=o.g.delar?uppställ(s,g.who):null;g.M=g.delar?g.delar[g.del]:MOT[g.who]}return{s,g}}
+const API={uppställ,frågan,svarat:svara1,PLATS,RÅD,VILL,FINAL,RÄTT,TYST,följer,allt,finalen,avgör,lånar,draget,andel,packa,packaupp,EU,sista,GOLF,stort,STORT,ÖPPNA,GRANNAR,LÄNDER,RIV,NIVÅ,GR,VINST,KUNG,RIVAL,SAMTAL,fulla,har,ger,vänner,pipar,öppen,fri,kan,aktiv,händelse,klättra,nivåval,taNivå,makt,samtalet,svara,mål,nått,typ,FRÅN,är,gäller,form,skyddar,intr,förlust,taBort,MINST,ARG,GLAD,SÅRAD,ONT,ANDRA,jobb,TAL,planera,veckan,hanskort,HEMMA,bas,PÅSE,KORT,START,MOT,SORT,MAX,VECKOR,PRYL,kort,nytt,hemma,ägda,drift,nejet,pris,start,spela,varför,kost,värde,slag,avsikt,klar,efter,fåKort,starkare,vila,golf,fredag,rnd,kopia,prova,nyhet};
 if(typeof module!=='undefined'&&module.exports)module.exports=API;else ut.MATCH=API})(typeof window!=='undefined'?window:globalThis);

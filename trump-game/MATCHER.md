@@ -1,6 +1,6 @@
 # Matcherna: så spelar man
 
-Kartan är spelplanen. Varje vecka väljer man ett land eller sin hemmaplan, och då börjar en match med kort. Det här är reglerna som är byggda i `prototyper/prov-match.html`. Det som är markerat med **(mitt förslag)** har du inte valt själv. Tabellerna är hämtade ur spelets egna filer.
+Kartan är spelplanen. Varje vecka väljer man ett land eller sin hemmaplan, och då börjar en match med kort. Det här är reglerna som är byggda i spelet, `prototyper/spelet.html`. Det som är markerat med **(mitt förslag)** har du inte valt själv. Tabellerna är hämtade ur spelets egna filer.
 
 **Obs:** här står också vad han gjorde i varje händelse. Vill du spela utan att veta det, hoppa över avsnitten *Hans kort* och *Alla händelser*.
 
@@ -20,6 +20,57 @@ Fyra ord att lära sig **(mitt förslag)**:
 | Intresse | Tar så mycket av deras Nej efter rundan, sedan ett mindre varje runda |
 | Ilska | Deras drag slår så mycket hårdare |
 | Skrämd | Deras drag gör hälften |
+
+### Halvtid
+
+När halva deras Nej är borta händer två saker, från vecka 2 **(mitt förslag)**:
+
+1. **De byter läge.** Nästa runda gör de något direkt, och sedan har de nya drag.
+2. **Du får låna ett kort.** Man väljer ett av två, ett från sin egen lek och ett från en annan. Det gäller resten av matchen.
+
+<!-- halvtid -->
+
+| Vem | Vad som händer | Det gör direkt | Nya drag |
+|---|---|---|---|
+| Panama | He stops smiling | 8 ursäkter till | He asks you to pay the fee / Three ships blow their horns / He tells you about 1999 |
+| Greenland | He puts on a warmer jacket | 10 ursäkter till | “It is still not for sale” / The ice cracks a little / He reads you a letter from Denmark |
+| Mexico | He has heard about the wall | ilska +2 | He sends you the bill / “No,” in both languages / He calls Canada |
+| Canada | He rolls up his sleeves | 9 ursäkter till | “I am really very sorry” / A tariff on ketchup / He isn’t sorry any more |
+| Britain | She starts again from the beginning | 12 ursäkter till | “Let me be very clear” / She isn’t very clear / Two of her ministers leave the room |
+| France | He loosens his tie | ilska +1, 1 fråga till | He takes your hand again / He explains it, in better English than yours / He looks at himself in the window |
+| Germany | She takes out a second folder | 5 ursäkter till, ett kort mindre nästa runda | She reads page one / She reads page two / She asks if you have read it |
+| Sweden | They vote about it | 10 ursäkter till | Everybody votes for a longer meeting / It is time for coffee / They have written it down. All of it |
+| Putin | He takes off his watch | ilska +2 | He tells you what you had for breakfast / Your phone starts to talk / “What email?” |
+| Xi | He orders more tea | 8 ursäkter till, glömmer intresset | He shows you who owns the chair / He has a plan for the next hundred years / Three more ships come in |
+| The press | They have got hold of a paper | 2 frågor till | Everybody shouts at once / They read the paper out loud / “Is this your handwriting?” |
+| The courts | She takes off her glasses | 6 ursäkter till, ett kort mindre nästa runda | She reads the small print to you / Another judge agrees with her / She asks for the original |
+| Congress | Somebody starts a clock | 10 ursäkter till | He talks for eleven hours / They send it to a committee / Two of them want a bridge |
+| The FBI | They open another folder | ilska +1, 1 fråga till | It is a photo of you / They ask the same thing again, slower / They ask for a glass of water, and your fingerprints |
+| Your own people | Somebody has recorded it | ilska +2 | You hear your own voice in a phone / Two more resign, in the same letter / They all go to lunch at the same time |
+| North Korea | He puts on his glasses | ilska +2 | He shows you a button / He tests three more / He has made a film about you |
+
+<!-- slut -->
+
+### Platsen
+
+Från vecka 2 har ungefär sex av tio möten en plats, och platsen ändrar reglerna för båda. Den står på lappen innan man väljer, och är ny varje vecka **(mitt förslag)**.
+
+<!-- platser -->
+
+| Plats | Vad den ändrar |
+|---|---|
+| On live television | From your fourth card each round, every card takes 4 more. Their moves are 2 harder. |
+| On your plane | You get 1 more energy every round, but one card less. |
+| Over a very long lunch | Their No starts 16 lower, but you lose 3 patience every round. |
+| On the phone | You get one card more every round, but your blocks block 2 less. |
+| In a rose garden | Nobody gets angrier here, but they start with 14 excuses. |
+| At three in the morning | Everybody is tired. It is late from round four, not from round six. |
+| In front of ten thousand people | You are angry from the start, and you stay angry. |
+| On your own golf course | You are happy from the start, and you stay happy. Their No starts 12 higher. |
+| With eleven lawyers in the room | Everything they do is 3 softer. Everything you do takes 2 less. |
+| Outside, in the rain | Your cards take 3 more. Their moves are 3 harder. |
+
+<!-- slut -->
 
 ### Trumps humör
 
@@ -84,6 +135,66 @@ Ett spel är tolv veckor.
 - **Struntar man i hemmaplan** händer det som stod där, till exempel 10 tålamod eller $6B.
 - **Ta bort ett kort.** I stället för ett nytt kort kan man ta bort ett gammalt. En lek har alltid minst sex kort **(mitt förslag)**.
 - **Kan man inte betala** för sina länder blir det senaste fritt igen.
+
+### Två rådgivare
+
+Från vecka 2 står två personer utanför kontoret. De vill aldrig samma sak.
+
+- **Gör som en av dem säger,** och den personen står bredvid dig i matchen från första rundan. Vill någon att du spelar golf får du 8 tålamod extra.
+- **Den andra blir surare.** Varje vecka man lyssnar blir personen gladare igen. Tre prickar, och personen går. Det kostar $6B, personens kort försvinner ur lekarna, och någon ny flyttar in.
+- Siffrorna är **mitt förslag**.
+
+<!-- råd -->
+
+| Vem | Kan vilja | I matchen | När det är nog |
+|---|---|---|---|
+| Steve Bannon | hota någon, stanna hemma, gå på en rival, spela golf | varje runda: −6 på deras Nej, ilska +1, tar de första 5 som skulle ha träffat dig, gör honom arg | He takes his shirts, and talks to a man who writes books. |
+| Jared | göra en affär, resa till ett land, spela golf | varje runda: intresse +2, tar de första 6 som skulle ha träffat dig | He leaves the folder. It is empty. |
+| Ivanka | göra en affär, spela golf, resa till Europa | varje runda: skydd 3, ilska −1, tar de första 8 som skulle ha träffat dig | She says that she was never in the room. |
+| General Mattis | göra en affär, gå på en rival, resa till ett land | varje runda: −5 på deras Nej, tar de första 10 som skulle ha träffat dig | He leaves a letter. You ask somebody to read it to you. |
+| Kellyanne Conway | stanna hemma, hota någon, spela golf | varje runda: skydd 3, tar de första 6 som skulle ha träffat dig | She calls it something else. |
+| Sean Spicer | spela golf, göra en affär, stanna hemma | varje runda: 1 kort mer, tar de första 4 som skulle ha träffat dig | You can see him behind a bush, and then you can’t. |
+| Mike Pence | stanna hemma, resa till ett land, spela golf | tar de första 16 som skulle ha träffat dig | He looks at you one last time. It takes eleven minutes. |
+
+<!-- slut -->
+
+## Finalen i vecka tolv
+
+Vem man möter beror på vilken väg man har kommit längst på. Man har sovit, och har allt tålamod. Båda rådgivarna kommer med.
+
+- **The Empire:** tre som du inte äger reser sig en i taget i en stor sal i New York. Var och en har sitt eget Nej och sin egen regel.
+- **The Nobel:** tre i en kommitté i Oslo. De är påhittade, och bryr sig inte om hot. Därför kan man inte använda The Threat.
+- **King for Life:** pressen, domstolarna och kongressen på en gång. De har ett gemensamt Nej och turas om att tala, en runda var **(mitt förslag)**. Här gäller bara The Show.
+- **Ju längre man hade kvar på sin väg, desto högre är deras Nej (mitt förslag).**
+- **Har man nått en seger tidigare** kan man sluta där. Eller spela vidare: vinner man finalen är man *The Greatest President*, förlorar man är allt borta.
+
+<!-- final -->
+
+| Väg | Vem | Nej | Regel |
+|---|---|---|---|
+| The Empire | Tre som du inte äger, och rivalerna först | 102, 118, 134 | Deras egna regler från kartan |
+| The Nobel | The one with the list | 88 | The second time you play the same card, it only takes half off her No. |
+| The Nobel | The one who waits | 100 | Every energy you don’t use takes 8 off his No when the round is over. |
+| The Nobel | The one in the middle | 104 | Your cards can’t take more than 20 off her No in one round. |
+| King for Life | Domstolarna, kongressen och pressen, en i taget varje runda | 205 | Den som talar har sin regel den rundan |
+
+<!-- slut -->
+
+## The Real One
+
+Ett eget sätt att spela. Man försöker göra det han gjorde.
+
+- **Varje match har en fråga.** Har landet ingen egen händelse gäller frågan det som händer hemma den veckan **(mitt förslag)**.
+- **Svaret kommer direkt efter valet,** med en mening om vad han gjorde och länken till källan. Det ligger fast, så att man inte kan välja om.
+- **Rätt:** 2 extra energi och skydd 10 i första rundan, och 2 Greatness. Fel: matchen börjar som vanligt.
+- Överst på kartan står hur många rätt man har. Det bästa resultatet sparas.
+
+## Hela spelet
+
+- **Det sparas hela tiden,** också mitt i en match. Laddar man om sidan fortsätter man där man var.
+- **Tips när något är nytt:** en mening första gången. Den kommer inte tillbaka.
+- **När spelet är slut väljer man ett kort** som följer med till nästa spel. Annars börjar allt om. Boken finns alltid kvar.
+- **Varje nytt spel** har ett slumpat kort i startleken, så att den första matchen inte blir likadan varje gång **(mitt förslag)**.
 
 ## Greatness och tornet
 
@@ -174,7 +285,7 @@ Siffrorna är **mitt förslag**.
 
 ## Tre sätt att vinna
 
-Raden under pengarna visar hela tiden hur långt man har kommit på alla tre. När man vinner kan man sluta där eller spela vidare till vecka tolv, och man kan vinna på flera sätt.
+Raden under pengarna visar hela tiden hur långt man har kommit på alla tre. När man vinner kan man sluta där eller spela vidare till finalen i vecka tolv, och man kan vinna på flera sätt.
 
 | Väg | Man vinner när |
 |---|---|
@@ -184,7 +295,7 @@ Raden under pengarna visar hela tiden hur långt man har kommit på alla tre. N�
 
 - **Makt tar man efter en vinst hemma.** I stället för ett starkare kort och vila betalar man $20B och tar en bit. Har man tagit båda kan de inte göra något mot en längre.
 - **Man väljer själv vem man går efter.** Under veckans motståndare finns *Go after somebody else*.
-- **Varje bit gör alla hemma 3 svårare.**
+- **Varje bit gör alla hemma 2 svårare.**
 - **Varje vän gör att de andra vill ha mer:** deras Nej blir 20 procent högre för varje vän, precis som för varje land.
 
 Siffrorna är **mitt förslag**.
@@ -516,6 +627,7 @@ Det här är en dator som räknar. En människa som spelar första gången lär 
 
 ## Inte med än
 
-- Rådgivarna, stora möten, The Brand (den fjärde segern) och The Real One.
+- Stora möten och The Brand (den fjärde segern).
+- Nytt ljud och ny musik.
 - Asien, Mellanöstern, Sydamerika och Afrika, och åren efter 2017.
-- Sparat spel. Laddar man om sidan börjar det om.
+- Poänglista med andra. Det bästa resultatet sparas bara på den telefon man spelar på.
