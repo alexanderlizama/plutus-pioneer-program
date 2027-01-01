@@ -274,6 +274,16 @@ Sparat till senare, ihop med år 2018: en vändpunkt i mitten av året, långsam
 - **Vinst hemma:** hotet försvinner, pengar till kartan, ett starkare kort och tålamod tillbaka.
 - **Verkliga händelser** blir matcher, val före en match och nyheter på kartan. De blir inte kort. Händelser där människor dog blir aldrig en match.
 
+## De verkliga händelserna (byggt i matchprototypen)
+
+- **Aldrig "He did this" vid valet.** Man får veta det efteråt, i fredagsrapporten.
+- **Tre val:** klokt, fräckt och galet. Ibland är det galnaste det sanna.
+- **Olika varje gång:** tolv händelser dras ur en stor hög från 2017.
+- **Samma val som han** ger ett kort som bara finns där. Korten är bara bra, utan baksida.
+- **Nya motståndare hemma:** FBI, hans egna i Vita huset och Nordkorea.
+- **Länderna** får en lapp på kartan när något har hänt där, med tre val först.
+- **Ett tyst kort per spel** för det allvarliga, utan skämt, musik eller belöning.
+
 ## Trumps utseende
 
 Vindhår, kisande ögon och putande mun, rund som en boll, mer orange hud, öppen kavaj med jättelång slips, och mer guld ju mäktigare han blir. Dansen med knytnävarna, dragspelet, tummen upp och armarna i kors. Keps, telefon och tjock svart penna. Läsk och hamburgare valdes bort.

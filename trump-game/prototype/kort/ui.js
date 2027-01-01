@@ -63,10 +63,10 @@ function big(){const e=$('#big'),c=sel&&S.hand.find(x=>x.i===sel);e.hidden=!c;if
    else h+=`<button class="go" data-opt="self">Play it</button>`}
   else if(!T.land.length&&!T.move.length)h+='<p class="no1">There is nothing to use it on this week.</p>'}
  e.innerHTML=h;e.scrollTop=0}
-// Ett verkligt kort: som han gjorde, på ditt sätt, eller inte alls
+// Ett verkligt kort: två vägar utan etikett, eller inte alls. Vad han gjorde står i fredagsrapporten
 const dt=d=>new Date(d+(d.length<8?'-01':'')+'T12:00Z').toLocaleDateString('en-US',{month:'long',day:'numeric',year:'numeric',timeZone:'UTC'}),srcOf=m=>{const r=m.real&&REAL[m.real]||m.url&&m;return r?`<a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.pub)}</a>, ${dt(r.date)}`:''};
-function bigDeed(e,c){const d=KORT.deedOf(c),B=(x,i,l)=>`<button data-opt="${i}"><small>${l}</small><b>${esc(x.n)}</b><span class="up">${esc(x.g)}</span><span class="dn">But: ${esc(x.b[0].toLowerCase()===x.b[0]||/^(It |The |Your |You |They |They’|More |Some|Nob|A |There|He |She |People|Two )/.test(x.b)?x.b[0].toLowerCase()+x.b.slice(1):x.b)}</span></button>`;
- e.className=d.sol?'gry':'';e.innerHTML=`<button class="kx" data-a="unsel" aria-label="Put it back">×</button><div class="bh"><h2>${esc(d.n)}</h2><p>${esc(d.t)}</p></div><p class="src">This is from his real week. It is free, and it is gone on Friday.</p><div class="kpl">${B(d.did,0,'What he did')}${B(d.own,1,'Your way')}</div><p class="lv">Or leave it, and let the week pass.</p>`;e.scrollTop=0}
+function bigDeed(e,c){const d=KORT.deedOf(c),B=(x,i)=>`<button data-opt="${i}"><b>${esc(x.n)}</b><span class="up">${esc(x.g)}</span><span class="dn">But: ${esc(x.b[0].toLowerCase()===x.b[0]||/^(It |The |Your |You |They |They’|More |Some|Nob|A |There|He |She |People|Two )/.test(x.b)?x.b[0].toLowerCase()+x.b.slice(1):x.b)}</span></button>`;
+ e.className=d.sol?'gry':'';e.innerHTML=`<button class="kx" data-a="unsel" aria-label="Put it back">×</button><div class="bh"><h2>${esc(d.n)}</h2><p>${esc(d.t)}</p></div><p class="src">This is from his real week. It is free, and it is gone on Friday.</p><div class="kpl">${(d.id.length%2?[0,1]:[1,0]).map(i=>B(i?d.own:d.did,i)).join('')}</div><p class="lv">Or leave it, and let the week pass.</p>`;e.scrollTop=0}
 // --- Lagren ovanpå
 const head=(t,s)=>`<div class="oh"><small>${s||''}</small><h2 tabindex="-1">${t}</h2></div>`,close='<button class="kx" data-a="close" aria-label="Close">×</button>';
 const real=m=>{const a=srcOf(m);return a?`<p class="src">A real event, told our way. Source: ${a}</p>`:m.else?'<p class="src">This never happened. It happens here because of what you have done.</p>':'<p class="src">This is invented.</p>'};

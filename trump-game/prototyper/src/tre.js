@@ -61,6 +61,7 @@ function figur(f){const G=new T.Group(),kropp=new T.Group(),huv=new T.Group();G.
  // Näsa och öron
  const nz=form(V(0,-.16,.98).normalize()).z,ns=f.näsa||1;huv.add(M(slinga([[0,.1,nz-.06],[0,-.03,nz+.03*ns],[0,-.14,nz+.1*ns],[0,-.19,nz+.05]],[.035*ns,.055*ns,.088*ns,.06*ns],{platt:1,n:18,m:16}),hud));for(const s of[-1,1])huv.add(M(agg(.046*ns,.042*ns,.06*ns),hud,s*.06*ns,-.165,nz+.015));
  for(const s of[-1,1]){const o=M(klot(p=>V(p.x*.05,p.y*.15*(p.y>0?1.1:.95),p.z*.1*(1-.25*kl(-p.y))),16,20),hud,s*f.w*1,-.05,-.03);o.rotation.set(0,s*.45,s*-.12);huv.add(o);const i=M(agg(.022,.07,.036,10,12),mat(f.skugga,{rim:0}),s*(f.w+.036),-.045,.03);i.rotation.copy(o.rotation);huv.add(i)}
+ if(f.solglas){const gm=mat('#15171f',{rim:.9}),ex=(f.ex||.385)*f.w;for(const s of[-1,1]){const d=form(V(s*.36,.03,.93).normalize());huv.add(M(agg(.15,.1,.03,14,20),gm,s*ex,.03,d.z+.045));huv.add(M(slinga([[s*(ex+.13),.05,d.z+.01],[s*(f.w+.01),.05,.12],[s*(f.w+.02),.03,-.05]],[.014,.014,.014],{n:10,m:8}),gm))}huv.add(M(slinga([[-.1,.06,form(V(0,.03,1)).z+.05],[0,.075,form(V(0,.03,1)).z+.08],[.1,.06,form(V(0,.03,1)).z+.05]],[.014,.014,.014],{n:8,m:8}),gm))}
  if(f.glas){const gm=mat('#3a3540',{rim:.2}),ex=(f.ex||.36)*f.w,ey=(f.ey??.02)*f.h;for(const s of[-1,1]){const q=form(V(s*.36,.03,.93).normalize()),r=M(new T.TorusGeometry(.135,.013,8,32),gm,s*ex,ey,q.z+.05);r.rotation.y=s*.32;r.scale.y=.82;huv.add(r);huv.add(M(slinga([[s*(ex+.13),ey+.02,q.z-.01],[s*(f.w+.03),ey+.03,.2],[s*(f.w+.03),ey,-.02]],[.012,.012,.012],{n:10,m:6}),gm))}huv.add(M(slinga([[-.07,ey+.02,nz+.06],[0,ey+.045,nz+.08],[.07,ey+.02,nz+.06]],[.012,.012,.012],{n:8,m:6}),gm))}
  // Håret: en mössa med tydligt hårfäste, och lockar ovanpå
  const hårG=new T.Group();huv.add(hårG);const mössa=(fäste,tj,m=hårM)=>M(nat(22,60,(t,a)=>{const ph=a*Math.PI*2,th=t*fäste(Math.abs(((a*2+1)%2)-1),Math.sin(ph)),d=V(Math.sin(th)*Math.sin(ph),Math.cos(th),Math.sin(th)*Math.cos(ph)),k=Math.pow(1-Math.pow(t,6),.5);return form(d,1+tj*k-.02*(1-k))}),m);
@@ -142,6 +143,8 @@ const FRIS={
   lock([[-.48,.8,.72,1.03],[-.08,.72,.96,1.14],[.34,.6,.94,1.17],[.66,.52,.78,1.26]],[.03,.1,.085,.006],.5)},
  keps:({mössa,hårG,f,lock})=>{const k=mat(f.keps||'#d8283c',{rim:.3});hårG.add(mössa(a=>mix(.9,1.9,sm(.2,.5,a)),.03));hårG.add(mössa(a=>mix(1.02,1.3,sm(.1,.5,a)),.1,k));const s=M(slinga([[-.44,f.h*.5,.34],[-.25,f.h*.5,.72],[0,f.h*.52,.84],[.25,f.h*.5,.72],[.44,f.h*.5,.34]],[.1,.2,.24,.2,.1],{platt:.16,mot:[0,-3,0],n:22,m:10}),k);hårG.add(s)},
  lång:({mössa,lock,hårG})=>{hårG.add(mössa(a=>mix(.95,2.5,sm(.1,.42,a)),.09));for(const s of[-1,1]){lock([[s*.1,.9,.55,1.03],[s*.6,.6,.62,1.16],[s*.95,.1,.3,1.16],[s*.9,-.5,.1,1.2],[s*.6,-.85,-.05,1.15]],[.06,.16,.18,.17,.03],.5);lock([[s*.3,.5,-.8,1.1],[s*.5,-.1,-.85,1.18],[s*.45,-.7,-.6,1.25]],[.1,.26,.05],.4)}},
+ // rakat på sidorna och en hög kloss ovanpå
+ kloss:({mössa,hårG,f,hårM})=>{hårG.add(mössa(a=>mix(.72,1.25,sm(.2,.55,a)),.012));hårG.add(M(skivor([[f.h*.5,f.w*.74,f.d*.66,-.1],[f.h*.66,f.w*.9,f.d*.82,-.05],[f.h*.86,f.w*.96,f.d*.93,-.01],[f.h*1.06,f.w*.9,f.d*.9,.01],[f.h*1.2,f.w*.66,f.d*.68,.0],[f.h*1.25,.01,.01,-.02]],{n:24,m:44,q:.72}),hårM))},
  stubb:({mössa,hårG})=>{hårG.add(mössa(a=>mix(.8,1.9,sm(.18,.5,a))+.12*Math.exp(-Math.pow((a-.3)/.06,2)),.035))}};
 // --- Världen
 const TID={value:0};
@@ -213,6 +216,8 @@ const MÄN={
  domare:{w:.52,h:.64,jaw:.82,hud:'#c98a62',skugga:'#96603f',hår:'#4a3a38',öga:'#3a241a',eh:.18,näsa:.9,frisyr:'lång',glas:1,kostym:'#3a3648',mörk:'#1e1b28',tröja:1,krås:1,håll:'händer'},
  senator:{w:.55,h:.65,jaw:.86,hud:'#f6c9ab',skugga:'#cf9474',hår:'#e6e2da',bryn:'#c4beb2',öga:'#5c7f92',frisyr:'sida',kostym:'#5b6272',mörk:'#343945',slips:'#2f62b5',rynk:2,håll:'öppen'},
  pappa:{w:.54,h:.65,jaw:.84,hud:'#d9a074',skugga:'#a87048',hår:'#2e2226',öga:'#3a241a',eh:.18,frisyr:'sida',kostym:'#3f9a8a',mörk:'#256058',byxor:'#4a5578',tröja:1,håll:'öppen'},
+ agent:{w:.51,h:.68,jaw:.84,haka:.06,hud:'#e6ae86',skugga:'#b57a56',hår:'#3a2a24',öga:'#3a2418',eh:.15,ew:.2,frisyr:'stubb',solglas:1,kostym:'#2c3350',mörk:'#171b30',slips:'#8a1f2c',mun:'rak',håll:'kors',bredd:.58,lång:.1},
+ kim:{w:.6,h:.59,jaw:1,kind2:.14,haka:.04,hud:'#f3c79c',skugga:'#cf9468',hår:'#1d1a20',bryn:'#1d1a20',öga:'#2a1a14',eh:.11,ew:.19,ex:.36,bt:.07,näsa:.8,dubbel:1,frisyr:'kloss',kostym:'#3d4152',mörk:'#232633',tröja:1,ficka:1,mage:.34,bredd:.62,håll:'händer'},
  barn:{w:.56,h:.58,jaw:.9,hud:'#d9a074',skugga:'#a87048',hår:'#3a282a',öga:'#3a241a',eh:.24,ew:.26,näsa:.6,frisyr:'lång',kostym:'#f0a63a',mörk:'#a86a1a',byxor:'#5a6fa8',tröja:1,håll:'öppen',huvud:1.22,skala:.56},
  panama:{w:.57,h:.63,jaw:.9,kind2:.04,hud:'#eebd95',skugga:'#c98a66',hår:'#9a9087',öga:'#4a3324',eh:.15,ew:.2,ex:.37,frisyr:'sida',glas:1,kostym:'#3d4a78',mörk:'#232b4b',slips:'#2f62b5',rynk:1,mun:'rak',håll:'vila'}};
 // Ingen 3D i webbläsaren: säg det, i stället för en tom skärm
