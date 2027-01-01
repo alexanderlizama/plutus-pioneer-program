@@ -26,6 +26,7 @@
 - `node sim.js <antal> <första frö> <utfil>` spelar hela världar. `node sim.js slå <filer...>` slår ihop delarna till `src/worlds.json`. `node sim.js prov <antal>` skriver bara ut siffror. En miljon spel tar ungefär en halvtimme på tre kärnor.
 - **Ändras kort, regler eller motor måste världarna räknas om**, annars stämmer inte siffrorna i spelet. Ändringar i `ui.js`, `show.js`, `mapview.js`, `places.js`, `scenes.js`, `desk.js` och `style.css` påverkar dem inte.
 - De simulerade spelarna har påhittade vanor. Siffrorna säger hur ovanligt ett spel är, inte hur sannolikt något var i verkligheten.
+- Spelet sparas i webbläsaren efter varje drag, med en reservkopia från veckans början. Trasiga sparningar upptäcks (`okSave` i `ui.js`) och fält som saknas i äldre spel fylls i. Ändras sparningens form så att gamla spel inte kan fyllas i: höj `VER` och `v` i `newGame`.
 - `node test.js [spelstil]` spelar hundratals omgångar per spelstil, kontrollerar regler, dörrar och minne, och visar hur ofta olika spelstilar klarar sig.
 
 Repliker, inlägg och reaktioner är påhittade. Lojalitet och kompetens är satiriska spelvärden.
