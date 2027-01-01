@@ -155,3 +155,10 @@ Senare svar (formulär):
 - **Två steg:** först en sida som berättar vad som händer, sedan en sida med valen.
 - **Rörelse:** besluten (underskrift, stämpel, visare), kartan (pilar, trupper, färg som sprider sig) och personerna (miner). Allt står still om telefonen är inställd på mindre rörelse.
 - **Oförändrat:** när skämten tystnar blir allt grått och stilla.
+
+## Ljus och material (game-visuals)
+
+- Varje plats har en ljuskälla med en anledning: solen, fönstren, skrivbordslampan, gatlyktan, strålkastarna. Den ska alltid lysa på något.
+- Skrivbordet har en lampa uppe till vänster. Alla skuggor där faller nedåt höger.
+- Allt är papper: kartan har vikningar och affischerna har korn. Bara toningar, inga tunga filter, så att det går mjukt på mobilen.
+- Allvarliga kort är svartvita. Bara ljusens lågor har färg.

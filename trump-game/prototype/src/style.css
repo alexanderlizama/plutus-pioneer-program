@@ -241,3 +241,15 @@ i>b{display:block;height:100%;background:currentColor;transition:width .5s}.res 
 #app #phone .scr{gap:9px}}
 @media(orientation:landscape) and (max-height:500px){#app .cty1{background:#22335f}#app .cty1 .scn{width:390px;max-width:72%;margin-left:auto;-webkit-mask-image:linear-gradient(90deg,#0000,#000 38%);mask-image:linear-gradient(90deg,#0000,#000 38%)}#app .cty1 .bb{width:46%}}
 @media(orientation:landscape) and (max-height:500px) and (max-width:720px){.gw1{position:absolute;clip-path:inset(50%)}}
+/* --- Ljus och papper (game-visuals): en lampa uppe till vänster lyser på hela skrivbordet, skuggorna faller nedåt höger --- */
+#app{--lamp:#ffdf9a4d;background:radial-gradient(95% 62% at 24% -6%,var(--lamp),#ffdf9a00 70%),radial-gradient(130% 95% at 34% 24%,#0000 46%,#0000006b),repeating-linear-gradient(92deg,#0000 0 9px,#00000018 9px 11px,#0000 11px 27px,#ffffff0b 27px 29px,#0000 29px 41px),linear-gradient(var(--w1),var(--w2))}
+#app[data-era="3"]{--lamp:#fff3c880}
+#stage{box-shadow:5px 9px 18px #0008,inset 0 0 0 1px #0004}
+#fold,[data-era="1"] #fold,[data-era="2"] #fold,[data-era="3"] #fold{--cr:#fff6 0,#fff0 7px;background:radial-gradient(80% 62% at 16% -8%,#fff8dc52,#fff8dc00 66%),radial-gradient(120% 110% at 26% 12%,#0000 60%,#2b18082e),linear-gradient(90deg,#3a240f00 calc(33.3% - 12px),#3a240f24 33.3%,#fff5 33.3%,#fff0 calc(33.3% + 9px),#3a240f00 calc(66.6% - 12px),#3a240f24 66.6%,#fff5 66.6%,#fff0 calc(66.6% + 9px)),linear-gradient(#3a240f00 calc(50% - 10px),#3a240f1c 50%,#fff4 50%,#fff0 calc(50% + 8px))}
+.ob>svg:first-child{filter:drop-shadow(4px 6px 3px #0008)}#top .gs{box-shadow:3px 5px 7px #0006}
+.ill:before,.fph:before,.lc:before{content:'';position:absolute;inset:0;z-index:1;pointer-events:none;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.75' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .5 0 0 0 0 .5 0 0 0 0 .5 1.6 0 0 0 -.45'/%3E%3C/filter%3E%3Crect width='180' height='180' fill='%23000'/%3E%3Crect width='180' height='180' fill='%23fff' filter='url(%23n)'/%3E%3C/svg%3E") 0 0/180px;mix-blend-mode:soft-light;opacity:.42}
+.lc{position:relative}.lc:before{height:136px;bottom:auto}.fph>span{z-index:2}
+#app[data-era="2"],#app[data-era="3"]{background:radial-gradient(95% 62% at 24% -6%,var(--lamp),#ffdf9a00 70%),radial-gradient(130% 95% at 34% 24%,#0000 52%,#0000002e),repeating-linear-gradient(92deg,#0000 0 9px,#00000018 9px 11px,#0000 11px 27px,#ffffff0b 27px 29px,#0000 29px 41px),linear-gradient(var(--w1),var(--w2))}
+#app[data-era="3"]{--w2:#a8770e}
+.ill:before,.fph:before,.lc:before{opacity:.3}.sol .ill:before{opacity:.2}
+[data-era="3"] .ob:not(.mn)>svg:first-child{filter:drop-shadow(4px 1px 2px #0005);margin-bottom:3px}[data-era="3"] .ob:not(.mn) b{background:#f6dc86;border-radius:3px;padding:1px 7px;margin:-1px 0;box-shadow:1px 2px 3px #0005}

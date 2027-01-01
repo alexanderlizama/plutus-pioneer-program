@@ -17,7 +17,7 @@
 - `src/mapview.js`: ritar världskartan och USA-kartan
 - `src/faces.js`: rådgivarnas och världsledarnas porträtt och Mount Rushmore
 - `src/show.js`: guldstegen, Trump i andras bilder, livet på kartan, stora ögonblick och ljud (allt ljud görs i webbläsaren)
-- `src/scenes.js`: platserna som återkommer (Ovala rummet, gränsen, Mar-a-Lago med flera), ljuset och föremålen. `SCENEOF` säger vilken plats varje händelse får. En ny händelse behöver en rad där.
+- `src/scenes.js`: platserna som återkommer (Ovala rummet, gränsen, Mar-a-Lago med flera), ljuset och föremålen. `SCENEOF` säger vilken plats varje händelse får. En ny händelse behöver en rad där. Ljuset sätts av `lamps`, `ground`, `cast` och `spill`: varje plats har en ljuskälla som lyser på något, och skuggor faller bort från solen.
 - `src/desk.js`: skrivbordet, alltså mätarna med nålar, föremålen i nederkanten, affischerna, ansikten som byter min och pilarna på kartan
 - `src/ui.js`, `src/style.css`, `src/shell.html`: kort, telefon och styrning
 - `src/map.json`: världskarta från Natural Earth via world-atlas (fri att använda). `src/us.json`: USA via us-atlas (ISC)
