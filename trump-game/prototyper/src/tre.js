@@ -94,6 +94,7 @@ const H=(e,h,t='vila',r=0)=>({e,h,t,r});
 // Saker i handen
 const SAK={telefon:()=>{const g=new T.Group();g.add(M(new T.BoxGeometry(.25,.44,.035),mat('#ffc832',{rim:.6})));g.add(M(new T.BoxGeometry(.21,.4,.04),mat('#232738',{rim:.2}),0,0,-.004));g.add(M(agg(.03,.03,.012,8,12),mat('#8fd8ff',{rim:0}),.06,.15,.02));g.position.set(0,.17,.02);g.rotation.set(-.12,.25,0);return g},
  penna:()=>{const g=new T.Group(),k=mat('#1d1f2b',{rim:.7});g.add(M(slinga([[0,-.26,0],[0,0,0],[0,.24,0]],[.058,.06,.056],{n:12,m:14}),k));g.add(M(slinga([[0,.22,0],[0,.32,0],[0,.39,0]],[.04,.034,.012],{n:8,m:12}),mat('#f4f4f8')));g.add(M(slinga([[0,-.08,0],[0,0,0],[0,.08,0]],[.064,.066,.064],{n:4,m:14,rund:0}),mat('#ffc832',{rim:.6})));g.position.set(0,.06,.03);g.rotation.set(.3,0,.35);return g}};
+SAK.mik=()=>{const g=new T.Group();g.add(M(slinga([[0,-.2,0],[0,0,0],[0,.16,0]],[.03,.036,.045],{n:10,m:10}),mat('#2a2f45',{rim:.4})));g.add(M(agg(.085,.1,.085,12,16),mat('#8fa0bd',{rim:.4}),0,.24,0));g.position.set(0,.08,.03);g.rotation.set(.5,0,-.15);return g};
 // Öppen kavaj över skjorta och mage. Slagen följer kanten hela vägen ner
 function öppenKavaj(K,jack,f,{b,L,lg,vit,guld,GU}){const g=jack.userData.g,sg=jack.userData.sg,gap=y=>mix(.84,.33,sm(.7,1.98,y)),yta=(t,v,ut)=>V(sg(Math.sin(v))*(g(1,t)+ut),g(0,t),sg(Math.cos(v))*(g(2,t)+ut)+g(3,t)),ty=y=>{let t=0;while(t<1&&g(0,t)<y)t+=.004;return t},kav=mat(f.kostym,{rim:.35,m:{side:T.DoubleSide}}),lj=mat('#'+new T.Color(f.kostym).multiplyScalar(1.3).getHexString(),{rim:.3}),gul=mat(GU,{rim:.6});
  K.add(M(jack,vit));K.add(M(nat(34,64,(t,a)=>{const k=t*.955,h=gap(g(0,k));return yta(k,-(h+(6.28319-2*h)*a),.055)},1),kav));
@@ -117,6 +118,7 @@ const HÅLL={vila:[H([.14,-.42,-.02],[.16,-.82,.12],'vila',1.4),H([.14,-.42,-.02
  drag:[H([.24,-.38,.08],[.08,-.24,.46],'öppen',-1.5),H([.24,-.38,.08],[.08,-.24,.46],'öppen',-1.5)],
  dans:[H([.24,-.38,-.04],[.02,-.3,.4],'knyt',0),H([.24,-.38,-.04],[.02,-.3,.4],'knyt',0)],
  telefon:Object.assign([H([.2,-.36,.14],[-.16,.06,.42],'knyt',.2),H([.17,-.42,.06],[-.16,-.5,.3],'vila',.3)],{sak:[0,'telefon']}),
+ mik:Object.assign([H([.24,-.34,.2],[.2,-.02,.62],'knyt',.2),H([.14,-.42,-.02],[.16,-.82,.12],'vila',1.4)],{sak:[0,'mik']}),
  penna:Object.assign([H([.26,-.3,.16],[.24,.1,.44],'knyt',.2),H([.14,-.42,-.02],[.16,-.82,.12],'vila',1.4)],{sak:[0,'penna']}),
  haka:[H([.15,-.42,.12],[-.38,-.5,.42],'vila',.2),H([.06,-.44,.28],[-.28,.02,.56],'knyt',-.3)]};
 // Frisyrer: många lockar tätt ihop, smala där de börjar och spetsiga där de slutar
@@ -178,6 +180,7 @@ const GEST={
  tumme:{h:'tumme',m:'happy',f:(t,u)=>{const e=Math.min(1,t*4);u.armar[0].rotation.x=-.14*Math.abs(Math.sin(t*4.5))*e;u.armar[1].rotation.x=-.12*Math.max(0,Math.sin(t*5.5));u.kropp.rotation.y=-.1*e}},
  sur:{h:'kors',m:'angry',f:(t,u)=>{const e=sm(0,.35,t);u.kropp.rotation.y=.42*e;u.huv.rotation.y+=-.2*e+.05*Math.sin(t*2);u.kropp.rotation.x=-.05*e}},
  telefon:{h:'telefon',m:'',f:(t,u)=>{const e=sm(0,.3,t);u.huv.rotation.x+=.13*e;u.huv.rotation.y+=-.2*e;u.armar[0].rotation.x=.015*Math.sin(t*19)}},
+ slå:{h:'pek',m:'angry',f:(t,u)=>{const e=Math.sin(Math.min(1,t/.9)*Math.PI);u.kropp.rotation.x=.16*e;u.kropp.position.z=.28*e;u.armar[1].rotation.x=-.12*Math.sin(t*11)*e}},
  penna:{h:'penna',m:'',f:(t,u)=>{u.armar[0].rotation.y=.2*Math.sin(t*6);u.armar[0].rotation.x=-.06+.12*Math.cos(t*6);u.huv.rotation.y+=-.25*sm(0,.3,t)}}};
 const avsluta=u=>{u.gest=null;u.kropp.rotation.set(0,0,0);u.kropp.position.set(0,u.y0,0);u.håll(u.f.håll||'vila');u.min(u.mood,0)};
 function scen(host,o={}){const r=ritare(),s=new T.Scene(),c=new T.PerspectiveCamera(o.fov||26,1,.1,220),sol=ljus(s),figs=[],rör=[];host.prepend(r.domElement);r.domElement.className='tre';r.domElement.setAttribute('aria-hidden','true');let W=0,Hh=0,t=o.t||3,förr=0;
@@ -197,6 +200,8 @@ return{GEST,ihop,palt,geo,TIDER,färga,palm:I(palm),kaktus:I(kaktus),lada,stuga:
 // --- Människorna. En rad var
 const MÄN={
  trump:{w:.6,h:.63,d:.62,jaw:1.03,kind2:.17,haka:.1,hud:'#f58f3c',skugga:'#c4581c',ring:'#ffe6c4',kind:'#e85f2a',hår:'#f7cd57',bryn:'#eebf4b',öga:'#4f8fc4',lock:1,eh:.092,ew:.2,ex:.365,ey:.03,by:-.055,bt:.125,argupp:.045,trut:1.45,läpp:'#d2694c',rynk:1,näsa:1,frisyr:'vind',vind:1,öppen:1,ben:.2,huvud:1.04,kostym:'#2f4fb0',mörk:'#1b2a66',slips:'#e0202f',lösslips:1,mage:.62,bredd:.62,nål:1,håll:'ok',lång:.06},
+ canada:{w:.52,h:.67,jaw:.8,haka:.06,hud:'#f5c6a4',skugga:'#cf9070',hår:'#3a2826',öga:'#5b3d2a',eh:.18,näsa:.9,frisyr:'våg',kostym:'#3f5f8f',slips:'#c9263a',håll:'händer'},
+ reporter:{w:.51,h:.65,jaw:.76,hud:'#c98d66',skugga:'#9a6042',hår:'#2a1c22',öga:'#3a2418',eh:.19,glas:1,frisyr:'lång',kostym:'#3f8f8a',slips:'#ffd23c',håll:'mik'},
  mexico:{w:.53,h:.64,jaw:.78,haka:.05,hud:'#f0b98c',skugga:'#c9855c',hår:'#33212a',öga:'#5a3320',eh:.2,näsa:.84,frisyr:'våg',kostym:'#2c3f86',mörk:'#172150',slips:'#1f9a5b',håll:'händer'},
  greenland:{w:.55,h:.66,jaw:.84,hud:'#f9c7a4',skugga:'#d98f70',hår:'#b59c7c',öga:'#3f7fae',eh:.175,näsa:.95,frisyr:'sida',kostym:'#4c6d94',mörk:'#2a3d58',slips:'#c5283a',rynk:1,håll:'öppen'},
  mattis:{w:.5,h:.72,jaw:.8,haka:.07,hud:'#f0bd9b',skugga:'#c4826a',hår:'#dcd8cf',bryn:'#b9b2a6',öga:'#5c7f92',eh:.15,ew:.21,lock:1,frisyr:'stubb',kostym:'#55607a',mörk:'#30374a',slips:'#2f62b5',rynk:2,mun:'rak',näsa:1.15,bredd:.58,håll:'haka',lång:.08},

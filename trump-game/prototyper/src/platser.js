@@ -50,4 +50,4 @@ const FÅ={},foto=(k,f,w,h)=>FÅ[k]||(FÅ[k]=T3.foto(f,w,h).toDataURL('image/web
 const bild=([p,natt,sak])=>foto([p,natt,sak].join(),(s,c)=>P[p](s,c,{natt,sak}),860,960);
 // Små runda porträtt till valen: samma figurer, bara huvudet
 const porträtt=(k,hum)=>foto('p'+k+hum,(s,c)=>{const f=T3.figur(MÄN[k]);f.userData.min(hum);f.rotation.y=-.22;s.add(f);const y=2.66+(MÄN[k].lång||0);c.position.set(0,y+.05,5.2);c.lookAt(0,y+.06,0)},132,132);
-return{bild,porträtt,P}})();
+return{bild,porträtt,P,usflagga,golv,talarstol,rygg,fana,gran,klubba,skylt,tavla,text,låda}})();

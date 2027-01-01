@@ -262,3 +262,18 @@ Sparat till senare, ihop med år 2018: en vändpunkt i mitten av året, långsam
 - Ägda länder gör ett litet jobb varje vecka.
 - King for Life ska lyckas ungefär vart femte försök.
 - Provversionen är fortfarande tolv veckor.
+
+## Matcherna (byggt som prototyp, reglerna i MATCHER.md)
+
+- **Kartan är spelplanen.** Varje vecka väljer man ett land eller sin hemmaplan, och det blir en match med kort som i Slay the Spire.
+- **Deras Nej mot ditt tålamod**, tre energi per runda, två till tre minuter per match.
+- **Tre lekar:** The Deal (förhandling), The Threat (attack) och The Show (hemma). Åtta kort i varje, och några kort som finns i alla.
+- **Tålamodet följer med** mellan matcherna. Golf ger tillbaka det.
+- **Förlust:** länderna går ihop, och det kostar pengar. Skandalkort och att förlora ett land valdes bort.
+- **En match för små länder, två för stora.** Varje ledare har egna drag som syns i förväg, och en egen regel.
+- **Vinst hemma:** hotet försvinner, pengar till kartan, ett starkare kort och tålamod tillbaka.
+- **Verkliga händelser** blir matcher, val före en match och nyheter på kartan. De blir inte kort. Händelser där människor dog blir aldrig en match.
+
+## Trumps utseende
+
+Vindhår, kisande ögon och putande mun, rund som en boll, mer orange hud, öppen kavaj med jättelång slips, och mer guld ju mäktigare han blir. Dansen med knytnävarna, dragspelet, tummen upp och armarna i kors. Keps, telefon och tjock svart penna. Läsk och hamburgare valdes bort.
