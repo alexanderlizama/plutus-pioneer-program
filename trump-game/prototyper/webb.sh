@@ -1,0 +1,3 @@
+#!/bin/bash
+# Släpper fram högst två webbläsare åt gången, så att datorn inte kvävs: ./webb.sh node kontroll.js …
+d=${TMPDIR:-/tmp};while :;do for i in 1 2;do exec 9>"$d/tgp-webb-$i.lock";if flock -n 9;then "$@";exit $?;fi;done;sleep .4;done
