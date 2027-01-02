@@ -528,3 +528,27 @@ Kvar att bestämma innan 2026 byggs: vem striden 2028 står mellan, eftersom han
 - **En ny våning i Trump Tower** kommer efter månadens tidning, inte mitt i en vinst.
 - Finns det inget kort kvar att göra bättre kan man tacka nej till landets kort.
 - **Svårigheten är inställd på nytt,** så att det går ungefär lika ofta som förut. En liten lek med bättre kort är starkare än en stor. Därför slår länder som man köper eller tar hårdare från 2018, och det är svårare att vägra lämna över makten. Mellanårsvalet är lite lättare.
+
+## Händelserna görs om (formulär)
+
+- **Nästan allt är verkligt.** Åren 2017 till 2020 bygger alla stora och små händelser på något som har hänt.
+- **Raka rubriker.** Rubriken säger rakt ut vad som händer (“Trump visits Japan”). Humorn finns i texten under.
+- **Båda sorterna märks:** “Real” med datum, och “Your world” på det påhittade. Märket säger aldrig vilket val han gjorde.
+- **Två av valen är verkliga, ett är galet.** Ett är det han gjorde, ett är något som någon annan verkligen föreslog, och det tredje är påhittat. Boken berättar vem som föreslog det.
+- **Återkommande händelser:** väder och katastrofer, priser och börsen, staten som stänger, högtider och sport. Oftast är det en rad i tidningen. Ungefär var tredje månad blir det en egen scen med val.
+- **De minns vad man gjorde förra gången.**
+- **Vädret:** rätt storm i rätt månad 2017 till 2020. Därefter är stormarna påhittade och blir värre om man har struntat i klimatet.
+- **Påhittade händelser** kommer bara när spelaren har orsakat dem, också före 2021. De börjar rimligt och blir galnare ju mer världen har ändrats. I The Real One kommer de inte.
+- **2021–2024 från Mar-a-Lago:** det som gäller honom själv är verkligt (åtalen, Butler, partiet). Världen utanför är påhittad och galnare, men de åren handlar det mindre om omvärlden.
+- **Ordning:** 2017 till 2020 görs om först och provspelas. Sedan byggs 2021 till 2024 på samma sätt.
+
+**Så blev det när det byggdes (2017–2020):**
+
+- **Ungefär en händelse av tio är påhittad,** resten är verkliga. Den som inte tar några länder ser färre. Den första kommer efter ungefär ett halvår. Räknat med 40 simulerade spel per spelsätt: 6 till 10 påhittade av ungefär 80 händelser.
+- **Repliken säger vem som talar.** Namnet står före citatet.
+- **En rådgivare som har slutat står inte kvar i bilden.** En general, en agent eller en vakt tar platsen, och texten säger att personen har slutat när det behövs. Jared och Ivanka är familj och stannar.
+- **Händelser senare i samma månad** som inte längre stämmer efter valet faller bort. Öppnar man staten igen kommer ingen fråga om att öppna den.
+- **Våningarna i Trump Tower kostar mer Greatness.** De nya händelserna gav ungefär en femtedel mer än de gamla. Nu är svårigheten ungefär som förut.
+- **Påhittade folkmassor** (matcher, kongresser, luncher) kommer inte under pandemin.
+- **Inga skämt** i stormar, bränder, pandemin eller när människor har dött. Den 6 januari är ett undantag från regeln om två verkliga val och ett galet.
+- **Källorna:** varje verklig händelse har en länk i boken. 42 av 380 länkar går till NPR, som inte släpper in automatiska besök. Där är uppgifterna kontrollerade mot PBS, Wikipedia, FactCheck eller The American Presidency Project i stället, men själva länkarna är inte öppnade härifrån.

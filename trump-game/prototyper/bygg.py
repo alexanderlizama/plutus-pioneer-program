@@ -10,7 +10,7 @@ BOK={'match':('match-regler','match-data','match-tidning','bok','karta3','kortbi
 BOK['spel']=BOK['match']
 # Kampanjen 2017–2021: åren, motorn, reglerna, platserna, världen, rummet och matchens skärm
 ÅR=[x for x in('ar-2017','ar-2018','ar-2019','ar-2020') if os.path.exists(f'{d}/src/{x}.js')]
-BOK['kampanj']=('match-regler','match-data','karta3','kortbilder','motor','regioner',*ÅR,'figurer-nya','scener','motplatser','varld','ovala',*[x for x in('trosal',) if os.path.exists(f'{d}/src/{x}.js')],'duell',*[x for x in('kort-b1','kort-b2') if os.path.exists(f'{d}/src/{x}.js')],'kampanj-regler','kampanj-bok')
+BOK['kampanj']=('match-regler','match-data','karta3','kortbilder','motor','regioner',*ÅR,*[x for x in('handelser-2017','handelser-2018','handelser-2019','handelser-2020','handelser-2020b','ater-vader','ater-pengar','din-hemma','din-varlden') if os.path.exists(f'{d}/src/{x}.js')],'figurer-nya',*[x for x in('scener-vader','scener-langt') if os.path.exists(f'{d}/src/{x}.js')],'scener','motplatser','varld','ovala',*[x for x in('trosal',) if os.path.exists(f'{d}/src/{x}.js')],'duell',*[x for x in('kort-b1','kort-b2') if os.path.exists(f'{d}/src/{x}.js')],'kampanj-regler','kampanj-bok')
 def inom(css,rot,egna):
     '''Sätter rot framför varje regel, så att menyns utseende inte läcker ut i spelet. egna: klasser som sitter på roten själv'''
     css=re.sub(r'/\*.*?\*/','',css,flags=re.S);ut='';i=0
@@ -33,8 +33,8 @@ for m in re.finditer(r"real:(?:'([^']*)'|\"([^\"]*)\")",R(P+'kort/world.js')+R(P
     t=m.group(1) or m.group(2);e=ev[t];s=(e['sources'] or [{'publisher':'Wikipedia','url':e['via'][0]}])[0];real[t]={'date':e['date'],'summary':'','url':s['url'],'pub':s['publisher']}
 # Kampanjens händelser har egna källor: titeln slås upp i händelsebanken
 if 'kampanj' in sys.argv[1:] or len(sys.argv)==1:
-    js="const A={};for(const f of process.argv.slice(1)){const a=require(f);for(const e of[...a.händelser,...a.små,...(a.virus||[]),...(a.sjätte||[])])if(e.real)A[e.real]=1}console.log(JSON.stringify(Object.keys(A)))"
-    for t in json.loads(subprocess.run(['node','-e',js,*[f'{d}/src/{x}.js' for x in ÅR]],capture_output=True,text=True,check=True).stdout):
+    js="const A={},gå=o=>{if(o&&typeof o==='object'){if(typeof o.real==='string')A[o.real]=1;for(const k in o)gå(o[k])}};for(const f of process.argv.slice(1))gå(require(f));console.log(JSON.stringify(Object.keys(A)))"
+    for t in json.loads(subprocess.run(['node','-e',js,*[f'{d}/src/{x}.js' for x in [*ÅR,'ater-vader','ater-pengar'] if os.path.exists(f'{d}/src/{x}.js')]],capture_output=True,text=True,check=True).stdout):
         e=ev.get(t)
         if not e:print('saknas i händelsebanken:',t);continue
         s=(e['sources'] or [{'publisher':'Wikipedia','url':e['via'][0]}])[0];real[t]={'date':e['date'],'summary':'','url':s['url'],'pub':s['publisher']}

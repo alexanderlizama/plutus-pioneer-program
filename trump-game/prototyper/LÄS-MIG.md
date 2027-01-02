@@ -7,6 +7,24 @@
     node kampanj-prov.js 300 blandat      # räknar på balansen. Också rike, nobel, kung, slarv, hot och snäll3
     ./webb.sh node kampanj-spela.js 390x844 3 bilder 7   # spelar tre månader med riktiga tryck
 
+### Händelserna ligger i egna filer
+
+Man kan byta eller lägga till händelser utan att röra resten av spelet.
+
+| Fil | Vad som står där | Kontroll |
+|---|---|---|
+| `src/handelser-2017.js` till `handelser-2020.js` | Det verkliga, år för år: stora händelser med tre val och små nyheter till tidningen | `node kolla-data.js 2018` |
+| `src/handelser-2020b.js` | Viruset och den sjätte januari | `node kolla-data.js 2020` |
+| `src/ater-vader.js`, `src/ater-pengar.js` | Det som kommer tillbaka: stormar och bränder, staten som stänger, börsen och priserna, högtider och sport | `node kolla-data.js ater` |
+| `src/din-hemma.js`, `src/din-varlden.js` | Det påhittade, som bara kommer när spelaren har orsakat det | `node kolla-data.js din` |
+
+- **Ny verklig händelse:** två verkliga val och ett galet, rak rubrik, `han` (0 eller 1), `förslag` (vem som föreslog det andra) och en källa man har läst.
+- **Ny påhittad händelse:** `om` är orsaken (till exempel `äger_canada`) och `grad` är hur galen den är, 1 till 3. Ingen källa och inget datum.
+- **Hur ofta de kommer** står i `påhitt`, `GRAD` och `rubbad` i `src/kampanj-regler.js`.
+- **Nya platser och väder:** `src/scener-vader.js` och `src/scener-langt.js`.
+- Alla fält och regler för språket: `KONTRAKT.md`, avsnittet ”Verkligt, återkommande och din värld”.
+- Bygg om med `python3 bygg.py kampanj` efteråt.
+
 `spelet.html` är den förra versionen, tolv veckor från 2017. Den byggs av samma delar som proven, så det man ändrar i ett prov kommer med.
 
 De fem proven visar en del i taget och uppdateras var för sig.
