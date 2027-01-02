@@ -213,5 +213,5 @@ window.SPEL={på:true,hem,rör(){skriv(N3,document.body.classList.contains('lugn
  nytt(real){s=K.nytt(Math.floor(Math.random()*2**31)||1,{van:arv.spelat||sett.råd?1:0,real,arv:arv.kort});if(s.van)s.pengartips=1;öppna()},
  fort(){s=K.packa(sparat);öppna()}};
 document.addEventListener('visibilitychange',()=>{try{snd.sleep(document.hidden)}catch(e){}});
-hem();window.__k={get s(){return s},set s(x){s=x},K,kör,paus,hemma,tidning,nyår,slutet,sjätte,karta,strid,M3,tre,visa3,/* för kontrollen: hoppa till en viss månad */starta(x){s=x;spara();q1('#meny').hidden=true;öppna()},noll(){sparat=null;arv={};sett={};for(const k of[N1,N2,N3,N4,'tgp-bok2'])skriv(k,null);document.body.classList.remove('lugn');hem()},tips(){for(const k in TIPS)sett[k]=1}};
+hem();window.__k={match,get s(){return s},set s(x){s=x},K,kör,paus,hemma,tidning,nyår,slutet,sjätte,karta,strid,M3,tre,visa3,/* för kontrollen: hoppa till en viss månad */starta(x){s=x;spara();q1('#meny').hidden=true;öppna()},noll(){sparat=null;arv={};sett={};for(const k of[N1,N2,N3,N4,'tgp-bok2'])skriv(k,null);document.body.classList.remove('lugn');hem()},tips(){for(const k in TIPS)sett[k]=1}};
 }

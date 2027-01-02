@@ -74,7 +74,7 @@ const hemNej=(s,k)=>Math.max(20,Math.round(T.hem[k]*tidN(s)+s.arg[k]*T.arg+(s.ma
 const slag=s=>T.slagÅr[Math.min(SISTA,s.år)]+T.slagMån*(s.mån-1),låst=s=>s.van||s.år>2017?[]:[...(s.mån<5?['stay']:[]),...(s.mån<7?['med']:[])];
 const HEMVEM=(s,k)=>k==='fbi'?(s.år===2017&&!s.minne.comey_fired?'comey':'agent'):k==='staff'?{2017:'priebus',2018:'kelly',2019:'mulvaney',2020:'meadows'}[s.år]||'priebus':K.MOT[k].vem;
 // Vem man möter, som delar till motorn. typ: land, hem, rival, strid
-function mot(s,typ,who){if(typ==='land'){const l=ledare(s,who);return[{n:l.land==='Dominican Rep.'?'Dominican Republic':l.land,vem:l.vem,en:l.en,hon:l.hon,no:nejet(s,who),rule:l.rule,r:l.r,rt:l.rt,m:l.m,...(l.stor&&l.vänd?{vänd:l.vänd}:{})}]}
+function mot(s,typ,who){if(typ==='land'){const l=ledare(s,who);return[{n:namn(s,who).replace(/^The /,''),vem:l.vem,en:l.en,hon:l.hon,no:nejet(s,who),rule:l.rule,r:l.r,rt:l.rt,m:l.m,...(l.stor&&l.vänd?{vänd:l.vänd}:{})}]}
  if(typ==='hem'){const q=K.MOT[who],v=HEMVEM(s,who);return[{n:q.n,vem:v,no:hemNej(s,who),rule:q.rule,r:q.r,rt:q.rt,m:q.m}]}
  if(typ==='rival'){const q=K.MOT[who];return[{n:q.n,vem:q.vem,en:1,no:Math.round(84*tidN(s)+Math.min(16,summa(Object.values(s.flaggor).map(x=>x===who?2:0)))),rule:q.rule,r:q.r,rt:q.rt,m:q.m,vänd:{...q.vänd,m:q.m2}}]}
  const S=stridData(s,who),f=1+T.folkStrid*(46-s.folk)*(who==='vägra'?.5:1)+(s.år===2017||who==='riks'?T.mappStrid*s.mapp:0)+(who==='riks'&&s.val18&&!s.val18.huset?.08:0)-(who==='riks'&&s.val18&&s.val18.huset?.08:0)-.01*(s.senat||0)-Math.min(.06,.01*vänner(s).length),P=S.punkter.filter(p=>flagga(s,p.om)).sort((a,b)=>b.h-a.h),D=S.delar.length;
