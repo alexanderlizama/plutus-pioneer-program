@@ -387,3 +387,13 @@ Ersätter tolvveckorsspelet och "en runda är en vecka hela vägen".
 - **Förlorad match på kartan:** ett skräpkort, pengar och grannar som blir modigare (lite mer Nej).
 - **Byggtakt:** ett till två byggen per år. Till senare år: balsalen, guldkupolen och ansiktet på berget.
 - **Kartan ska vara verklighetstrogen med nästan alla länder.** Man tar regioner, inte hela världsdelar. Ersätter "en hel världsdel ger bonus". Förslag på regioner tas fram.
+
+### Förslag: hela världskartan i regioner (mitt förslag, inte beslutat)
+
+Underlag: `research/karta-forslag.json` och bilden `research/karta-forslag.png`.
+
+- 42 länder har en ledare och en match. 105 små länder följer en granne med ledare och tar med sig ett kort. 21 kan ingen ta: länder i krig eller djup kris, samt Taiwan.
+- 20 regioner med två eller tre ledare. Alla ägda ger en trofé, alla vänner en annan, blandat ingen.
+- Putin och Xi sätter flaggor på små länder. Varje flagga ger ledaren bredvid 4 mer Nej, högst 12.
+- Måste ändras: dagens regel att varje land gör allt annat Nej 20 procent högre gör den stora kartan omöjlig. The Empire (fyra länder i dag) behöver nya tal.
+- Kartdatan i `prototype/src/map.json` ritar Krim som ryskt. Det ska höra till Ukraina när kartan byggs.
