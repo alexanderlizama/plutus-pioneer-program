@@ -361,3 +361,22 @@ Ersätter tolvveckorsspelet och "en runda är en vecka hela vägen".
 - **The Empire, The Nobel och King for Life** tar hela spelet och kan nås tidigast omkring 2020. Då får man sluta som vinnare eller fortsätta och riskera allt.
 - **Svårighet:** ungefär ett försök av fem når hela vägen för den som spelat några gånger.
 - **Pandemin** spelas på allvar, utan matcher om sjukdomen. Satiren gäller bara det makten säger.
+
+### Fler svar (formulär, samma omtag)
+
+- **Hoppar man över kartan** får man mer tålamod.
+- **Händelser:** en stor per månad med tre val, och en eller två små som rubriker på kartan som ändrar något litet. De allra största kommer i rätt månad om man inte har gjort så att de inte kan hända.
+- **Lugna hemmaplan:** någon man väljer blir mindre arg och har mindre Nej nästa gång.
+- **Trump Store:** butik som öppnar några gånger per år. Kort, troféer och att bli av med ett kort.
+- **Troféer** kommer från stora motståndare (välj en av tre), hela världsdelar, färdiga byggen, ovanliga val (ofta med en hake) och gåvor från ledare, som vill ha något tillbaka senare.
+- **Hel världsdel:** egen trofé. Alla som vänner ger en annan trofé än om man äger dem. Blandat ger ingen.
+- **Tre lekar** som i dag. Vid nyår behåller man tio kort i varje.
+- **Greatness:** ett par våningar per år genom alla kapitel. De högsta ger regler, och toppen är The Greatest President.
+- **Motvikt:** länder kostar pengar varje månad, och folket tröttnar om man bara varit på kartan. Då blir årets strid svårare.
+- **Början:** januari har en händelse och en match, februari hemma, mars kartan, sedan byggen och rådgivare. Den som spelat förut får allt direkt.
+- **The Real One** är kvar som eget läge. Många rätt ett år ger en trofé.
+- **2017 slutar med den särskilda åklagaren.** En mapp vid Washington blir tjockare av varje fräckt val. Trycker man på den ser man vad han vet.
+- **Valet 2020 är den enda strid man får förlora.** Då kommer 6 januari och Mar-a-Lago. Man behåller kort och troféer men tappar de flesta länder.
+- **Världsdelar:** 2017 Nordamerika, 2018 Asien, 2019 Europa, 2020 Mellanöstern, 2021–2024 delstaterna, 2025 Sydamerika, 2026 Ryssland och Kina.
+- **Sista striden, december 2026,** beror på vägen: Xi och Putin vid samma bord, kommittén i Oslo eller väljarna.
+- **Epstein-filerna:** dyker upp som händelse med jämna mellanrum från 2019 och kostar något varje gång. Från 2025 finns också en egen mapp som öppnas 2026 och gör sista striden svårare. Aldrig skämt om offren.
