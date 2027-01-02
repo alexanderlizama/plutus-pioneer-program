@@ -132,7 +132,7 @@ händelser:[
    'Say that nobody can know, and keep selling.',{minne:'khashoggi_covered',folk:-2,arg:{press:2,congress:1,saudi:-2}},'President stands by Saudi Arabia','The senators have heard what the CIA knows. They say that you are not telling the truth about it.'),
   han:2,f:'First he talked about rogue killers. In November he rejected the CIA’s conclusion and said that America would stay a partner of Saudi Arabia. Senators who had heard the CIA said that he misled the country.',real:'Khashoggi killing and Saudi loyalty'},
  // --- November: före mellanårsvalet
- {id:'18sessions',d:'2018-11-07',plats:{p:'ovala',vem:['trump','sessions'],sak:'brev'},h:'The man who stepped aside',
+ {id:'18sessions',d:'2018-11-05',plats:{p:'ovala',vem:['trump','sessions'],sak:'brev'},h:'The man who stepped aside',
   t:'Jeff Sessions was the first senator who dared to support you, and you made him attorney general. Then it came out that he had met the Russian ambassador and not told the Senate. He stepped aside from the Russia case. That is how you got a special counsel. You have been angry with him for a year and a half, mostly in public. He still comes to work. Everybody has told you to wait until the votes in the midterms are counted.',
   rep:['sessions','“Good morning, Mr. President.”'],
   val:V('Keep him, and let the special counsel finish.',{arg:{fbi:-1,courts:-1},folk:1,pat:-5},'Attorney general still attorney general','He says good morning every day for the rest of the year. You have to answer.',
@@ -236,7 +236,7 @@ ledare:[
   möte:{deal:'He tells everybody that your soldiers must leave. He tells you that they may stay.',threat:'You raise your voice. He has waited all week for somebody to shout with.',show:'He is going to sing at the dinner. He tells everybody that you ordered it.'},
   slut:{deal:'You have bought the Philippines. It is more than 7,000 islands. You ask which one has the hotel.',threat:'He gives in, and swears about it for an hour. Some of it is about you.',show:'He sings one more song. You have promised him planes, and to call him back.',förlust:'He leaves in the middle of your sentence. He had a better one.'},
   kort:{id:'duet',n:'A Song at Dinner',s:'show',c:1,per:3,sper:3,t:'Nobody had asked for it. Nobody has dared to eat.'},
-  gåva:{id:'g_philippines',n:'A Painted Jeep',t:'The Show takes 1 more on every hit.',ger:{show:1},form:'bil'},
+  gåva:{id:'g_philippines',n:'A Painted Jeep',t:'The Show takes 1 more with every card.',ger:{show:1},form:'bil'},
   följer:{Thailand:'It signed its first treaty with you in 1833. You ask if it can be made better.'}},
  {id:'india',land:'India',region:'sydasien',vem:'modi',namn:'Narendra Modi',en:1,svår:4,pris:18,
   rule:'kram',r:'Hugs you if you let him',rt:'If you have no protection left when the round is over, his No goes up by 8.',
@@ -252,7 +252,7 @@ ledare:[
   möte:{deal:'You have paid him for 15 years. He asks which year you would like to talk about.',threat:'You say that the money stops. China is already on the other line.',show:'You want a picture of the two of you. He asks the generals if they would like to be in it.'},
   slut:{deal:'You have bought Pakistan. The generals would like to meet the new owner.',threat:'He promises you everything. He uses the same paper as last time.',show:'He gives you a cricket bat. You hold it like a golf club, and nobody says anything.',förlust:'He is very sorry, and he will look into it. He doesn’t write anything down.'},
   kort:{id:'lookinto',n:'I Will Look Into It',s:'deal',c:0,skin:8,t:'Nobody has ever found out what it looks like in there.'},
-  gåva:{id:'g_pakistan',n:'A Cricket Bat',t:'The Threat takes 2 more on every hit.',ger:{threat:2},form:'hammare'},följer:{}},
+  gåva:{id:'g_pakistan',n:'A Cricket Bat',t:'The Threat takes 2 more with every card.',ger:{threat:2},form:'hammare'},följer:{}},
  {id:'australia',land:'Australia',region:'pacific',vem:'turnbull',namn:'Malcolm Turnbull',en:1,byt:[{från:'2018-08',vem:'morrison',namn:'Scott Morrison',en:1}],svår:3,pris:16,
   rule:'fyra',r:'Doesn’t stay long on the phone',rt:'You can’t play more than four cards in a round.',
   m:[{h:6,t:'He says that a deal is a deal'},{h:5,x:2,t:'He explains it again, more slowly'},{h:12,t:'He asks if you have read the agreement'},{g:7,t:'He has to go and win a vote in his own party'}],
@@ -299,9 +299,9 @@ skräp:{
  beans:{n:'A Ton of Soybeans',s:'junk',c:1,gone:1,t:'They were on their way to China. Now they are in the hall.'}
 },
 troféer:{
- redbutton:{n:'A Big Red Button',t:'The Threat takes 3 more on every hit. Everybody at home starts with 4 more No.',ger:{threat:3,nohem:4},form:'låda',färg:'#d8342a'},
+ redbutton:{n:'A Big Red Button',t:'The Threat takes 3 more with every card. Everybody at home starts with 4 more No.',ger:{threat:3,nohem:4},form:'låda',färg:'#d8342a'},
  coin:{n:'The Summit Coin',t:'You get 2 billion every month, and lose 1 patience.',ger:{m:2,pat:-1},form:'ask',färg:'#d9b34a'},
- ball:{n:'A Soccer Ball From Putin',t:'The Show takes 3 more on every hit. The FBI start with 12 more No.',ger:{show:3,fbi:12},form:'kula',färg:'#f4f1ea'},
+ ball:{n:'A Soccer Ball From Putin',t:'The Show takes 3 more with every card. The FBI start with 12 more No.',ger:{show:3,fbi:12},form:'kula',färg:'#f4f1ea'},
  phonebox:{n:'The Phone Box',t:'Your staff start with 14 less No. The press start with 8 more.',ger:{staff:-14,press:8},form:'låda',färg:'#4a6b8a'},
  genjacket:{n:'A Jacket With Stars On It',t:'You get 1 more energy in the first round. Everybody on the map starts with 4 more No.',ger:{en1:1,noland:4},form:'jacka',färg:'#5d6b45'}
 },

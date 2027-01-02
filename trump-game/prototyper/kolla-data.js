@@ -9,7 +9,7 @@ const KN=new Set('n s ev c hit x skin int temper fear draw en m per sper cash ma
 const E={money:[-8,8],great:[-3,4],pat:[-8,8],folk:[-4,4],ägg:[-1,1],mapp:[-1,3],vänner:[-1,1],fred:[1,1],krig:[1,1],virus:[-2,2],senat:[-2,2]},HEM=['press','courts','congress','fbi','staff'];
 const LED={2017:'canada greenland mexico panama cuba dominican',2018:'japan southkorea northkorea vietnam philippines india pakistan australia indonesia',2019:'sweden denmark uk france germany italy spain poland hungary',2020:'saudi qatar turkey egypt'};
 const REG='kalla kanal karib ostasien sydostasien sydasien pacific norden vast syd ost gulfen nilen'.split(' '),ALLLED=new Set(Object.values(LED).join(' ').split(' '));
-const DELAD=new Set('comey_fired travel_ban paris_left both_sides kim_insulted kim_met iran_left helsinki_believed khashoggi_covered families_separated hush_money shutdown emergency_wall greenland_asked zelensky_called mueller_blocked soleimani_killed virus_early virus_hidden masks_mocked square_cleared vote_doubted'.split(' '));
+const DELAD=new Set('house_kept comey_fired travel_ban paris_left both_sides kim_insulted kim_met iran_left helsinki_believed khashoggi_covered families_separated hush_money shutdown emergency_wall greenland_asked zelensky_called mueller_blocked soleimani_killed virus_early virus_hidden masks_mocked square_cleared vote_doubted'.split(' '));
 const ord=t=>t.trim().split(/\s+/).length;let totalt=0;
 const år=process.argv.slice(2).length?process.argv.slice(2):['2017','2018','2019','2020'];
 for(const y of år){const F=[],fel=(w,t)=>F.push(w+': '+t),fil=path.join(__dirname,`src/ar-${y}.js`);if(!fs.existsSync(fil)){console.log(y,'saknas');totalt++;continue}
