@@ -422,3 +422,21 @@ Lekarna och matcherna:
 - **En vanlig match vinner man oftast, men den kostar tålamod.** De stora motståndarna kan sänka en.
 - **Troféer:** hur många som helst.
 - **Skräpkort:** tar bara plats, men vissa kort och troféer gör dem till styrka.
+
+### Matcherna, händelserna och folket (formulär, samma omtag)
+
+- **Tre sorters val, tre vägar:** kloka val ger vänner och lugn, fräcka ger pengar och Greatness, galna kan ge makt eller troféer men är farliga.
+- **Minne:** sparkade personer kommer tillbaka (böcker, vittnesmål, på andra sidan i en match), och länder minns även med en ny ledare.
+- **Årets strid:** byggs av det man gjort under året, har flera delar med halvtid emellan, vänner och rådgivare som är kvar hjälper, och den har egen plats, eget ljus och egen musik.
+- **Spelstilar:** ränta på ränta (The Deal), ilska som vapen (The Threat), många små kort (The Show) och skandalerna (skräpkort som blir styrka, alla lekar).
+- **Motståndarna** kan röra leken, ladda upp något stort som syns i förväg och ta med någon som hjälper.
+- **Svårare år för år** genom en ny sorts problem varje år. Siffrorna stiger bara lite.
+- **Spara ett kort** till nästa runda.
+- **Ton:** svartare. Korta, sakliga meningar som gör ont. Händelsen är ett stycke på 60 till 80 ord, sedan tre val.
+- **Aldrig skämt om:** offer, hans minderåriga barn och barnbarn, religion och folkgrupper.
+- **Allvarliga händelser:** en eller två per år, fler 2020, i rätt månad. De ändrar hur folket, pressen och andra länder ser på spelaren och därmed årets strid, men ger aldrig Greatness, kort eller pengar.
+- **Citat:** verkliga citat får användas i scenerna med ett litet märke. Bara citat med källa. Resten är tydligt påhittat.
+- **Slutet** visar spelarens värld bredvid den riktiga och en bild att dela.
+- **Folket** syns som en opinionssiffra på månadens förstasida. De vill ha lägre priser (äggen är en liten mätare), något som byggs, och någon att skylla på (fungerar sämre varje gång, och den utpekade minns).
+- **Konkurs:** skulden försvinner, men banken tar ett land eller ett bygge. Varje konkurs är dyrare än den förra.
+- **Greatness** ges för vunna matcher, hela regioner, fräcka och galna val samt byggen med hans namn.
