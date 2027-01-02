@@ -172,3 +172,9 @@ Alla använder `T3` ur `src/tre.js` (läs den: `mat`, `figur(MÄN.x)`, `slinga`,
 - Innehåll: `node kolla-data.js 2018` ska skriva ut "ok".
 - 3D: `python3 prov3d.py UT.html src/fil.js … -- prov.js` bygger en sida med T3, MÄN, PLATS3, MAP och filerna, och kör sist prov.js (där `host` är en div som fyller skärmen). Ta bild: `./webb.sh node foto3d.js UT.html bild.png 390x844 [väntan i ms]`. **Allt som startar en webbläsare ska köras genom `./webb.sh`**, som bara släpper fram två åt gången. Titta på bilderna själv med Read.
 - Skriv bara i dina egna filer. Kör aldrig git. Provfiler och bilder läggs i scratchpad-mappen, aldrig i repot.
+
+## Hela spelet
+
+- Bygg: `python3 bygg.py kampanj` → `kampanj.html`, en fil som går att öppna direkt i webbläsaren.
+- Balans: `node kampanj-prov.js 40 rike|nobel|kung|blandat|slarv` spelar 40 hela kampanjer med en spelstil och skriver hur ofta varje år klaras, hur matcherna går och hur ofta man vinner.
+- Klicka igenom på riktigt: `MAX=45 ./webb.sh timeout 65 node kampanj-spela.js 390x844 3 BILDMAPP [frö]` (storlek, antal månader, mapp för bilder). Börja var som helst med `YEAR=2020 MON=11`. `WIN=1` vinner varje match, `LOSE=1` förlorar. Den hittar fel i konsolen, text utanför skärmen och ställen där man fastnar.

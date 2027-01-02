@@ -13,7 +13,7 @@ const DELAD=new Set('comey_fired travel_ban paris_left both_sides kim_insulted k
 const ord=t=>t.trim().split(/\s+/).length;let totalt=0;
 const år=process.argv.slice(2).length?process.argv.slice(2):['2017','2018','2019','2020'];
 for(const y of år){const F=[],fel=(w,t)=>F.push(w+': '+t),fil=path.join(__dirname,`src/ar-${y}.js`);if(!fs.existsSync(fil)){console.log(y,'saknas');totalt++;continue}
- const A=require(fil),ids=new Set(),satta=new Set(DELAD);
+ const A=require(fil),ids=new Set(),satta=new Set([...DELAD,...(A.satta||[])]);
  const text=(w,t,max)=>{if(typeof t!=='string'||!t.trim()){fel(w,'text saknas');return}if(max&&t.length>max)fel(w,`för lång (${t.length} av ${max}): ${t.slice(0,60)}…`);if(/[–—'"@]/.test(t))fel(w,'otillåtet tecken: '+t.match(/.{0,18}[–—'"@].{0,18}/)[0]);if(/[\u{1F300}-\u{1FAFF}]/u.test(t))fel(w,'emoji')};
  const id=(w,i)=>{if(!/^[a-z0-9_]+$/.test(i||''))fel(w,'ogiltigt id '+i);if(ids.has(i))fel(w,'dubbelt id '+i);ids.add(i)};
  const käll=(w,o)=>{if(o.real){const b=BANK.get(o.real);if(!b)fel(w,'real finns inte i events.json: '+o.real);return b}if(!(o.källa&&/^https:\/\//.test(o.källa.url||'')&&o.källa.pub))fel(w,'varken real eller källa')};

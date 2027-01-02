@@ -29,7 +29,7 @@ function runda(g){g.round++;g.dr++;g.bytt=g.bröt=0;const m=M(g),p=P(g),ett=g.ro
 const kost=(g,c)=>g.gratis?0:kort(c.id).c+(regel(g,'vote')&&!g.spelat.length?1:0)+(regel(g,'leak')&&c.u===g.läckt?1:0);
 // Varför ett kort inte går att spela just nu. Tomt: det går
 const varför=(g,c)=>g.slut?'over':g.erbjud?'choose':kost(g,c)>g.en?'energy':regel(g,'fyra')&&g.spelat.length>=4?'four':regel(g,'legal')&&g.spelat.some(x=>bas(x)===bas(c.id))?'legal':regel(g,'håller')&&c.u===g.läckt&&g.spelat.length<2?'held':c.id.startsWith('again')&&!g.sist?'again':'';
-function slag(g,v,id){if(v<=0)return 0;const q=kort(id);if(regel(g,'noll')&&!q.c)return 0;if(regel(g,'arkiv')&&g.arkiv.includes(bas(id)))v=Math.ceil(v/2);if(regel(g,'slow')&&g.träff>=2)return 0;if(regel(g,'first')&&g.träff===0)v=Math.ceil(v/2);if(regel(g,'två')&&g.iRad)v=Math.ceil(v/2);if(regel(g,'stabil'))v=Math.min(v,T.STABIL);if(regel(g,'lagom'))v=Math.min(v,Math.max(0,T.LAGOM-g.kortat)+g.skydd);return v}
+function slag(g,v,id){if(v<=0)return 0;const q=kort(id);if(regel(g,'noll')&&q&&!q.c)return 0;if(regel(g,'arkiv')&&g.arkiv.includes(bas(id)))v=Math.ceil(v/2);if(regel(g,'slow')&&g.träff>=2)return 0;if(regel(g,'first')&&g.träff===0)v=Math.ceil(v/2);if(regel(g,'två')&&g.iRad)v=Math.ceil(v/2);if(regel(g,'stabil'))v=Math.min(v,T.STABIL);if(regel(g,'lagom'))v=Math.min(v,Math.max(0,T.LAGOM-g.kortat)+g.skydd);return v}
 const lika=g=>g.spelat.filter(id=>är(kort(id),'hit')).length;
 const gäller=(g,q)=>q.lik?lika(g)>0:typeof q.om==='number'?g.spelat.length>=q.om-1:!!q.om&&!!g.sist&&är(kort(g.sist),q.om);
 const form=(g,q)=>{if(!q.om||!gäller(g,q))return q;const o={...q};for(const k in q.mer)o[k]=(o[k]||0)+q.mer[k];return o};

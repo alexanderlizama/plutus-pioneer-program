@@ -320,7 +320,9 @@ Sparat till senare, ihop med år 2018: en vändpunkt i mitten av året, långsam
 
 Vindhår, kisande ögon och putande mun, rund som en boll, mer orange hud, öppen kavaj med jättelång slips, och mer guld ju mäktigare han blir. Dansen med knytnävarna, dragspelet, tummen upp och armarna i kors. Keps, telefon och tjock svart penna. Läsk och hamburgare valdes bort.
 
-## Omtag av grunden: månaden, åren och kartan (beslutat i formulär, inte byggt)
+## Omtag av grunden: månaden, åren och kartan (beslutat i formulär)
+
+**Byggt i första versionen:** januari 2017 till 20 januari 2021 (`prototyper/kampanj.html`). Åren efter det är beslutade men inte byggda. The Empire kräver halva kartan, och regionerna fram till 2020 räcker inte till det, så den visas som en väg men går inte att vinna ännu.
 
 Ersätter tolvveckorsspelet och "en runda är en vecka hela vägen".
 
