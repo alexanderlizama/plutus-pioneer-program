@@ -552,3 +552,18 @@ Kvar att bestämma innan 2026 byggs: vem striden 2028 står mellan, eftersom han
 - **Påhittade folkmassor** (matcher, kongresser, luncher) kommer inte under pandemin.
 - **Inga skämt** i stormar, bränder, pandemin eller när människor har dött. Den 6 januari är ett undantag från regeln om två verkliga val och ett galet.
 - **Källorna:** varje verklig händelse har en länk i boken. 42 av 380 länkar går till NPR, som inte släpper in automatiska besök. Där är uppgifterna kontrollerade mot PBS, Wikipedia, FactCheck eller The American Presidency Project i stället, men själva länkarna är inte öppnade härifrån.
+
+## 2021–2024 (formulär)
+
+- **Nytt projekt på GitHub.** Spelet flyttar från plutus till ett eget projekt som heter The Greatness. Historiken följer med. När allt är kontrollerat tas mappen bort ur grenen i plutus.
+- **Båda vägarna byggs, Mar-a-Lago först.** Den som förlorade 2020 får ett helt nytt sätt att spela. Den som behöll makten får sina fyra år i samma version.
+- **Bara månader där något händer:** ungefär sex rundor per år, 24 totalt. Kalendern hoppar över lugna månader med en rad om vad som hände under tiden.
+- **Delstaterna är kartan från Mar-a-Lago:** ungefär 15 delstater har en person att möta. De små bredvid följer med, som på världskartan.
+- **Rivalerna i partiet** (Ron DeSantis, Nikki Haley) tar delstater på samma karta. Man ser vart de är på väg, och de sätter flaggor. I januari 2024 möter man den som är starkast.
+- **En stor match per åtal,** fyra stycken. Förlorar man en blir man dömd och får en nackdel resten av spelet. (Förslaget med en klocka valdes inte.)
+- **Hemma på Mar-a-Lago:** bygga ett eget nätverk (starkare The Press) och samla in och sälja (pengar, men väljarna tröttnar). Att peka ut kandidater och att ge igen valdes inte.
+- **Butler, juli 2024:** dagarna efter, med val. Skotten beskrivs kort i text, aldrig i bild. Inga skämt.
+- **Domarna som gäller kvinnor som har anklagat honom** (E. Jean Carroll) är med, allvarligt och med samma regler som Epstein-händelserna.
+- **Världen utanför klarar sig för bra utan honom.** Allt går oväntat lugnt och bra, och det stör honom mer än något annat. Bara rader i tidningen.
+- **Valnatten 2024:** delstaterna räknas en efter en. Man har sparat ihop några få insatser (tjänster, pengar, nätverket) och lägger dem på delstater som står och väger.
+- **Kvar vid makten 2021–2024:** de stora verkliga händelserna kommer i rätt månad. Två stora strider: mellanårsvalet 2022 och grundlagen 2024. 2021 och 2023 slutar med en vanlig tidning.
