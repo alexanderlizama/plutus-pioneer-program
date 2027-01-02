@@ -473,3 +473,9 @@ Lekarna och matcherna:
 - **Januari 2025 för den som satt kvar:** tre vägar att bryta regeln, efter vad man byggt. Ändra grundlagen med kongressen, låta domstolen tolka om den, eller utlysa undantagstillstånd. Den sista är lättast att börja och svårast att vinna.
 - **2025, kongressen och filerna:** man kan själv skriva under mitt i striden. Då klarar man året men tappar Greatness, och mappen blir tjock inför 2026. Kämpar man vidare och förlorar är spelet slut.
 - **Krigen 2026 (Venezuela, Iran, Kuba):** man beslutar på allvar: ja, nej eller vänta. Inga matcher och inga skämt. Krig påverkar priserna, vännerna och The Nobel, men ger aldrig land eller Greatness.
+- **Pandemin 2020:** på allvar, vecka för vecka. Valen avgör hur många som dör och hur valet går. En stilla siffra i tidningen visar hur det går, utan skämt och poäng.
+- **2021–2024 om man sitter kvar:** de verkliga stora händelserna kommer i rätt månad (Kabul, Ukraina, domen om aborträtten), men nu måste spelaren svara. Resten följer av vad man gjort.
+- **November 2026, mellanårsvalet:** inget slut där. Resultatet gör sista striden lättare eller svårare.
+- **December 2026 utan seger:** är man inte nära något av de tre sätten att vinna fortsätter spelet till nästa presidentval, november 2028, och slutstriden är där. 2027 och 2028 är då påhittade år. (Ändrar det tidigare beslutet att spelet alltid slutar i december 2026.)
+
+Kvar att bestämma innan 2026 byggs: vem striden 2028 står mellan, eftersom han inte får kandidera igen utan att bryta regeln.
