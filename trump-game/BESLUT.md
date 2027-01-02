@@ -519,3 +519,12 @@ Kvar att bestämma innan 2026 byggs: vem striden 2028 står mellan, eftersom han
 - **Om döda skämtar spelet inte.** När människor har dött dansar han inte, det spelas ingen fanfar, och det står inte "The good part".
 - **Svårigheten** är mätt med 300 simulerade spel per spelsätt. Den som blandar vinner valet 2020 ungefär ett försök av tre. Ländernas Nej är omkring 75 under 2017, 115 under 2018, 150 under 2019 och 205 under 2020.
 - **Två kort hette Tariff Man.** 2018 års kort heter nu I Am a Tariff Man.
+
+### Vad en vinst på kartan ger (formulär)
+
+- **Köper eller tar man ett land** väljer man en sak: landets eget kort, eller att göra ett av sina egna kort bättre. Förut fick man landets kort automatiskt och ett kort till. Då blev lekarna 20 till 30 kort stora, och de bra korten kom sällan upp.
+- **Blir landet en vän** får man bara gåvan, som är en trofé. Länder man tar ger kort, vänner ger troféer. Ett stort land ger som förut en trofé till som man väljer, och en hel region ger sin egen.
+- **Landets kort är en överraskning.** Det syns först när man har vunnit. Kortets färg säger vilken lek det hamnar i. Ett brunt kort passar alla och hamnar i leken man vann med.
+- **En ny våning i Trump Tower** kommer efter månadens tidning, inte mitt i en vinst.
+- Finns det inget kort kvar att göra bättre kan man tacka nej till landets kort.
+- **Svårigheten är inställd på nytt,** så att det går ungefär lika ofta som förut. En liten lek med bättre kort är starkare än en stor. Därför slår länder som man köper eller tar hårdare från 2018, och det är svårare att vägra lämna över makten. Mellanårsvalet är lite lättare.
