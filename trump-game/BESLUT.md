@@ -388,7 +388,7 @@ Ersätter tolvveckorsspelet och "en runda är en vecka hela vägen".
 - **Byggtakt:** ett till två byggen per år. Till senare år: balsalen, guldkupolen och ansiktet på berget.
 - **Kartan ska vara verklighetstrogen med nästan alla länder.** Man tar regioner, inte hela världsdelar. Ersätter "en hel världsdel ger bonus". Förslag på regioner tas fram.
 
-### Förslag: hela världskartan i regioner (mitt förslag, inte beslutat)
+### Hela världskartan i regioner (godkänt av användaren)
 
 Underlag: `research/karta-forslag.json` och bilden `research/karta-forslag.png`.
 
@@ -397,3 +397,28 @@ Underlag: `research/karta-forslag.json` och bilden `research/karta-forslag.png`.
 - Putin och Xi sätter flaggor på små länder. Varje flagga ger ledaren bredvid 4 mer Nej, högst 12.
 - Måste ändras: dagens regel att varje land gör allt annat Nej 20 procent högre gör den stora kartan omöjlig. The Empire (fyra länder i dag) behöver nya tal.
 - Kartdatan i `prototype/src/map.json` ritar Krim som ryskt. Det ska höra till Ukraina när kartan byggs.
+
+Svar om den stora kartan:
+
+- **Ja till 42 ledare, 105 små länder och 20 regioner.** Motståndarna skrivs ett år i taget.
+- **Rivalerna:** en pil visar vart de är på väg. Först flaggor på små länder, sedan ledaren om alla små runt den har hans flagga. De tar aldrig spelarens länder.
+- **Länder i krig och Taiwan:** kan inte tas av någon. Deras ledare kan vara med i scener och händelser, men inget val ger land. På kartan kan man läsa en sann mening och skicka hjälp.
+- **Förlust i valet 2020:** man behåller inget på kartan, bara troféer, byggen och kort. (Ersätter "tappar de flesta länder".)
+- **Afrika söder om Sahara öppnar 2025,** samtidigt som Sydamerika, hur valet än går.
+- **2021–2024 efter vinst:** påhittade år som följer valen. Ingen ny världsdel.
+- **Nya ledare:** alla länder byter ansikte rätt år. Regeln i matchen är densamma.
+- **Två avstånd på kartan:** hela världen med regionernas färger, och nere i en region där ledarna står.
+
+Hur man vinner:
+
+- **The Empire:** hälften av kartan, mätt som den ser ut på kartbilden. Grönland är därför värt enormt mycket.
+- **The Nobel:** vänner i många regioner och händelser där man valde fred. Ett krig man startat gör kommittén mycket svårare.
+- **King for Life:** all makt samtidigt vid ett årsslut. De tar tillbaka bitar ibland, till exempel efter ett val eller en skandal.
+
+Lekarna och matcherna:
+
+- **Alla tre lekarna används mot länder:** The Deal köper, The Threat tar, The Show gör landet till vän genom ett statsbesök. Valet av lek bestämmer vad man får.
+- **Ägda länder** ger mest och stannar men kostar. **Vänner** ger gåvor och hjälp men lämnar den som gör något mot dem eller hotar deras granne.
+- **En vanlig match vinner man oftast, men den kostar tålamod.** De stora motståndarna kan sänka en.
+- **Troféer:** hur många som helst.
+- **Skräpkort:** tar bara plats, men vissa kort och troféer gör dem till styrka.
