@@ -186,3 +186,46 @@ Alla använder `T3` ur `src/tre.js` (läs den: `mat`, `figur(MÄN.x)`, `slinga`,
 - Bygg: `python3 bygg.py kampanj` → `kampanj.html`, en fil som går att öppna direkt i webbläsaren.
 - Balans: `node kampanj-prov.js 40 rike|nobel|kung|blandat|slarv` spelar 40 hela kampanjer med en spelstil och skriver hur ofta varje år klaras, hur matcherna går och hur ofta man vinner.
 - Klicka igenom på riktigt: `MAX=45 ./webb.sh timeout 65 node kampanj-spela.js 390x844 3 BILDMAPP [frö]` (storlek, antal månader, mapp för bilder). Börja var som helst med `YEAR=2020 MON=11`. `WIN=1` vinner varje match, `LOSE=1` förlorar. `VAL` med `MON=12` hoppar förbi valet: 1 vunnet, -1 förlorat och vägrat, -2 förlorat och erkänt. Den hittar fel i konsolen, text utanför skärmen och ställen där man fastnar.
+
+## Andra omgången: The Greatness (gäller före allt ovan där det krockar)
+
+Spelet heter **The Greatness**. Besluten står sist i `BESLUT.md` ("Efter första provspelningen").
+
+### Lekarna
+
+Leken följer av vilken sorts match det är (`KAMP.lek`), man väljer den aldrig. I koden heter de fortfarande `show`, `deal` och `threat`, men i speltext heter de **The Press** (`show`), **The Deal** (`deal`) och **The War** (`threat`). "The Show" och "The Threat" får inte finnas kvar i någon speltext. Press: pressen, mellanårsvalet, valet 2020, bli vän. Deal: kongressen, den egna staben, riksrätten, Xi, köpa land. War: FBI, domstolarna, Mueller, vägra resultatet, Putin, ta land.
+
+### `hur` på varje val
+
+Spelaren ser först bara de tre valen (`t`). Ett tryck visar `hur` och EN följd, den som lockar mest (spelet räknar ut den). Sedan gör man det eller väljer ett annat.
+
+```js
+{k:'galen',t:'Say that the photos lie, and make a better one.',
+ hur:'Your photographer gets a new job: cut until the grass is gone. Spicer reads the number out loud, and he has to do it today.', …}
+```
+
+- Två korta meningar, 80–190 tecken. Vad du faktiskt gör, vem som är med, och vad som är osäkert eller klumpigt med det.
+- **Inga följder.** Inte vad som händer sedan, inte vem som blir arg, inte om det fungerar, ingenting ur `u`, `r` eller `f`. Inga siffror ur `e`, och inte orden Greatness, patience, folder, trophy, card eller deck.
+- Det får inte synas vilket val han verkligen gjorde. Alla tre ska kännas möjliga.
+- Presens, "you". Samma torra ton som resten. I allvarliga händelser (`allvar`, `virus`, `sjätte`): sakligt, inga skämt.
+- Läs också `t` på varje val. Avslöjar den vad det leder till ("…and everybody gets angry") skrivs den om så att den bara säger vad man gör. Högst 60 tecken, de tre ungefär lika långa.
+
+### Bättre kort: `src/kort-b1.js` och `src/kort-b2.js`
+
+`BÄTTRE[id]={a:'Nytt namn',b:{n:'Annat namn', …det som är nytt}}`. Version a gör samma sak fast mer (räknas ut i `mera`), den behöver bara ett namn. Version b är grundkortet plus det som står i `b`, och **måste få minst en förmåga som grundkortet saknar**.
+
+```js
+(function(ut){const B={
+ offer:{a:'Make a Bigger Offer',b:{n:'Offer, Then Wait',int:2}},
+ …};
+if(typeof module!=='undefined'&&module.exports)module.exports=B;else Object.assign(ut.MATCH.BÄTTRE,B)})(typeof window!=='undefined'?window:globalThis);
+```
+
+### Skärmarnas byggstenar
+
+- `DUELL.stort(id,{g})` → HTML: kortet stort, hela meningar om vad det gör, och bredvid en liten ruta för varje ord som behöver förklaras (Happy, Angry, Interest, Anger, No, block …), högst tre, den viktigaste först. Utan knappar. Används i matchen och när man väljer kort.
+- `DUELL.bättre(id,{data})` → HTML: en knapp för en av de två bättre versionerna (`id` är `offer+a` eller `offer+b`): bild, eget namn, egen färg, vad det gör, och det som är nytt markerat: `Interest +6 (was +4)` eller `NEW` framför det nya.
+- `MOTOR.tak(g)` är taket på tålamodet i matchen. Det visas som `32/45`. `MOTOR.LEKNAMN[g.sort]` är lekens namn.
+- `OVALA.visa(läge)` får `kvar:['bygg','lek',…]`: bara de sakerna står på skrivbordet. Troféerna står inte där längre. Ny sak `dörr` (typ `'dörr'` i `vid`, `punkt('dörr')`): en gyllene dörr till troférummet.
+- `TROSAL.skapa(host)` → `{S,start,stopp,visa(läge),vid(fn),punkt(id)→{x,y,syns},gå(till)}`. `läge={heder:[{id,form,färg}|null ×5],tro:[{id,form,färg,ny}],våning:0–12,vald:id|null}`. `vid(fn)`: `{typ:'tro',id}` och `{typ:'plats',i}`.
+

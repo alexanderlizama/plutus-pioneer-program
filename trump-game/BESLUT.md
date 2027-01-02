@@ -492,3 +492,17 @@ Kvar att bestämma innan 2026 byggs: vem striden 2028 står mellan, eftersom han
 - **Simulerad svårighet** (80 spel per spelsätt, inte riktiga spelare): valet vinns av ungefär en tredjedel av dem som blandar vägar, drygt åtta av tio som satsar på vänner och sex av tio som tar länder.
 - **Krock att lösa:** siffrorna skulle bara stiga lite år för år. Med troféer utan gräns blir leken så stark att de i stället stiger mycket: ett lands Nej är i snitt 81 under 2017 och 269 under 2020, och motståndarnas slag blir drygt dubbelt så hårda. Antingen får det vara så, eller så görs troféerna svagare.
 
+### Efter första provspelningen: valen, lekarna och troférummet (formulär)
+
+- **Nytt namn:** The Greatness.
+- **Valen avslöjar inte följderna.** Först syns bara de tre valen. Trycker man på ett får man läsa hur det går till (två korta meningar: vad man gör, vem som är med, vad som är osäkert) och **en enda följd: det som lockar**, till exempel +3 Greatness. Priset får man gissa. Sedan gör man det, eller väljer ett annat.
+- **Efter valet** visas det viktigaste: vad som hände, och det man får i handen (pengar, Greatness, kort, trofé). Vem som blev arg och vad folket tycker står i månadens tidning.
+- **Gäller också** toppmöten, Putins samtal, saker hemma och vinsterna efter en match. Priser i dollar syns alltid.
+- **Man väljer aldrig lek till en match.** Leken följer av matchens sort. Mot ett land väljer man vad man vill göra: köpa, ta eller bli vän.
+- **Tre lekar med nya namn:** The Press (förr The Show): pressen, mellanårsvalet, valet 2020, bli vän. The Deal: kongressen, den egna staben, riksrätten, Xi, köpa land. The War (förr The Threat): FBI, domstolarna, Mueller, vägra resultatet, Putin, ta land.
+- **Patience har ett tak som syns,** till exempel 32 av 45. Golfklubben, vissa troféer och varje klarat år höjer det.
+- **Bättre kort:** två val som skiljer sig på riktigt. Det ena gör samma sak fast mer. Det andra får alltid en ny förmåga, ett eget namn och en egen färg. Det nya är markerat på kortet.
+- **Ett tryck på ett kort i matchen** lyfter upp det stort, med en liten ruta för varje ord som behöver förklaras, till exempel Happy. Ett tryck till, eller drag uppåt, spelar det.
+- **Troférummet:** en gyllene sal i Trump Tower. Hur många troféer som helst, men bara fem står på hedersplats, och bara de hjälper. Man kan byta varje månad. Så löses krocken ovan: då kan siffrorna hållas låga.
+- **Skrivbordet** visar bara det som återstår att göra den månaden.
+

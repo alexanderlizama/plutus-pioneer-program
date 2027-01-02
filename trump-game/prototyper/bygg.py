@@ -10,7 +10,7 @@ BOK={'match':('match-regler','match-data','match-tidning','bok','karta3','kortbi
 BOK['spel']=BOK['match']
 # Kampanjen 2017–2021: åren, motorn, reglerna, platserna, världen, rummet och matchens skärm
 ÅR=[x for x in('ar-2017','ar-2018','ar-2019','ar-2020') if os.path.exists(f'{d}/src/{x}.js')]
-BOK['kampanj']=('match-regler','match-data','karta3','kortbilder','motor','regioner',*ÅR,'figurer-nya','scener','motplatser','varld','ovala','duell','kampanj-regler','kampanj-bok')
+BOK['kampanj']=('match-regler','match-data','karta3','kortbilder','motor','regioner',*ÅR,'figurer-nya','scener','motplatser','varld','ovala',*[x for x in('trosal',) if os.path.exists(f'{d}/src/{x}.js')],'duell',*[x for x in('kort-b1','kort-b2') if os.path.exists(f'{d}/src/{x}.js')],'kampanj-regler','kampanj-bok')
 def inom(css,rot,egna):
     '''Sätter rot framför varje regel, så att menyns utseende inte läcker ut i spelet. egna: klasser som sitter på roten själv'''
     css=re.sub(r'/\*.*?\*/','',css,flags=re.S);ut='';i=0
@@ -51,6 +51,6 @@ for n in [a for a in sys.argv[1:] if a in NAMN] or NAMN:
     if n in('meny','spel','kampanj'):css=('' if n=='meny' else css)+inom(R('src/meny.css'),'#meny',r'\.(e\d|forst)\b')
     fil='spelet.html' if n=='spel' else 'kampanj.html' if n=='kampanj' else f'prov-{n}.html'
     html=f'''<!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>The Greatest President{'' if n in('spel','kampanj') else ': '+NAMN[n]}</title>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>The Greatness{'' if n in('spel','kampanj') else ': '+NAMN[n]}</title>
 <style>{fonts}{liv}{R('src/gemensam.css')}{css}{R('src/bok.css') if n in BOK else ''}</style></head><body class="p-{n}"><div id="app"></div><script>{js.replace('</script','<'+chr(92)+'/script')}</script></body></html>'''
     open(f'{d}/{fil}','w',encoding='utf8').write(html);print(fil,len(html.encode())//1024,'kB')

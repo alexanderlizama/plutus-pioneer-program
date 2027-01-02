@@ -20,7 +20,7 @@ const KORT={
  feet:{n:'Feet on the Table',s:'deal',c:1,r:2,stay:1,int:3,keep:1,t:'You have all the time in the world. It is their table.'},
  jared:{n:'Jared',s:'deal',c:1,r:1,vem:'jared',hp:6,jämt:{int:2},t:'He has a folder. Nobody has seen him open it.'},
  ivanka:{n:'Ivanka',s:'deal',c:1,r:2,vem:'ivanka',hp:8,jämt:{skin:3,temper:-1},t:'She says the same thing as you. It sounds different.'},
- // --- The Threat: hårt direkt, men de blir argare för varje hot
+ // --- The War: hårt direkt, men de blir argare för varje hot
  warn:{n:'Warn Them',s:'threat',c:1,hit:9,temper:1,t:'You say that something will happen. You don’t know what.'},
  stare:{n:'Look Very Serious',s:'threat',c:1,skin:7,t:'You have practiced it in the elevator.'},
  ships:{n:'Show Them the Ships',s:'threat',hum:'arg',c:2,hit:17,temper:1,t:'They don’t have to do anything. They just have to be gray.'},
@@ -38,7 +38,7 @@ const KORT={
  sanction:{n:'Sanctions',s:'threat',c:2,r:2,stay:1,jämt:{hit:5},t:'You don’t have to do anything. You do it every day.'},
  bannon:{n:'Steve Bannon',s:'threat',hum:'arg',c:1,r:1,vem:'bannon',hp:5,jämt:{hit:6,temper:1},t:'He is wearing three shirts. It is a warm day.'},
  mattis:{n:'General Mattis',s:'threat',c:2,r:2,vem:'mattis',hp:10,jämt:{hit:5},t:'He doesn’t say anything. They have read about him.'},
- // --- The Show: många kort på en gång
+ // --- The Press: många kort på en gång
  wave:{n:'Wave at the Back Row',s:'show',c:0,hit:3,t:'They can’t see you. They have a screen.'},
  fake:{n:'That Is Fake News',s:'show',hum:'arg',c:1,skin:6,t:'You haven’t read it. That is how you know.'},
  posts:{n:'Three Posts Before Nine',s:'show',c:1,hit:2,x:3,t:'You are in bed. You have a phone.'},
@@ -258,17 +258,17 @@ const OSLO=[{n:'The reader',vem:'oslo1',hon:1,no:88,rule:'arkiv',r:'Has read eve
  {n:'The chair',vem:'oslo3',hon:1,no:104,rule:'lagom',r:'Doesn’t like it when people push',rt:'Your cards can’t take more than 20 off her No in one round.',m:[{h:10,t:'“And what about the peace?”'},{h:7,g:7,t:'She writes something, and covers it with her hand'},{h:14,t:'She closes the envelope'}]}];
 Object.assign(MOT,{empire:{typ:'final',ute:1,n:'The world',vem:'merkel',no:[102,118,134],m:[]},nobel:{typ:'final',n:'The committee',vem:'oslo1',no:[0],m:[]},kung:{typ:'final',n:'All three',vem:'domare',no:[205],m:[]}});
 const FINAL={empire:['deal','threat','show'],nobel:['deal','show'],kung:['show']},MAKTEN=['press','courts','congress'];
-const SORT={deal:{n:'The Deal',k:'Slow. It builds up.'},threat:{n:'The Threat',k:'Hard. They get angrier.'},show:{n:'The Show',k:'Many cards at once.'}};
+const SORT={deal:{n:'The Deal',k:'Slow. It builds up.'},threat:{n:'The War',k:'Hard. They get angrier.'},show:{n:'The Press',k:'Many cards at once.'}};
 // Kartans tal. växer: så mycket svårare blir alla för varje vecka. rike: och för varje land man redan äger. ally: och varje gång man har hotat eller förlorat
 const MAX=45,HAND=5,EN=3,VECKOR=12,TAL={sent:6,sentNo:12,sentPat:4,/* efter runda sex är det sent och alla vill hem: så mycket av deras Nej och av ditt tålamod varje runda */växer:.085,rike:.2,ally:2,lön:8,drift:{deal:3,threat:4},vän:1,/* varje vän handlar för så många miljarder i veckan */vänner:.2,/* och alla andra vill ha mer än den förra fick */makt:2,/* så mycket svårare blir alla hemma för varje bit makt man har tagit */riv:10,mod:.32,/* från vecka två slår alla så mycket hårdare, */hårt:.055,/* och så mycket till för varje vecka */trött:3,/* så många gånger tål en rådgivare att inte bli hörd */bok:6,golfråd:8,långt:.7/* så mycket svårare är finalen om man inte alls är framme */};
 const rnd=s=>{s.r=(s.r+0x6D2B79F5)|0;let t=Math.imul(s.r^s.r>>>15,1|s.r);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296};
 const blanda=(s,a)=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(rnd(s)*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
 // Ett starkare kort: offer+a tar mer, offer+b gör något annat
-const bas=id=>id?id.split('+')[0]:'',SPAR={};
+const bas=id=>id?id.split('+')[0]:'',SPAR={},BÄTTRE={};/* BÄTTRE[id]={a:'namn',b:{n:'namn',…nytt}}: a gör samma sak fast mer, b får en ny förmåga. Fylls av kort-b1.js och kort-b2.js */
 function mera(q){const o={...q,plus:1};if(o.hit)o.hit=o.x?o.hit+1:Math.ceil(o.hit*1.4);if(o.skin)o.skin=Math.ceil(o.skin*1.45);if(o.int)o.int+=2;if(o.per)o.per+=1;if(o.sper)o.sper+=1;if(o.lik)o.lik+=2;if(o.cash)o.cash+=1;if(o.mad)o.mad+=2;if(o.draw&&!o.hit)o.draw+=1;if(o.m)o.m+=2;if(o.intx||o.again||o.dbl||o.stopp||o.del)o.c=Math.max(0,o.c-1);if(o.läk)o.läk+=6;if(o.ny)o.ny+=2;if(o.en&&!o.gone)o.en+=1;if(o.fear&&!o.hit)o.fear+=1;if(o.dbl)o.draw=1;
  if(o.mer){o.mer={...o.mer};if(o.mer.hit)o.mer.hit+=3;if(o.mer.int)o.mer.int+=2}if(o.hp)o.hp=Math.round(o.hp*1.5);if(o.jämt){const j=o.jämt={...o.jämt};if(j.hit)j.hit+=2;if(j.skin)j.skin+=2;if(j.int)j.int+=1;if(j.draw&&!o.hp)o.c=Math.max(0,o.c-1)}return o}
 const andra=(k,q)=>({...q,plus:1,...(ANDRA[k]||(q.c>1?{skin:(q.skin||0)+7}:q.c?{draw:(q.draw||0)+1}:{skin:(q.skin||0)+4}))});
-const kort=id=>{const k=bas(id);return id===k?KORT[k]:SPAR[id]||(SPAR[id]=id.endsWith('b')?andra(k,KORT[k]):mera(KORT[k]))};
+const kort=id=>{const k=bas(id);return id===k?KORT[k]:SPAR[id]||(SPAR[id]=id.endsWith('b')?{...(BÄTTRE[k]?{...KORT[k],plus:1,...BÄTTRE[k].b}:andra(k,KORT[k])),ver:'b'}:{...mera(KORT[k]),...(BÄTTRE[k]?{n:BÄTTRE[k].a}:{}),ver:'a'})};
 // Nytt kommer lite i taget: veckan då varje sorts kort först kan dyka upp, och då Trump börjar få känslor
 const typ=q=>q.vem?'med':q.stay?'stay':q.om||q.lik?'kedja':'',FRÅN={kedja:1,stay:3,med:4,humör:3,halv:2,plats:2,råd:2};
 // --- Kartan: vilka som är grannar. Man når ett land när man har tagit en granne, eller blivit vän med den. De i ÖPPNA når man från början
@@ -445,5 +445,5 @@ function packa(s,g,D){const S={...s,plan:s.plan.map(p=>({hem:p.hem.id,ordn:p.ord
  return JSON.parse(JSON.stringify({s:S,g:g?{...g,s:0,M:0,p:0,delar:g.delar?1:0}:null}))}
 function packaupp(o,D){const e=id=>D.HEMMA.find(x=>x.id===id)||D.LAND.find(x=>x.id===id),s={...o.s};s.plan=s.plan.map(p=>({hem:e(p.hem),ordn:p.ordn,lands:p.lands.map(([id,ordn])=>({e:e(id),ordn})),...(p.nytt>=0?{nytt:D.NYTT[p.nytt]}:{}),...(p.tyst?{tyst:D.TYST.find(x=>x.id===p.tyst)}:{})}));s.val=s.val?{ev:e(s.val[0]),i:s.val[1]}:null;let g=null;
  if(o.g){g={...o.g,s,p:o.g.pl?PLATS[o.g.pl]:{}};g.delar=o.g.delar?uppställ(s,g.who):null;g.M=g.delar?g.delar[g.del]:MOT[g.who]}return{s,g}}
-const API={uppställ,frågan,svarat:svara1,PLATS,RÅD,VILL,FINAL,RÄTT,TYST,följer,allt,finalen,avgör,lånar,draget,andel,packa,packaupp,EU,sista,GOLF,stort,STORT,ÖPPNA,GRANNAR,LÄNDER,RIV,NIVÅ,GR,VINST,KUNG,RIVAL,SAMTAL,fulla,har,ger,vänner,pipar,öppen,fri,kan,aktiv,händelse,klättra,nivåval,taNivå,makt,samtalet,svara,mål,nått,typ,FRÅN,är,gäller,form,skyddar,intr,förlust,taBort,MINST,ARG,GLAD,SÅRAD,ONT,ANDRA,jobb,TAL,planera,veckan,hanskort,HEMMA,bas,PÅSE,KORT,START,MOT,SORT,MAX,VECKOR,PRYL,kort,nytt,hemma,ägda,drift,nejet,pris,start,spela,varför,kost,värde,slag,avsikt,klar,efter,fåKort,starkare,vila,golf,fredag,rnd,kopia,prova,nyhet};
+const API={uppställ,frågan,svarat:svara1,PLATS,RÅD,VILL,FINAL,RÄTT,TYST,följer,allt,finalen,avgör,lånar,draget,andel,packa,packaupp,EU,sista,GOLF,stort,STORT,ÖPPNA,GRANNAR,LÄNDER,RIV,NIVÅ,GR,VINST,KUNG,RIVAL,SAMTAL,fulla,har,ger,vänner,pipar,öppen,fri,kan,aktiv,händelse,klättra,nivåval,taNivå,makt,samtalet,svara,mål,nått,typ,FRÅN,är,gäller,form,skyddar,intr,förlust,taBort,MINST,ARG,GLAD,SÅRAD,ONT,ANDRA,BÄTTRE,jobb,TAL,planera,veckan,hanskort,HEMMA,bas,PÅSE,KORT,START,MOT,SORT,MAX,VECKOR,PRYL,kort,nytt,hemma,ägda,drift,nejet,pris,start,spela,varför,kost,värde,slag,avsikt,klar,efter,fåKort,starkare,vila,golf,fredag,rnd,kopia,prova,nyhet};
 if(typeof module!=='undefined'&&module.exports)module.exports=API;else ut.MATCH=API})(typeof window!=='undefined'?window:globalThis);
