@@ -380,3 +380,10 @@ Ersätter tolvveckorsspelet och "en runda är en vecka hela vägen".
 - **Världsdelar:** 2017 Nordamerika, 2018 Asien, 2019 Europa, 2020 Mellanöstern, 2021–2024 delstaterna, 2025 Sydamerika, 2026 Ryssland och Kina.
 - **Sista striden, december 2026,** beror på vägen: Xi och Putin vid samma bord, kommittén i Oslo eller väljarna.
 - **Epstein-filerna:** dyker upp som händelse med jämna mellanrum från 2019 och kostar något varje gång. Från 2025 finns också en egen mapp som öppnas 2026 och gör sista striden svårare. Aldrig skämt om offren.
+- **Hemma spelas i Ovala rummet,** ett rum i 3D. Troféerna står på skrivbordet, bygget syns genom fönstret och rådgivarna står där. Man trycker på saker för att göra dem.
+- **Ett land tar alltid en match.**
+- **Rådgivare anställs vid nyår:** fyra riktiga personer från det året, man väljer två. Slutar någon mitt i året kommer en ersättare.
+- **Tidningen:** en liten förstasida varje månad och ett helt uppslag vid nyår.
+- **Förlorad match på kartan:** ett skräpkort, pengar och grannar som blir modigare (lite mer Nej).
+- **Byggtakt:** ett till två byggen per år. Till senare år: balsalen, guldkupolen och ansiktet på berget.
+- **Kartan ska vara verklighetstrogen med nästan alla länder.** Man tar regioner, inte hela världsdelar. Ersätter "en hel världsdel ger bonus". Förslag på regioner tas fram.
