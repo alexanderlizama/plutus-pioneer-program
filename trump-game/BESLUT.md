@@ -506,3 +506,16 @@ Kvar att bestämma innan 2026 byggs: vem striden 2028 står mellan, eftersom han
 - **Troférummet:** en gyllene sal i Trump Tower. Hur många troféer som helst, men bara fem står på hedersplats, och bara de hjälper. Man kan byta varje månad. Så löses krocken ovan: då kan siffrorna hållas låga.
 - **Skrivbordet** visar bara det som återstår att göra den månaden.
 
+**Så blev det när det byggdes:**
+
+- **Alla 354 val lockar med något,** utom den 6 januari 2021, där ingenting lockar. I allvarliga händelser lockar aldrig Greatness eller pengar, bara lugn, vänner eller en tunnare mapp. I pandemin får pengar locka när det gäller börsen, butikerna eller skolorna. Då står människors liv mot hans egen vinst.
+- **Motståndare kan tröttna helt.** När det har blivit sent tappar båda lite varje runda. Förut kunde en match med bara block hålla på för alltid. Nu ger motståndaren upp när Nej når noll, och då har man vunnit.
+- **Lockelsen ljuger inte.** Spelet lovar bara det man verkligen får: inga vänner som inte finns, inget tålamod över taket, inga länder man inte har hört talas om. Kostar valet inget och ger inget, står det "It costs you no patience".
+- **Priser syns alltid.** Betalar man något på riktigt i en händelse (en middag, ett köp, checkar) står dollarpriset på raden från början.
+- **Hemma går också i två steg.** Bygga, ringa, skylla på någon, belöningar efter en vinst och troféer i butiken: man ser först vad det är, sedan vad som lockar, och sedan gör man det.
+- **Humöret gäller från första matchen.** Korten som säger Happy, Hurt eller Angry förklaras i rutan bredvid, så det finns ingen anledning att vänta till april.
+- **Räntan hjälper till att stoppa.** När motståndaren laddar upp något stort räknas också det som Interest tar.
+- **Den som förlorar ena halvan av mellanårsvalet** men vinner den andra får ändå välja ett kort och en trofé.
+- **Om döda skämtar spelet inte.** När människor har dött dansar han inte, det spelas ingen fanfar, och det står inte "The good part".
+- **Svårigheten** är mätt med 300 simulerade spel per spelsätt. Den som blandar vinner valet 2020 ungefär ett försök av tre. Ländernas Nej är omkring 75 under 2017, 115 under 2018, 150 under 2019 och 205 under 2020.
+- **Två kort hette Tariff Man.** 2018 års kort heter nu I Am a Tariff Man.

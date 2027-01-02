@@ -207,6 +207,10 @@ Spelaren ser först bara de tre valen (`t`). Ett tryck visar `hur` och EN följd
 - Två korta meningar, 80–190 tecken. Vad du faktiskt gör, vem som är med, och vad som är osäkert eller klumpigt med det.
 - **Inga följder.** Inte vad som händer sedan, inte vem som blir arg, inte om det fungerar, ingenting ur `u`, `r` eller `f`. Inga siffror ur `e`, och inte orden Greatness, patience, folder, trophy, card eller deck.
 - Det får inte synas vilket val han verkligen gjorde. Alla tre ska kännas möjliga.
+- **Varje val måste locka med något:** minst en sak i `e` som är bra för honom (`money`, `great`, `pat`, `folk`, `vänner` över noll, `arg` eller `mapp` under noll, kort, trofé). Allvarliga händelser får aldrig ge `great` eller `money`. Undantag: `virus` får ge `money`, och `sjätte` lockar inte med något. `kolla-data.js` kontrollerar det.
+- Lockelsen räknas ut efter läget (`KAMP.lockar(s,e)`): vänner räknas bara om man har några, tålamod bara upp till taket, mappen bara om det finns något i den, `arg` bara för dem spelaren har mött. Därför ska varje val gå att locka med också när man inte har några vänner, ingen mapp och fullt tålamod. `kolla-data.js` provar båda lägena.
+- Betalar man något på riktigt i valet ska det stå i `BETALAR` i `kampanj.js`, så att dollarpriset syns på raden. Andra minus i kassan är följder och visas inte i förväg.
+- `tyst:1` på händelsen när någon har dött eller blivit utsatt för något, men det inte är `allvar`: ingen dans, ingen fanfar, ingen rådgivare och inget "The good part". Detsamma gäller resultatet av ett val med `krig`.
 - Presens, "you". Samma torra ton som resten. I allvarliga händelser (`allvar`, `virus`, `sjätte`): sakligt, inga skämt.
 - Läs också `t` på varje val. Avslöjar den vad det leder till ("…and everybody gets angry") skrivs den om så att den bara säger vad man gör. Högst 60 tecken, de tre ungefär lika långa.
 
@@ -225,6 +229,8 @@ if(typeof module!=='undefined'&&module.exports)module.exports=B;else Object.assi
 
 - `DUELL.stort(id,{g})` → HTML: kortet stort, hela meningar om vad det gör, och bredvid en liten ruta för varje ord som behöver förklaras (Happy, Angry, Interest, Anger, No, block …), högst tre, den viktigaste först. Utan knappar. Används i matchen och när man väljer kort.
 - `DUELL.bättre(id,{data})` → HTML: en knapp för en av de två bättre versionerna (`id` är `offer+a` eller `offer+b`): bild, eget namn, egen färg, vad det gör, och det som är nytt markerat: `Interest +6 (was +4)` eller `NEW` framför det nya.
+- `valrader([{i,t,hur,lock,pris,sort,av,nej,gör,stilla}])` i `kampanj.js` är två steg överallt: händelser, toppmöten, Putins samtal, bygga, ringa, skylla, belöningar. Svaret kommer som `d.gor`. `av` stänger hela raden, `nej` stänger bara knappen.
+- I motorn räknas `nära`, `int` och `tyst` in när en laddning ska stoppas (`u.bröt`). Halvtid som räntan utlöser kommer efter motståndarens drag.
 - `MOTOR.tak(g)` är taket på tålamodet i matchen. Det visas som `32/45`. `MOTOR.LEKNAMN[g.sort]` är lekens namn.
 - `OVALA.visa(läge)` får `kvar:['bygg','lek',…]`: bara de sakerna står på skrivbordet. Troféerna står inte där längre. Ny sak `dörr` (typ `'dörr'` i `vid`, `punkt('dörr')`): en gyllene dörr till troférummet.
 - `TROSAL.skapa(host)` → `{S,start,stopp,visa(läge),vid(fn),punkt(id)→{x,y,syns},gå(till)}`. `läge={heder:[{id,form,färg}|null ×5],tro:[{id,form,färg,ny}],våning:0–12,vald:id|null}`. `vid(fn)`: `{typ:'tro',id}` och `{typ:'plats',i}`.

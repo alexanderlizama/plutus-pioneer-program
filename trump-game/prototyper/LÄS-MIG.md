@@ -1,6 +1,13 @@
 # Spelet och prototyperna
 
-**`spelet.html` är hela spelet:** menyn och matcherna i en fil, med sparat spel. Det byggs av samma delar som proven, så det man ändrar i ett prov kommer med.
+**`kampanj.html` är spelet: The Greatness.** Januari 2017 till januari 2021, månad för månad, i en enda fil med sparat spel. Besluten står i `../BESLUT.md` och reglerna för koden i `KONTRAKT.md`.
+
+    python3 bygg.py kampanj               # bygger filen
+    node kolla-data.js && node kolla-kort.js   # händelser, källor, lockelser och kort
+    node kampanj-prov.js 300 blandat      # räknar på balansen. Också rike, nobel, kung, slarv, hot och snäll3
+    ./webb.sh node kampanj-spela.js 390x844 3 bilder 7   # spelar tre månader med riktiga tryck
+
+`spelet.html` är den förra versionen, tolv veckor från 2017. Den byggs av samma delar som proven, så det man ändrar i ett prov kommer med.
 
 De fem proven visar en del i taget och uppdateras var för sig.
 

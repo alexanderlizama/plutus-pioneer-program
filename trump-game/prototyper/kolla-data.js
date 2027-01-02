@@ -1,5 +1,5 @@
 // node kolla-data.js [2017 2018 …] : kontrollerar årens innehåll mot KONTRAKT.md
-const fs=require('fs'),path=require('path'),K=require('./src/match-regler.js'),BANK=new Map(JSON.parse(fs.readFileSync(path.join(__dirname,'../research/events.json'),'utf8')).map(e=>[e.title,e])),MAP=new Set(JSON.parse(fs.readFileSync(path.join(__dirname,'../prototype/src/map.json'),'utf8')).map(m=>m[0]));
+const fs=require('fs'),path=require('path'),K=require('./src/match-regler.js'),KR=require('./src/kampanj-regler.js'),BANK=new Map(JSON.parse(fs.readFileSync(path.join(__dirname,'../research/events.json'),'utf8')).map(e=>[e.title,e])),MAP=new Set(JSON.parse(fs.readFileSync(path.join(__dirname,'../prototype/src/map.json'),'utf8')).map(m=>m[0]));
 const tre=fs.readFileSync(path.join(__dirname,'src/tre.js'),'utf8'),FIG=new Set([...tre.slice(tre.indexOf('const MÄN={')).matchAll(/^ ([a-zåäö]+):\{w:/gm)].map(m=>m[1]));for(const x of'castro canel medina abinader kielsen amlo cortizo mueller comey flynn sessions scaramucci abe suga moon trong duterte modi abbasi khan turnbull morrison jokowi pelosi schumer bolton pompeo sarah kavanaugh cohen omarosa mette boris conte sanchez duda orban schiff roberts mcconnell barr mulvaney giuliani zelensky netanyahu mbs tamim erdogan sisi biden harris fauci birx meadows kayleigh navarro barrett raffensperger guard nurse general'.split(' '))FIG.add(x);
 const PL=new Set('ovala podium arena flygplats domstol kongress lägesrum fn toppmöte golf studio gräsmatta gräns hamn fabrik gata kapitolium sjukhus matbord sovrum hotell stilla'.split(' ')),SAK=new Set('brev telefon karta hamburgare tavla mapp vaska tidning mikrofon tårta penna glas hjälm låda skärm'.split(' '));
 const REGEL=new Set('ignore slow first grudge stabil håller ordning lagom neka köper notes legal vote arkiv leak eko tyst hemlig noll kram jaja växer spegel fyra klocka avgift två tronen senat'.split(' '));
@@ -13,7 +13,7 @@ const DELAD=new Set('house_kept comey_fired travel_ban paris_left both_sides kim
 const ord=t=>t.trim().split(/\s+/).length;let totalt=0;
 const år=process.argv.slice(2).length?process.argv.slice(2):['2017','2018','2019','2020'];
 for(const y of år){const F=[],fel=(w,t)=>F.push(w+': '+t),fil=path.join(__dirname,`src/ar-${y}.js`);if(!fs.existsSync(fil)){console.log(y,'saknas');totalt++;continue}
- const A=require(fil),ids=new Set(),satta=new Set([...DELAD,...(A.satta||[])]);
+ const A=KR.AR[y]=require(fil),ids=new Set(),satta=new Set([...DELAD,...(A.satta||[])]);
  const text=(w,t,max)=>{if(typeof t!=='string'||!t.trim()){fel(w,'text saknas');return}if(max&&t.length>max)fel(w,`för lång (${t.length} av ${max}): ${t.slice(0,60)}…`);if(/[–—'"@]/.test(t))fel(w,'otillåtet tecken: '+t.match(/.{0,18}[–—'"@].{0,18}/)[0]);if(/[\u{1F300}-\u{1FAFF}]/u.test(t))fel(w,'emoji')};
  const id=(w,i)=>{if(!/^[a-z0-9_]+$/.test(i||''))fel(w,'ogiltigt id '+i);if(ids.has(i))fel(w,'dubbelt id '+i);ids.add(i)};
  const käll=(w,o)=>{if(o.real){const b=BANK.get(o.real);if(!b)fel(w,'real finns inte i events.json: '+o.real);return b}if(!(o.källa&&/^https:\/\//.test(o.källa.url||'')&&o.källa.pub))fel(w,'varken real eller källa')};
@@ -40,6 +40,9 @@ for(const y of år){const F=[],fel=(w,t)=>F.push(w+': '+t),fil=path.join(__dirna
  // Hur det går till: två meningar utan följder, på varje val i alla sorters händelser
  // Viruset och den sjätte januari: samma krav på texterna, och inget val får ge Greatness. Pengar får bara börsen och butikerna ge, i viruset
  for(const[d,n]of[['virus',2],['sjätte',1]])for(const e of A[d]||[])(e.val||[]).forEach((v,i)=>{const W=`${d} ${e.id} val ${i}`;text(W+'.t',v.t,60);text(W+'.r',v.r,52);text(W+'.u',v.u,150);verk(W,v.e||{},n)});
+ // Varje val visar en följd i förväg, den som lockar. Den får inte vara tom (utom den sjätte januari)
+ for(const d of['händelser','virus'])for(const e of A[d]||[])(e.val||[]).forEach((v,i)=>{// Två lägen: ett vanligt, och ett där man inte har några vänner, ingen mapp och fullt tålamod
+  const s0={...KR.nytt(1,{van:1}),år:+y,mån:12};for(const[läge,s]of[['vanligt',{...s0,pat:20,mapp:5,land:{...s0.land,canada:{vän:1}}}],['tomt',{...s0,pat:99,mapp:0}]]){let x='';try{x=KR.lockar(s,v.e||{})}catch(q){fel(`${d} ${e.id} val ${i}`,'lockar() kraschar: '+q.message);continue}if(!x)fel(`${d} ${e.id} val ${i}`,`lockar inte med något (${läge})`)}});
  const SAGT=/\b(greatness|patience|folder|troph(y|ies)|cards?|decks?)\b/i;for(const e of[...(A.händelser||[]),...(A.virus||[]),...(A.sjätte||[])])(e.val||[]).forEach((v,i)=>{const W=`händelse ${e.id} val ${i}.hur`;text(W,v.hur,190);const h=v.hur||'';if(h&&h.length<80)fel(W,'för kort ('+h.length+')');if(SAGT.test(h))fel(W,'säger en följd: '+h.match(SAGT)[0]);if(h&&h===v.u)fel(W,'samma som u')});
  const all=JSON.stringify(A);for(const x of['The Show','The Threat'])if(all.includes(x))fel('namn',`"${x}" finns kvar ${all.split(x).length-1} gånger`);
  // Används korten, troféerna och skräpet någonstans?

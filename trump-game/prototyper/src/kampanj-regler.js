@@ -11,7 +11,7 @@ const T={lön:8,drift:1,driftHot:1,driftTak:10,gåva:.35,gåvaFolk:1,jämför:5,
  satsa:4,xi:.44,takt:.5,butik:[3,6,9],gr:{karta:3,stor:3,hem:1,topp:5,region:6,vän:4,strid:10,foto:4,förlust:-2},nobel:{vänner:25,regioner:12,fred:24},kung:8};
 const NIVÅ=[12,30,55,85,120,160,205,255,310,370,435,505];
 const BYGG={wall:{n:'The Wall',t:'You start every match with 6 block. It is a small bit of a wall.',steg:3,pris:8,ger:{skin1:6},great:5,rad:['A fence','A taller fence','A wall, if you stand close']},
- navy:{n:'The Navy',t:'A second move on the map every month.',steg:3,pris:12,ger:{threat:1},great:5,rad:['One gray ship','Three gray ships','They are gray, and there are many']},
+ navy:{n:'The Navy',t:'A second move on the map every month. Your cards in The War take 1 more.',steg:3,pris:12,ger:{threat:1},great:5,rad:['One gray ship','Three gray ships','They are gray, and there are many']},
  golf:{n:'The Golf Club in Florida',t:'You can have 5 more patience. Golf gives you 8 more, and you get $1B every month.',steg:2,pris:9,ger:{vila:8,m:1,patmax:5},great:4,rad:['The grass','The chandelier']},
  tv:{n:'Your Own TV Channel',t:'The press starts with 12 less No, and people like you a bit more.',steg:3,pris:8,ger:{press:-12,folk:1},great:4,rad:['A camera','A desk','A man who agrees with you']}};
 // Nya kort som gör skandaler till styrka, och skräpet man får av en förlorad match
@@ -88,7 +88,7 @@ function nejet(s,k){const l=led(k),L=s.land[k],r=LEDARE[k],grann=R[r].ledare.fil
 const pris=(s,k)=>Math.round(led(k).pris*(1+.06*(s.år-2017))),gåvan=(s,k)=>Math.round(led(k).pris*(1+.06*(s.år-2017))*T.gåva),HEM=['press','courts','congress','fbi'];
 const hemNej=(s,k)=>Math.max(20,Math.round(T.hem[k]*tidN(s)+arg(s,s.arg[k])*T.arg+(s.makt[k]||0)*T.makt+(s.hemMjuk&&s.hemMjuk[k]?-s.hemMjuk[k]:0)));
 const slag=s=>T.slagÅr[Math.min(SISTA,s.år)]+T.slagMån*(s.mån-1),låst=s=>s.van||s.år>2017?[]:[...(s.mån<5?['stay']:[]),...(s.mån<7?['med']:[])];
-const HEMVEM=(s,k)=>k==='fbi'?(s.år===2017&&!s.minne.comey_fired?'comey':'agent'):k==='staff'?{2017:'priebus',2018:'kelly',2019:'mulvaney',2020:'meadows'}[s.år]||'priebus':K.MOT[k].vem;
+const HEMVEM=(s,k)=>k==='fbi'?(s.år===2017&&!s.minne.comey_fired?'comey':'agent'):k==='staff'?({2017:['priebus','kelly'],2018:['kelly','sarah','pompeo'],2019:['mulvaney','pompeo'],2020:['meadows','kayleigh']}[s.år]||[]).find(x=>!s.minne[x+'_out']&&!s.gått.includes(x)&&!s.råd.some(r=>r.k===x))||'pence':K.MOT[k].vem;
 // Vem man möter, som delar till motorn. typ: land, hem, rival, strid
 function mot(s,typ,who){if(typ==='land'){const l=ledare(s,who);return[{n:namn(s,who).replace(/^The /,''),vem:l.vem,en:l.en,hon:l.hon,no:nejet(s,who),rule:l.rule,r:l.r,rt:l.rt,m:l.m,...(l.stor&&l.vänd?{vänd:l.vänd}:{})}]}
  if(typ==='hem'){const q=K.MOT[who],v=HEMVEM(s,who);return[{n:q.n,vem:v,no:hemNej(s,who),rule:q.rule,r:q.r,rt:q.rt,m:q.m}]}
@@ -100,7 +100,7 @@ const ärStrid=s=>STRIDMÅN[s.år]===s.mån&&!s.strid[s.år],stridKvar=s=>ärStr
 const PÅ=['tv','plan','lunch','lur','park','natt','scen','golf','jurist','regn'];
 function match(s,typ,who,sort,o={}){if(typ!=='land'||!sort)sort=lek(typ,who,sort);const g=ger(s,typ),extra={...(s.extra||{}),...(o.extra||{})},R0=s.råd.filter(r=>typ==='strid'||rådg(s,r.k).karta===sort).map(r=>r.k);if(typ==='strid')s.pat=tak(s);if(typ==='land')s.drag--;if(typ==='land'||typ==='rival'){s.gjort.karta=sort}if(typ==='hem'&&!o.händelse)s.gjort.hem='utmana';
  const pl=s.år>2017&&(typ==='land'||typ==='hem')&&rnd(s)<.3?blanda(s,PÅ.filter(x=>!K.PLATS[x].ute||typ!=='hem'))[0]:null;
- const q=E.start({id:who,typ,delar:mot(s,typ,who),sort,lek:s.leks[sort],pat:s.pat,tak:tak(s),ger:g,med:R0,pl,mod:slag(s)*(typ==='strid'?T.slagStrid:1),r:Math.floor(rnd(s)*2e9),känslor:s.van||n(s)>=3,låst:låst(s),extra});if(o.händelse)q.händelse=1;s.extra={};return q}
+ const q=E.start({id:who,typ,delar:mot(s,typ,who),sort,lek:s.leks[sort],pat:s.pat,tak:tak(s),ger:g,med:R0,pl,mod:slag(s)*(typ==='strid'?T.slagStrid:1),r:Math.floor(rnd(s)*2e9),känslor:1,låst:låst(s),extra});if(o.händelse)q.händelse=1;s.extra={};return q}
 // --- Efter matchen. Ger tillbaka vad som hände; kortet man får väljs efteråt
 const SLUTAT={sean:2017,bannon:2017,mattis:2018};
 const kortval=(s,sort,antal,rar)=>{antal+=ger(s).val||0;const L=låst(s),P=Object.keys(KORT).filter(x=>{const q=KORT[x];return q.r&&(q.s===sort||q.s==='all')&&/* den som har slutat i verkligheten erbjuds inte mer */!(SLUTAT[x]<s.år)&&!L.includes(typ(q))&&!(q.vem&&(s.gått.includes(x)||s.råd.some(r=>r.k===x)))}),ut=[];let v=0;while(ut.length<antal&&v++<80){const z=rar||rnd(s)<.2+.008*n(s)?2:1,q=blanda(s,P.filter(x=>KORT[x].r===z&&!ut.includes(x)&&!((KORT[x].stay||KORT[x].vem)&&s.leks[sort].some(y=>bas(y)===x))))[0];if(q)ut.push(q)}return ut};
@@ -132,7 +132,7 @@ const SKYLLA=['press','congress','fed','xi','staff'];
 function skylla(s,k){const d=[5,3,2,1,1][Math.min(4,s.skyllt)];s.skyllt++;s.gjort.hem='skylla';s.folk=klamp(s.folk+d,20,72);s.skyllda=s.skyllda||[];s.skyllda.push(k);if(k in s.arg)s.arg[k]=klamp(s.arg[k]+2,-3,6);if(k==='fed')s.ägg=klamp(s.ägg+1,0,10);if(k==='xi')s.riv.takt+=.5;notera(s,{...(d>1?{folk:d}:{}),...(k in s.arg?{arg:{[k]:1}}:{}),...(k==='fed'?{ägg:1}:{})});return d}
 function lekval(s,sort){return{bättre:störreKort(s,sort),bort:[...new Set(s.leks[sort])]}}
 function förbered(s,sort,v){s.gjort.hem='leken';const L=s.leks[sort];if(v.bort&&L.length>6){const i=L.indexOf(v.bort);if(i>=0)L.splice(i,1)}if(v.bättre)L[v.bättre[0]]+='+'+v.bättre[1]}
-const sättTull=(s,r,n)=>{if(s.tullat===nu(s)&&s.tullreg!==r)return 0;s.tullat=nu(s);s.tullreg=r;if(n)s.tull[r]=n;else delete s.tull[r];return 1},tullbara=s=>Object.keys(R).filter(r=>regÖppen(s,r));
+const sättTull=(s,r,n)=>{if(s.tullat===nu(s)&&s.tullreg!==r)return 0;s.tullat=nu(s);s.tullreg=r;if(n)s.tull[r]=n;else delete s.tull[r];return 1},tullbara=s=>Object.keys(R).filter(r=>regÖppen(s,r)&&R[r].ledare.some(k=>!s.land[k].own));
 function satsa(s){if(s.money<T.satsa||s.satsat===nu(s))return 0;s.money-=T.satsa;s.satsat=nu(s);s.upp.din++;return 1}
 const läget=s=>{const d=s.upp.din-s.upp.hans;return d>=2?'You are well ahead':d===1?'You may be ahead':d===0?'About even':d===-1?'He may be ahead':'He is well ahead'};
 // Butiken: tre kort, två troféer, och att bli av med ett kort
@@ -151,7 +151,7 @@ function rivaler(s){if(!öppet(s,'karta'))return;const svag=ägda(s).length+vän
  for(const k of vänner(s))if(flaggat(s,k,'putin')&&rnd(s)<.05*flaggat(s,k,'putin'))tappaVän(s,k)}
 
 // Putin ringer: hjälp nu, en tjänst senare
-function samtal(s){if(!öppet(s,'samtal')||s.mån===STRIDMÅN[s.år])return null;const skuld=s.lovat.find(x=>!x.betald&&n(s)>=x.sen);if(skuld)return{typ:'krav'};if(s.lovat.length>=4||s.senasteSamtal&&n(s)-s.senasteSamtal<4)return null;const b=s.money<8?'money':s.pat<20?'pat':s.folk<40?'folk':null;if(!(b&&rnd(s)<.7||rnd(s)<.09))return null;s.senasteSamtal=n(s);return{typ:'erbjud',ger:b||blanda(s,['money','pat','folk'])[0]}}
+function samtal(s){if(!öppet(s,'samtal')||s.mån===STRIDMÅN[s.år])return null;const skuld=s.lovat.find(x=>!x.betald&&n(s)>=x.sen);if(skuld)return{typ:'krav'};if(s.lovat.length>=4||s.senasteSamtal&&n(s)-s.senasteSamtal<4)return null;const b=s.money<8?'money':s.pat<20?'pat':s.folk<40?'folk':null;if(!(b&&rnd(s)<.7||rnd(s)<.09))return null;s.senasteSamtal=n(s);return{typ:'erbjud',ger:b||blanda(s,['money','folk',...(s.pat<tak(s)-8?['pat']:[])])[0]}}
 function svaraSamtal(s,ja){const C=s.samtal;s.samtal=null;if(!C)return null;if(C.typ==='erbjud'){if(!ja)return{nej:1};const u=verkan(s,{money:{money:16},pat:{pat:20},folk:{folk:4}}[C.ger]);if(C.ger==='pat')s.pat=tak(s);s.mapp=klamp(s.mapp+2,0,20);s.lovat.push({när:n(s),sen:n(s)+4+Math.floor(rnd(s)*4)});return{ja:1,u}}
  const x=s.lovat.find(x=>!x.betald);x.betald=1;if(ja){const V=vänner(s);s.mapp=klamp(s.mapp+1,0,20);if(V.length&&rnd(s)<.6){const k=V[Math.floor(rnd(s)*V.length)];tappaVän(s,k);return{ja:1,tjänst:'vän',vem:k}}const a=sättFlagga(s,'putin'),b=sättFlagga(s,'putin');return{ja:1,tjänst:'flaggor',vem:[a,b].filter(Boolean)}}s.mapp=klamp(s.mapp+5,0,20);s.folk=Math.max(20,s.folk-5);s.arg.press=klamp(s.arg.press+2,-3,6);s.minne.putin_told=1;return{nej:1,berättar:1}}
 // --- Årets strid
@@ -159,7 +159,7 @@ function efterStrid(s,g,u){const who=g.id;s.pat=tak(s)*.7|0;if(u.vann){s.vunna++
  if(s.år===2018){s.delvis=s.delvis||{};s.delvis[who]=u.vann?1:0;if(Object.keys(s.delvis).length===2){s.val18=s.delvis;s.delvis=null;s.strid[2018]=s.val18.huset||s.val18.senaten?1:-1;if(s.val18.huset)s.minne.house_kept=1;s.arg.congress=klamp(s.arg.congress+(s.val18.huset?0:2)+(s.val18.senaten?0:2),-3,6);if(s.makt.congress&&!(s.val18.huset&&s.val18.senaten))s.makt.congress--}else u.mer=1}
  else if(s.år===2020){if(who==='valet'){if(u.vann){s.strid[2020]=1;s.minne.election_won=1}else u.vägra=1}else{s.strid[2020]=u.vann?2:-1;if(u.vann){s.minne.election_won=s.minne.refused_won=1;for(const k of vänner(s))tappaVän(s,k);s.råd=[];s.folk=Math.max(20,s.folk-6)}else s.minne.election_lost=s.minne.refused=1}}
  else{s.strid[s.år]=u.vann?1:-1;if(u.vann){s.mapp=Math.floor(s.mapp/2)}}
- if(u.vann&&!u.mer){u.val=kortval(s,g.sort,3,1);u.välj3=tre(s)}if(s.strid[s.år]===-1&&s.år!==2020)s.slut='förlust';return u}
+ if(!u.mer&&(u.vann||s.år===2018&&s.strid[2018]===1)){u.val=kortval(s,g.sort,3,1);u.välj3=tre(s)}if(s.strid[s.år]===-1&&s.år!==2020)s.slut='förlust';return u}
 const ge=s=>{s.strid[2020]=-1;s.minne.election_lost=s.minne.conceded=1};
 // --- Månaden är slut: pengarna, folket, rivalerna, tidningen
 const ÄGGMÅL=s=>3+(s.riv.lyckats.xi?1.5:0)+Math.min(5,summa(Object.values(s.tull))*.8),drift=s=>{const A=ägda(s).map(k=>s.land[k].hot?T.driftHot:T.drift).sort((a,b)=>b-a).slice(0,T.driftTak);return summa(A)*(ger(s).drift?.5:1)};
@@ -177,9 +177,9 @@ function slutmånad(s){const N=s.nytt,g=ger(s);const före=s.money;for(const id 
  // Tullar på vänner, priserna och folket
  for(const r in s.tull)if(s.tull[r]>=2)for(const k of R[r].ledare)if(s.land[k].vän&&rnd(s)<.12*s.tull[r])tappaVän(s,k);const mål=ÄGGMÅL(s);if(Math.abs(mål-s.ägg)>=1&&(s.mån%2||mål>s.ägg))s.ägg+=mål>s.ägg?1:-1;
  let f=0;if(s.ägg>=6)f--;if(s.ägg<=2&&s.mån%2)f++;if(s.nu&&s.mån%2)f++;if(!s.nu&&ägda(s).length>3&&s.gjort.hem!=='bygg'&&s.mån%2===0)f--;if(g.folk&&s.mån%3===0)f+=g.folk;if(s.folk>56&&s.mån%2)f--;if(s.folk<36&&s.mån%2)f++;s.folk=klamp(s.folk+f,20,72);
- if(rnd(s)<s.upphov||rnd(s)<T.xi)s.upp.hans++;rivaler(s);rådslag(s);
+ if(öppet(s,'uppfinning')&&(rnd(s)<s.upphov||rnd(s)<T.xi))s.upp.hans++;rivaler(s);rådslag(s);
  if(s.år===2020&&s.mån>=2){N.döda=s.döda=döda(s)}
- if(s.money<=T.skuld){s.konkurser++;const A=ägda(s).sort((a,b)=>(s.land[b].sen||0)-(s.land[a].sen||0));let tog=null;if(A.length){const k=A[0];tog={land:k};s.land[k].own=0;s.land[k].arg=2;for(const x of FÖLJER[k]||[])if(s.små[x]==='du')delete s.små[x];const t=R[LEDARE[k]].ägd.id;släng(s,t)}else if(s.klara.length){const b=s.klara.pop();tog={bygg:b};s.bygg[b]=0}s.money=8;s.great=Math.max(0,s.great-3*s.konkurser);s.folk=Math.max(20,s.folk-2*s.konkurser);N.konkurs={n:s.konkurser,tog}}
+ if(s.money<=T.skuld){s.konkurser++;const A=ägda(s).sort((a,b)=>(s.land[b].sen||0)-(s.land[a].sen||0));let tog=null;if(A.length){const k=A[0];tog={land:k};s.land[k].own=0;s.land[k].arg=2;for(const x of FÖLJER[k]||[])if(s.små[x]==='du')delete s.små[x];const t=R[LEDARE[k]].ägd.id;släng(s,t)}else if(s.klara.length){const b=s.klara.pop();tog={bygg:b};s.bygg[b]=0}s.money=8;s.great=Math.max(0,s.great-3*s.konkurser);s.folk=Math.max(20,s.folk-2*s.konkurser);s.pat=Math.min(s.pat,tak(s));N.konkurs={n:s.konkurser,tog}}
  N.folk=s.folk;N.ägg=s.ägg;N.när=nu(s);N.small=s.rubriker.slice();s.arkiv=(s.arkiv||[]);s.arkiv.push({när:N.när,ut:N.ut,matcher:N.matcher,folk:s.folk,yta:+yta(s).toFixed(1)});return N}
 // Nästa månad, eller nyår
 function vidare(s){if(s.mån===12)return s.steg='nyår';s.mån++;månaden(s);return s.steg=s.mån===4&&s.år===2017&&!s.råd.length?'råd':'händelse'}
@@ -204,7 +204,9 @@ const DIREKT=['money','great','pat','kort','skräp','trofé','match','makt'],del
 const notera=(s,e)=>{const N=s.nytt;N.följd=N.följd||[];for(const t of sedan(s,e))if(!N.följd.includes(t))N.följd.push(t)};
 // Den enda följden man får se innan man bestämmer sig: det som lockar mest
 const LOCK={trofé:()=>10,mapp:v=>v<0?4.5:0,kort:()=>9,makt:v=>Math.max(...Object.values(v))>0?8:0,great:v=>v>0?3+v*1.4:0,money:v=>v>0?2+v*.9:0,pat:v=>v>0?1+v*.8:0,folk:v=>v>0?1.5+v*1.4:0,fred:()=>4,vänner:v=>v>0?4:0,virus:v=>v<0?6:0,arg:v=>Math.min(...Object.values(v))<0?3:0,region:v=>Math.min(...Object.values(v))<0?3:0,ägg:v=>v<0?2:0};
-function lockar(s,e){let b=null,p=0;for(const k in e){const v=LOCK[k]?LOCK[k](e[k]):0;if(v>p){p=v;b=k}}if(!b)return'';const v=e[b];if(typeof v==='object'){const x=Object.keys(v).sort((a,c)=>b==='makt'?v[c]-v[a]:v[a]-v[c])[0];return rad(s,{[b]:{[x]:v[x]}})[0]||''}return rad(s,{[b]:v})[0]||''}
+// Bara det man verkligen får kan locka: inga vänner man inte har, inget tålamod över taket, inga länder man inte har hört talas om
+const syns=(s,x)=>x in s.arg||regÖppen(s,LEDARE[x]),märks=(s,k,v)=>k==='vänner'?vänner(s).length>0:k==='pat'?s.pat<tak(s):k==='mapp'?s.mapp>0:k==='arg'?Object.keys(v).some(x=>v[x]<0&&syns(s,x)):1;
+function lockar(s,e){let b=null,p=0;for(const k in e){const v=LOCK[k]&&märks(s,k,e[k])?LOCK[k](e[k]):0;if(v>p){p=v;b=k}}if(!b)return e.pat>0?'It costs you no patience':'';const v=b==='pat'?Math.min(e.pat,tak(s)-s.pat):e[b];if(typeof v==='object'){const x=Object.keys(v).filter(x=>b!=='arg'||syns(s,x)).sort((a,c)=>b==='makt'?v[c]-v[a]:v[a]-v[c])[0];return rad(s,{[b]:{[x]:v[x]}})[0]||''}return rad(s,{[b]:v})[0]||''}
 const packa=s=>JSON.parse(JSON.stringify(s));
 // Kartans läge, till VARLD
 const kartläge=(s,kamera)=>{const land={'United States of America':'usa','Puerto Rico':'usa'};for(const x of REG.KRIG)land[x]='krig';for(const r in R)for(const x of R[r].länder)if(!land[x])land[x]=regÖppen(s,r)?'fri':'stängd';for(const k in s.land){const L=s.land[k];if(L.own)land[LAND[k]]='du';else if(L.vän)land[LAND[k]]='vän';else if(L.riv)land[LAND[k]]=L.riv}for(const x in s.små)land[x]=s.små[x];const pil=s.riv.pil&&öppet(s,'karta')?{vem:s.riv.pil.vem,till:LAND[s.riv.pil.till]||s.riv.pil.till}:null;

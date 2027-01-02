@@ -60,14 +60,17 @@ const förlust=g=>Math.max(0,(avsikt(g,1).tot||0)-g.skin-(g.med?g.med.hp:0));
 // Rundan är slut: ränta, regler, motståndarens drag, nästa runda
 function klar(g){const u={int:0,tog:0,varje:[]};if(g.slut||g.erbjud)return u;const no0=g.no;
  if(regel(g,'ignore')&&!g.rört){u.nära=Math.min(T.IGNORE,g.no);g.no-=u.nära}if(g.int>0&&g.no>0){u.int=Math.min(g.int,g.no);g.no-=u.int;if(!g.bord.some(c=>kort(c.id).keep))g.int--}if(regel(g,'tyst')&&g.en>0&&g.no>0){u.tyst=Math.min(T.TYST*g.en,g.no);g.no-=u.tyst}
+ // Det som tar av sig självt räknas också när man ska stoppa något stort
+ const av=(u.nära||0)+u.int+(u.tyst||0);if(g.laddar&&av){g.laddar.tagit+=av;if(g.laddar.tagit>=g.laddar.bryt){g.laddar=null;g.nr++;u.bröt=1}}
  if(g.no>0){if(regel(g,'neka')&&g.tagit>0){u.åter=Math.floor(g.tagit/4);g.no+=u.åter}if(regel(g,'kram')&&g.skin<=0){u.kram=T.KRAM;g.no+=T.KRAM}if(regel(g,'senat')&&g.tagit+u.int<T.SENAT){u.senat=T.SENATNO;g.no+=T.SENATNO}}
  const spar=g.hand.filter(c=>c.u===g.spar);g.disc.push(...g.lagda,...g.hand.filter(c=>c.u!==g.spar));g.hand=spar;g.lagda=[];g.sparat=spar.length?spar[0].u:null;
- const del=g.del;if(g.no<=0||no0!==g.no)noll(g);if(g.slut)return u;if(g.del!==del){u.ny=1;u.varje=runda(g);return u}
+ const del=g.del;if(g.no<=0)noll(g);if(g.slut)return u;if(g.del!==del){u.ny=1;u.varje=runda(g);return u}
  const d=u.drag=avsikt(g,1);if(!d.laddar||1)g.skydd=0;const L=g.laddar;
  if(d.tot){let t=Math.max(0,d.tot-g.skin);g.skin=Math.max(0,g.skin-d.tot);if(t&&g.med){const a=Math.min(t,g.med.hp);u.medtog=a;t-=a;g.med.hp-=a;if(!g.med.hp){u.hem=g.med.c.id;g.borta.push(g.med.c);g.med=g.reserv.shift()||null}}u.tog=t;g.pat=Math.max(0,g.pat-t);if(t>=T.ONT&&g.känslor&&!g.fast&&g.hum!=='sårad')g.hum=u.hum='sårad'}
  if(d.stopp){/* draget händer inte alls: det kommer inte tillbaka nästa runda */g.laddar=null;g.nr++}else{if(L){if(L.kvar>1)L.kvar--;else{g.laddar=null;g.nr++}}else{const m=draget(g);if(m.g)g.skydd+=m.g;if(m.tm)argare(g,m.tm);if(m.q)for(let i=0;i<m.q;i++)g.disc.push({id:'question',u:'q'+g.round+i});if(m.d)g.färre=m.d;if(m.no){g.no+=m.no;g.noMax=Math.max(g.noMax,g.no)}if(m.st){const H=g.drag.length?g.drag:g.disc,i=Math.floor(rnd(g)*H.length);if(H.length){const c=H.splice(i,1)[0];g.borta.push(c);u.stal=c.id}}if(m.hj)g.hj={...m.hj,kvar:m.hj.r+1};if(m.l)g.laddar={kvar:m.l.n,h:m.l.h,bryt:m.l.bryt,t:m.l.t,tagit:0};else g.nr++}}
  if(g.hj&&--g.hj.kvar<=0){u.hjgick=g.hj.n;g.hj=null}
  if(g.fear)g.fear--;g.dblDrag=0;g.stopp=0;if(g.vänt===1){g.vänt=2;g.nr=0}if(g.pat<=0){g.slut=-1;return u}
+ if(g.no!==no0)halvtid(g);/* räntan kan ta halva: då byter de läge efter sitt drag, inte mitt i det */
  const sent=SENT+(P(g).sent||0)+G(g,'sent');if(g.dr>=sent){u.sent=g.dr===sent?1:2;u.sentNo=Math.min(g.no,T.sentNo);g.no-=u.sentNo;/* de kan också tröttna helt: annars kunde en match med bara block hålla på för alltid */if(g.no<=0){u.trött=1;const f=g.del;noll(g);if(g.slut)return u;if(g.del!==f)u.ny=1}else{halvtid(g);g.pat=Math.max(1,g.pat-T.sentPat)}}
  u.varje=runda(g);return u}
 // En enkel spelare som provar varje kort och tar det bästa. Används bara när spelet räknas på

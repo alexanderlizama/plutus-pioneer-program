@@ -3,7 +3,7 @@
 // Kortets text (t) är densamma i båda, så namnen är skrivna för att stå ovanför den
 (function(ut){const B={
  // --- 2017
- betterphoto:{a:'The Best Photo Ever',b:{n:'Add a Few More People',sper:1}},
+ betterphoto:{a:'The Best Photo Ever',b:{n:'Add a Few More People',draw:1}},
  letitgo:{a:'I Really Hope You Can',b:{n:'I Will Keep Hoping',int:2}},
  cloud:{a:'Lift the Whole Cloud',b:{n:'Bring an Umbrella',skin:5}},
  clearance:{a:'It Was a Big Secret',b:{n:'A Secret Between Friends',temper:-2,hit:4}},
@@ -33,7 +33,7 @@
  // Ledarna
  golddriver:{a:'The Solid Gold Driver',b:{n:'Try It Out Indoors',hit:5}},
  bothcalls:{a:'Call Both of Them Twice',b:{n:'Keep Them Both on Hold',int:2}},
- longparade:{a:'Twice as Many Tanks',b:{n:'Around the Block Again',per:2}},
+ longparade:{a:'Twice as Many Tanks',b:{n:'Around the Block Again',skin:6}},
  newlabel:{a:'A Label on the Label',b:{n:'New Label, New Price',m:3}},
  duet:{a:'Two Songs at Dinner',b:{n:'Everybody Sings Along',hum:'glad',temper:-2}},
  bighug:{a:'The Bigger Hug',b:{n:'Hug the Whole Front Row',sper:2}},
