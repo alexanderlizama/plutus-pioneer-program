@@ -462,3 +462,14 @@ Lekarna och matcherna:
 - **Man möter dem bara vid toppmöten** som verkligen hölls. 2017: Xi i Florida i april, Putin i Hamburg i juli, Xi i Peking i november. Där väljer man att sätta press (svår match; vinst tömmer en region på hans flaggor och ger en trofé) eller ta bilden (Greatness, men han får en flagga).
 - **De två:** håller ihop mot en stark spelare och bråkar när spelaren är svag. Vid en tredjedel av kartan skakar de hand, och då räknas deras flaggor ihop.
 - **Takt:** tillsammans en flagga varannan månad i början, varje månad från 2025.
+
+### Åren efter 2017 (formulär)
+
+- **2018, mellanårsvalet:** två delar, först huset och sedan senaten. Man måste vinna en. Förlorar man en blir kongressen mycket svårare 2019. Förlorar man båda är spelet slut.
+- **2019, riksrätten:** handlar om det värsta man själv har gjort sedan 2017. Har man ringt samtalet till Zelenskyj blir det det. Senaten avgör, och man måste hålla kvar sina senatorer.
+- **2020, valet:** håller man på att förlora på valnatten kan man vägra godkänna resultatet. Då börjar en ny, svårare strid delstat för delstat. Vinner man sitter man kvar, men vänner och rådgivare går och alla minns.
+- **6 januari 2021:** timme för timme, utan skämt och utan matcher. Valen avgör hur man börjar om: vilka som står kvar, hur hårda åklagarna blir och vad folket minns 2024. Inget val ger något positivt för att det blev värre.
+- **2021–2024 från Mar-a-Lago:** ingen stor match på slutet. I november 2024 räknas delstaterna en efter en, och det man gjort i fyra år avgör. Har man för få är spelet slut. (Löser den öppna frågan ovan.)
+- **Januari 2025 för den som satt kvar:** tre vägar att bryta regeln, efter vad man byggt. Ändra grundlagen med kongressen, låta domstolen tolka om den, eller utlysa undantagstillstånd. Den sista är lättast att börja och svårast att vinna.
+- **2025, kongressen och filerna:** man kan själv skriva under mitt i striden. Då klarar man året men tappar Greatness, och mappen blir tjock inför 2026. Kämpar man vidare och förlorar är spelet slut.
+- **Krigen 2026 (Venezuela, Iran, Kuba):** man beslutar på allvar: ja, nej eller vänta. Inga matcher och inga skämt. Krig påverkar priserna, vännerna och The Nobel, men ger aldrig land eller Greatness.
