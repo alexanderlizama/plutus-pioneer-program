@@ -481,3 +481,14 @@ Lekarna och matcherna:
 - **December 2026 utan seger:** är man inte nära något av de tre sätten att vinna fortsätter spelet till nästa presidentval, november 2028, och slutstriden är där. 2027 och 2028 är då påhittade år. (Ändrar det tidigare beslutet att spelet alltid slutar i december 2026.)
 
 Kvar att bestämma innan 2026 byggs: vem striden 2028 står mellan, eftersom han inte får kandidera igen utan att bryta regeln.
+
+### Första versionen fram till 2021 (byggd, `prototyper/kampanj.html`)
+
+- **Innehåll:** januari 2017 till 20 januari 2021. Fyra år, 118 händelser med tre val var (pandemin och 6 januari inräknade), årets strid varje år, 6 januari timme för timme.
+- **Vinna redan vid nyår 2020:** The Nobel och King for Life går att nå. Då väljer man att sluta som vinnare eller fortsätta. The Empire kräver halva kartan och går inte att nå förrän fler regioner öppnas.
+- **Förlorar man valet 2020** försvinner kartan. Då kan King for Life inte delas ut. The Nobel kan delas ut till den som erkände förlusten.
+- **Troféer utan gräns** gjorde spelet för lätt, så motståndarna 2019 och 2020 är starkare än först tänkt. Vänner jämför sina presenter: från den fjärde vännen stiger alla andras Nej, och det står på landets lapp.
+- **Epstein-filerna** kommer alltid, i augusti 2019 och juli 2020.
+- **Simulerad svårighet** (80 spel per spelsätt, inte riktiga spelare): valet vinns av ungefär en tredjedel av dem som blandar vägar, drygt åtta av tio som satsar på vänner och sex av tio som tar länder.
+- **Krock att lösa:** siffrorna skulle bara stiga lite år för år. Med troféer utan gräns blir leken så stark att de i stället stiger mycket: ett lands Nej är i snitt 81 under 2017 och 269 under 2020, och motståndarnas slag blir drygt dubbelt så hårda. Antingen får det vara så, eller så görs troféerna svagare.
+

@@ -54,6 +54,14 @@ if(typeof module!=='undefined'&&module.exports)module.exports=A[2018]})(typeof w
  allvar:1}                       // allvarlig händelse: inga skämt, ingen rep, plats stilla eller gata, och e får bara ha folk, arg, pat, vänner, mapp, virus, minne
 ```
 
+Tre fält till, som kom efter granskningen:
+
+- `alltid:1` kommer i sin månad utöver månadens vanliga händelse (till exempel Epstein-filerna). Flera kan komma samma månad.
+- `tyst:1` är en vanlig händelse på en vanlig plats, men utan rådgivarens rad och utan jubel efteråt.
+- `alt:{om:'flagga',t:'…'}` byter stycket när flaggan finns, till exempel när huset hölls 2018.
+
+Händelserna i en månad visas i datumordning. Det som är daterat efter valdagen 2018 och 2020 visas först efter valnatten. En händelse som kan sparka en rådgivare kommer inte om personen redan har gått.
+
 Verkningar `e` (använd 2–4 per val; spelet skriver ut dem på en rad, men döljer mapp, minne, spark och senat):
 
 | Nyckel | Värde | Betyder |
