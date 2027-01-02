@@ -177,4 +177,4 @@ Alla använder `T3` ur `src/tre.js` (läs den: `mat`, `figur(MÄN.x)`, `slinga`,
 
 - Bygg: `python3 bygg.py kampanj` → `kampanj.html`, en fil som går att öppna direkt i webbläsaren.
 - Balans: `node kampanj-prov.js 40 rike|nobel|kung|blandat|slarv` spelar 40 hela kampanjer med en spelstil och skriver hur ofta varje år klaras, hur matcherna går och hur ofta man vinner.
-- Klicka igenom på riktigt: `MAX=45 ./webb.sh timeout 65 node kampanj-spela.js 390x844 3 BILDMAPP [frö]` (storlek, antal månader, mapp för bilder). Börja var som helst med `YEAR=2020 MON=11`. `WIN=1` vinner varje match, `LOSE=1` förlorar. Den hittar fel i konsolen, text utanför skärmen och ställen där man fastnar.
+- Klicka igenom på riktigt: `MAX=45 ./webb.sh timeout 65 node kampanj-spela.js 390x844 3 BILDMAPP [frö]` (storlek, antal månader, mapp för bilder). Börja var som helst med `YEAR=2020 MON=11`. `WIN=1` vinner varje match, `LOSE=1` förlorar. `VAL` med `MON=12` hoppar förbi valet: 1 vunnet, -1 förlorat och vägrat, -2 förlorat och erkänt. Den hittar fel i konsolen, text utanför skärmen och ställen där man fastnar.
