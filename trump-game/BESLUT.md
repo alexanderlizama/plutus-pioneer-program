@@ -440,3 +440,13 @@ Lekarna och matcherna:
 - **Folket** syns som en opinionssiffra på månadens förstasida. De vill ha lägre priser (äggen är en liten mätare), något som byggs, och någon att skylla på (fungerar sämre varje gång, och den utpekade minns).
 - **Konkurs:** skulden försvinner, men banken tar ett land eller ett bygge. Varje konkurs är dyrare än den förra.
 - **Greatness** ges för vunna matcher, hela regioner, fräcka och galna val samt byggen med hans namn.
+- **Tullar:** ett reglage i Ovala rummet, en region i taget. Högre tull ger pengar varje månad och mindre Nej där, men priserna stiger hemma och vänner kan lämna.
+- **Årets strider:** 2017 den särskilda åklagaren, 2018 mellanårsvalet, 2019 riksrätten, 2020 valet, 2025 kongressen och Epstein-filerna, 2026 beror på vägen. Striden 2025 är mot kongressen, helt utan skämt om offren.
+- **2021–2024 från Mar-a-Lago:** delstaterna som karta. Man möter rivaler i partiet, åklagare och domare, och måste skaffa pengar och medier själv.
+
+### Öppet eller krockar
+
+- Vad som avslutar 2021–2024 är inte bestämt. Valet 2024 valdes inte som slutstrid.
+- Den som förlorar 2020 behåller inget på kartan. Då hinner man knappast ta halva kartan 2025 och 2026, så The Empire kräver i praktiken att man vinner 2020.
+- Regeln att varje land gör allt annat Nej 20 procent högre måste ersättas.
+- Alla siffror är gissningar tills de har simulerats.
