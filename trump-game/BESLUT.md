@@ -450,3 +450,15 @@ Lekarna och matcherna:
 - Den som förlorar 2020 behåller inget på kartan. Då hinner man knappast ta halva kartan 2025 och 2026, så The Empire kräver i praktiken att man vinner 2020.
 - Regeln att varje land gör allt annat Nej 20 procent högre måste ersättas.
 - Alla siffror är gissningar tills de har simulerats.
+
+### Rivalerna och deras agenda (formulär)
+
+- **Putin** vill ha spelaren i fickan och splittra vänner. Han ringer och erbjuder hjälp man behöver just då. Långt senare kräver han en tjänst som man inte får se i förväg. Säger man nej då berättar han allt. Varje ja gör åklagarens mapp tjockare. Hans flaggor gör att vänner lättare lämnar.
+- **Xi** vill köpa vägen runt spelaren (hamnar, lån, vägar längs kusterna) och bli störst på teknik.
+- **Uppfinningen:** varje år en, till exempel 5G, chip eller AI. Man lägger pengar på den i Ovala rummet under året och ser ungefär hur långt Xi har kommit. I december får den som lagt mest en trofé, eller Xi ett nytt drag.
+- **Öppen plan och hemligt mål:** nästa drag syns alltid. Varje spel har de också var sitt hemligt mål, en viss region som flaggorna drar sig mot lite oftare.
+- **Lyckas de** får de en fördel för resten av spelet och sitter med i sista striden 2026.
+- **Flaggor på små länder står kvar** när man vinner ledaren bredvid. De försvinner bara om man slår rivalen i en match.
+- **Man möter dem bara vid toppmöten** som verkligen hölls. 2017: Xi i Florida i april, Putin i Hamburg i juli, Xi i Peking i november. Där väljer man att sätta press (svår match; vinst tömmer en region på hans flaggor och ger en trofé) eller ta bilden (Greatness, men han får en flagga).
+- **De två:** håller ihop mot en stark spelare och bråkar när spelaren är svag. Vid en tredjedel av kartan skakar de hand, och då räknas deras flaggor ihop.
+- **Takt:** tillsammans en flagga varannan månad i början, varje månad från 2025.
